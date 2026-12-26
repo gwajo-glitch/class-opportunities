@@ -1377,7 +1377,7 @@
       "target": "Học sinh tiểu học, phụ huynh và mọi lứa tuổi",
       "period": "Miễn phí quanh năm (Thứ Ba–Chủ Nhật 10:00–18:00, nghỉ thứ Hai)",
       "cost": "Miễn phí (kiểm tra riêng một số triển lãm đặc biệt)",
-      "how": "Đến tham quan trực tiếp trong giờ mở cửa không cần mua vé (thuyết minh định kỳ tập trung tại quầy hướng dẫn)"
+      "how": "Đến tham quan trực tiếp trong giờ mở cửa (thứ Ba–Chủ Nhật 10:00–18:00), không cần mua vé (thuyết minh định kỳ tập trung tại quầy hướng dẫn)"
     },
     "wbenhsfreebus": {
       "title": "Chương trình Giao thông Miễn phí TP. Hwaseong (Hoàn tiền xe buýt cho trẻ em và thanh thiếu niên)",
@@ -1399,7 +1399,7 @@
     },
     "wbenhsscholarshipdream": {
       "title": "Học bổng The Dream của Quỹ Phát triển Nhân tài TP. Hwaseong (Diện giới thiệu · Gia đình đa văn hóa)",
-      "summary": "Học bổng hỗ trợ sinh hoạt dành cho học sinh cần quan tâm xã hội, con em gia đình đa văn hóa và người di cư từ Bắc Triều Tiên. Sau khi được Trung tâm Hành chính Phúc lợi hoặc cơ quan liên quan giới thiệu và tuyển chọn, diện giới thiệu nhận 300.000 KRW (tiểu học; THCS 500.000 / THPT 700.000 KRW), còn diện gia đình đa văn hóa (30 suất) nhận 700.000 KRW. Thường mở tuyển vào khoảng tháng 10 hằng năm.",
+      "summary": "Học bổng hỗ trợ sinh hoạt dành cho học sinh cần quan tâm xã hội, con em gia đình đa văn hóa và người di cư từ Bắc Triều Tiên. Sau khi được Trung tâm Hành chính Phúc lợi hoặc cơ quan liên quan giới thiệu và tuyển chọn, diện giới thiệu nhận 300.000 KRW (tiểu học; THCS 500.000 / THPT 700.000 KRW), còn diện gia đình đa văn hóa (30 suất) và diện người di cư từ Bắc Triều Tiên (20 suất) nhận 700.000 KRW. Thường mở tuyển vào khoảng tháng 10 hằng năm.",
       "org": "Quỹ Phát triển Nhân tài TP. Hwaseong (화성시인재육성재단)",
       "target": "Học sinh tiểu học, THCS, THPT tại TP. Hwaseong cư trú liên tục từ 1 năm trở lên thuộc diện cơ quan giới thiệu (hộ khó khăn, gia đình đa văn hóa, v.v.)",
       "period": "Tuyển sinh định kỳ khoảng tháng 10 hằng năm",
@@ -1453,7 +1453,7 @@
     },
     "wbenhslibebook": {
       "title": "Sách điện tử và Sách nói miễn phí của Thư viện Công lập TP. Hwaseong",
-      "summary": "Không cần đến thư viện, phụ huynh và học sinh vẫn có thể đọc miễn phí khoảng 170.000 đầu sách điện tử thuê bao và nhiều sách nói trên điện thoại, máy tính bảng hoặc máy tính. Sách điện tử không giới hạn số người mượn cùng lúc nên không cần chờ đợi (10 cuốn/tháng, tự trả sau 14 ngày; tháng 10–12/2026 ưu đãi 20 cuốn/tháng); sách nói được nghe trực tuyến không giới hạn và còn hỗ trợ đề xuất mua sách mới. Rất hữu ích để rèn thói quen đọc sách và nghe sách khi di chuyển.",
+      "summary": "Không cần đến thư viện, phụ huynh và học sinh vẫn có thể đọc miễn phí khoảng 170.000 đầu sách điện tử thuê bao và nhiều sách nói trên điện thoại, máy tính bảng hoặc máy tính. Sách điện tử không giới hạn số người mượn cùng lúc nên không cần chờ đợi (10 cuốn/tháng, tự trả sau 14 ngày; tháng 10–12/2026 ưu đãi 20 cuốn/tháng); sách nói được nghe trực tuyến không giới hạn (bản tải về dùng 5 ngày) và còn được đề xuất mua sách mới (3 cuốn mỗi nửa năm). Rất hữu ích để rèn thói quen đọc sách và nghe sách khi di chuyển.",
       "org": "Thư viện Công lập TP. Hwaseong (화성시립도서관)",
       "target": "Thành viên chính thức của Thư viện Công lập TP. Hwaseong (bao gồm thẻ thiếu nhi)",
       "period": "Sử dụng quanh năm",
@@ -1462,12 +1462,12 @@
     },
     "wbenhslibdelivery": {
       "title": "Dịch vụ giao sách thư viện nhỏ · Mượn liên thư viện · Đề xuất sách mới của Thư viện TP. Hwaseong",
-      "summary": "Dịch vụ miễn phí giúp nhận sách từ thư viện khác tại thư viện công lập hoặc thư viện nhỏ tư nhân gần nhà khi nơi gần nhất không có sách cần tìm. Mượn liên thư viện (Chaekdure) và giao sách thư viện nhỏ đều cho phép mượn 3 cuốn/người trong 14 ngày. Ngoài ra, nếu thư viện chưa có sách mới muốn đọc, phụ huynh có thể đề xuất mua sách miễn phí tối đa 3 cuốn/tháng (dưới 50.000 KRW/cuốn).",
+      "summary": "Dịch vụ miễn phí giúp nhận sách từ thư viện khác tại thư viện công lập hoặc thư viện nhỏ tư nhân gần nhà khi nơi gần nhất không có sách cần tìm. Mượn liên thư viện (Chaekdure) và giao sách thư viện nhỏ đều cho phép mượn 3 cuốn/người trong 14 ngày. Ngoài ra, nếu thư viện chưa có sách mới muốn đọc, phụ huynh có thể đề xuất mua sách miễn phí tối đa 3 cuốn/tháng (dưới 50.000 KRW/cuốn). Sách mượn liên thư viện cần đến nhận trong 3 ngày sau khi sách về và có thể trả ở thư viện khác; sách giao đến thư viện nhỏ cần nhận trong 5 ngày và trả tại nơi đã nhận.",
       "org": "Thư viện Công lập TP. Hwaseong (화성시립도서관)",
       "target": "Thành viên chính thức của Thư viện Công lập TP. Hwaseong (bao gồm thẻ thiếu nhi)",
       "period": "Sử dụng quanh năm",
       "cost": "Miễn phí (mượn liên thư viện & giao sách 3 cuốn/người; đề xuất sách 3 cuốn/tháng)",
-      "how": "Tìm sách trên trang web Thư viện TP. Hwaseong hoặc ứng dụng Libropia, chọn 'Mượn liên thư viện' hoặc 'Giao sách' rồi đến nhận khi có tin nhắn thông báo"
+      "how": "Tìm sách trên trang web Thư viện TP. Hwaseong hoặc ứng dụng Libropia, chọn 'Mượn liên thư viện' hoặc 'Giao sách' rồi đến nhận khi có tin nhắn thông báo. Đề xuất mua sách mới tại mục '희망도서신청', được tổng hợp theo hai đợt mỗi tháng: ngày 1~15 và 16~cuối tháng."
     },
     "wbenhsmultichild": {
       "title": "Ưu đãi giảm giá cơ sở công cộng · Biểu diễn · Thể thao cho gia đình đông con TP. Hwaseong",
@@ -1492,13 +1492,13 @@
       "summary": "Cung cấp miễn phí dịch vụ tư vấn cá nhân/nhóm, trị liệu mỹ thuật–vui chơi và trắc nghiệm tâm lý với chuyên gia khi học sinh gặp khó khăn trong việc thích nghi trường học, quan hệ bạn bè, lệ thuộc điện thoại hoặc vấn đề gia đình. Với học sinh khó đến trung tâm, còn có dịch vụ chuyên viên đến tận nơi ('Người bạn đồng hành thanh thiếu niên') và tư vấn phụ huynh. Cơ sở Byeongjeom mở ngày thường 09:00–21:00; phân hiệu Dongtan và Hyangnam mở Thứ Hai–Thứ Năm 09:00–20:00 (Thứ Sáu đến 18:00).",
       "org": "Trung tâm Tư vấn và Phúc lợi Thanh thiếu niên TP. Hwaseong",
       "target": "Trẻ em, thanh thiếu niên từ 9–24 tuổi (bao gồm học sinh lớp 5–6) và phụ huynh tại TP. Hwaseong",
-      "period": "Hoạt động quanh năm (Byeongjeom 09–21h; Dongtan/Hyangnam T2–T5 09–20h, T6 09–18h)",
+      "period": "Hoạt động quanh năm (Byeongjeom T2–T6 09–21h; Dongtan/Hyangnam T2–T5 09–20h, T6 09–18h)",
       "cost": "Miễn phí",
       "how": "Đăng ký tiếp nhận tư vấn tại trụ sở chính Byeongjeom, phân hiệu Dongtan (tầng 2 Trung tâm Hành chính Dongtan 9-dong) hoặc Hyangnam; kết nối đường dây nóng 1388 hoạt động 24/24"
     },
     "wbenhschildvoucher": {
       "title": "Chương trình Đầu tư Dịch vụ Cộng đồng TP. Hwaseong (Voucher tâm lý · cảm xúc · âm nhạc cho trẻ em)",
-      "summary": "Chế độ voucher được chính phủ hỗ trợ chi phí giúp trẻ tiếp cận các dịch vụ tâm lý, cảm xúc, nghệ thuật và trải nghiệm phù hợp: 'Phát triển cảm xúc trẻ em' (7–12 tuổi, thu nhập dưới 120% trung vị, cho mượn nhạc cụ miễn phí và học nhạc cổ điển), 'Nâng cao khả năng tập trung' (7–12 tuổi), 'Hình thành tầm nhìn trẻ em' (7–15 tuổi) và 'Hỗ trợ tâm lý trẻ em' (dưới 18 tuổi, không xét thu nhập). Phụ huynh đồng chi trả một phần tùy mức thu nhập và có thể sử dụng tối đa 12–24 tháng.",
+      "summary": "Chế độ voucher được chính phủ hỗ trợ chi phí giúp trẻ tiếp cận các dịch vụ tâm lý, cảm xúc, nghệ thuật và trải nghiệm phù hợp: 'Phát triển cảm xúc trẻ em' (7–12 tuổi, thu nhập dưới 120% trung vị, cho mượn nhạc cụ miễn phí và học nhạc cổ điển), 'Nâng cao khả năng tập trung' (7–12 tuổi, thu nhập từ 120% trung vị trở xuống), 'Hình thành tầm nhìn trẻ em' (7–15 tuổi, từ 140% trở xuống) và 'Hỗ trợ tâm lý trẻ em' (dưới 18 tuổi, không xét thu nhập). Phụ huynh đồng chi trả một phần tùy mức thu nhập và có thể sử dụng tối đa 12–24 tháng.",
       "org": "TP. Hwaseong",
       "target": "Trẻ em, thanh thiếu niên cư trú tại TP. Hwaseong (7–12 tuổi / 7–15 tuổi / dưới 18 tuổi tùy chương trình)",
       "period": "Kiểm tra lịch tuyển hằng năm tại Trung tâm Hành chính Phúc lợi (dùng tối đa 12–24 tháng)",
@@ -1509,7 +1509,6 @@
       "title": "Cuộc thi Nhạc kịch Youth Star lần thứ 2 năm 2027",
       "summary": "Đây là cuộc thi nhạc kịch quy mô toàn quốc do Quỹ Văn hóa Guro và EMK Musical Company bảo trợ. Cuộc thi có bảng riêng dành cho học sinh tiểu học, thí sinh dự thi bằng 1 ca khúc nhạc kịch tiếng Hàn (dưới 4 phút). Đăng ký trực tuyến trên trang web đến ngày 6/1; vòng sơ loại và chung kết diễn ra tại Guro Creative Art Hall (Seoul) và có lệ phí tham gia (từ 140.000 won).",
       "org": "Hợp tác xã Nghệ thuật Green Narae (예술사회적협동조합그린나래)",
-      "place": "Guro Creative Art Hall, Seoul",
       "target": "Bảng tiểu học (sinh năm 2013~2018 · đang học tiểu học) · THCS · THPT · Đại học · Người lớn",
       "period": "Đăng ký 04/12/2026~06/01/2027 / Sơ loại bảng tiểu học 15~16/01/2027 · Chung kết 30/01",
       "cost": "Từ 140.000 won (tùy hạng mục)",
@@ -1520,7 +1519,6 @@
       "title": "[Suwon] Kịch rối tuyển tập tác phẩm Kwon Jeong-saeng",
       "summary": "Suất diễn ngày 27/12 chỉ đặt vé được đến 11 giờ ngày 26/12. Đây là vở kịch rối tuyển tập chuyển thể từ tác phẩm của nhà văn Kwon Jeong-saeng, diễn ra vào dịp nghỉ lễ Giáng sinh tại Nhà hát Kịch rối Aegiddongpul (quận Paldal, Suwon). Trẻ từ 48 tháng tuổi trở lên, học sinh tiểu học và gia đình có thể cùng thưởng thức trong 60 phút. Giá vé đồng hạng 20.000 won, giảm 20~35% khi đặt từ 2 người trở lên.",
       "org": "Nhà hát Kịch rối Aegiddongpul (애기똥풀 인형극장, quận Paldal, Suwon)",
-      "place": "Nhà hát Kịch rối Aegiddongpul, quận Paldal, Suwon",
       "target": "Từ 48 tháng tuổi trở lên (phù hợp học sinh tiểu học và gia đình)",
       "period": "25/12/2026~27/12/2026 (11:00 · 14:00)",
       "cost": "Đồng hạng 20.000 won (giảm 20~35% khi đi nhóm)",
@@ -4477,7 +4475,6 @@
       "title": "Tuyển thí sinh Cuộc thi Hùng biện Tiếng Anh Toàn cầu GSC lần thứ 1 (Mầm non, Tiểu học, THCS-THPT, Đại học, Tự do)",
       "summary": "Cuộc thi hùng biện tiếng Anh chủ đề tự do do Ban tổ chức Cuộc thi Hùng biện Tiếng Anh Toàn cầu GSC tổ chức. Học sinh lớp 5–6 tiểu học có thể tham gia bảng Khối lớp lớn theo hình thức cá nhân hoặc cặp 2 người (duo), hạn đăng ký đến ngày 22/02. Đây là sự kiện tư nhân có thu phí (cá nhân 150.000 won / cặp 260.000 won), phụ huynh vui lòng kiểm tra kỹ lịch trình và chi phí.",
       "org": "Ban tổ chức Cuộc thi Hùng biện Tiếng Anh Toàn cầu GSC",
-      "place": "Xem trang web chính thức",
       "target": "Mầm non · Tiểu học (có bảng riêng lớp 5–6) · THCS-THPT · Đại học · Tự do",
       "period": "Đăng ký 24/12/2026 ~ 22/02/2027",
       "cost": "Cá nhân 150.000 won / Cặp 2 người 260.000 won",
@@ -4488,7 +4485,6 @@
       "title": "[Nghệ sĩ đồng hành] Lấp lánh! Cổ vũ chính mình!: Workshop Mỹ thuật Tích hợp",
       "summary": "Workshop mỹ thuật tích hợp dành cho học sinh tiểu học lớp 3–6 tại Trung tâm Văn hóa Phức hợp Dongtan (tầng 2), không gian của Quỹ Văn hóa & Du lịch TP. Hwaseong. Các em sẽ sáng tạo tác phẩm từ tranh cắt dán collage và dây phát sáng EL-wire vào 10:00–12:00 thứ Bảy ngày 09/01, nhận tối đa 12 em theo thứ tự đăng ký đến ngày 08/01. Học phí miễn phí nhưng có phí nguyên vật liệu 25.000 won.",
       "org": "Quỹ Văn hóa & Du lịch TP. Hwaseong (화성시문화관광재단)",
-      "place": "Trung tâm Văn hóa Phức hợp Dongtan (Thư viện cũ) tầng 2",
       "target": "Học sinh tiểu học lớp 3–6",
       "period": "09/01/2027 (Thứ Bảy) 10:00~12:00",
       "cost": "Học phí miễn phí · Phí nguyên vật liệu 25.000 won",

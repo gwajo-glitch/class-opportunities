@@ -71,7 +71,7 @@
       "added": "2026-12-22",
       "source": "web",
       "source_url": "https://linkareer.com/activity/291275",
-      "source_name": "링커리어(국제뉴스로 교차 확인)",
+      "source_name": "링커리어",
       "past": true
     },
     {
@@ -602,7 +602,7 @@
       "added": "2026-12-22",
       "source": "web",
       "source_url": "https://ilovecontest.com/munhak/board/bbs/board.php?bo_table=contest&wr_id=5209",
-      "source_name": "엽서시문학공모전(ilovecontest)",
+      "source_name": "엽서시문학공모전",
       "past": true
     },
     {
@@ -891,7 +891,7 @@
       "added": "2026-12-22",
       "source": "web",
       "source_url": "https://ilovecontest.com/bbs/board.php?bo_table=contest&wr_id=5351",
-      "source_name": "엽서시문학공모전(ilovecontest)",
+      "source_name": "엽서시문학공모전",
       "past": true
     },
     {
@@ -1859,7 +1859,7 @@
       "added": "2026-12-22",
       "source": "web",
       "source_url": "https://ilovecontest.com/bbs/board.php?bo_table=contest&wr_id=5582",
-      "source_name": "엽서시문학공모전(ilovecontest)",
+      "source_name": "엽서시문학공모전",
       "past": true
     },
     {
@@ -2028,7 +2028,7 @@
       "added": "2026-12-22",
       "source": "web",
       "source_url": "https://ilovecontest.com/bbs/board.php?bo_table=contest&wr_id=5734",
-      "source_name": "엽서시문학공모전(ilovecontest)",
+      "source_name": "엽서시문학공모전",
       "past": true
     },
     {
@@ -2174,7 +2174,7 @@
       "added": "2026-12-22",
       "source": "web",
       "source_url": "https://ilovecontest.com/bbs/board.php?bo_table=contest&wr_id=5741",
-      "source_name": "엽서시문학공모전(ilovecontest)",
+      "source_name": "엽서시문학공모전",
       "past": true
     },
     {
@@ -2611,7 +2611,7 @@
       "added": "2026-12-22",
       "source": "web",
       "source_url": "https://ilovecontest.com/bbs/board.php?bo_table=contest&wr_id=5248",
-      "source_name": "엽서시문학공모전(ilovecontest)",
+      "source_name": "엽서시문학공모전",
       "past": true
     },
     {
@@ -3288,7 +3288,7 @@
       "added": "2026-12-22",
       "source": "web",
       "source_url": "https://ilovecontest.com/bbs/board.php?bo_table=contest&wr_id=5765",
-      "source_name": "엽서시문학공모전(ilovecontest)",
+      "source_name": "엽서시문학공모전",
       "past": true
     },
     {
@@ -3337,7 +3337,7 @@
       "added": "2026-12-22",
       "source": "web",
       "source_url": "https://ilovecontest.com/bbs/board.php?bo_table=contest&wr_id=5825",
-      "source_name": "엽서시문학공모전(ilovecontest)",
+      "source_name": "엽서시문학공모전",
       "past": true
     },
     {
@@ -3361,7 +3361,7 @@
       "added": "2026-12-22",
       "source": "web",
       "source_url": "https://ilovecontest.com/bbs/board.php?bo_table=contest&wr_id=5891",
-      "source_name": "엽서시문학공모전(ilovecontest)",
+      "source_name": "엽서시문학공모전",
       "past": true
     },
     {
@@ -3385,7 +3385,7 @@
       "added": "2026-12-22",
       "source": "web",
       "source_url": "https://ilovecontest.com/bbs/board.php?bo_table=contest&wr_id=5608",
-      "source_name": "엽서시문학공모전(ilovecontest)",
+      "source_name": "엽서시문학공모전",
       "past": true
     },
     {
@@ -3580,7 +3580,7 @@
       "added": "2026-12-22",
       "source": "web",
       "source_url": "https://ilovecontest.com/bbs/board.php?bo_table=contest&wr_id=5920",
-      "source_name": "엽서시문학공모전(ilovecontest)",
+      "source_name": "엽서시문학공모전",
       "past": true
     },
     {
@@ -4211,7 +4211,7 @@
       "added": "2026-12-22",
       "source": "web",
       "source_url": "https://ilovecontest.com/bbs/board.php?bo_table=contest&wr_id=5992",
-      "source_name": "엽서시문학공모전(ilovecontest)",
+      "source_name": "엽서시문학공모전",
       "past": true
     },
     {
@@ -5538,7 +5538,8 @@
       "pdfs": [],
       "added": "2026-12-23",
       "source": "culture_api",
-      "source_url": "https://nol.yanolja.com/ticket/products/26014728"
+      "source_url": "https://nol.yanolja.com/ticket/products/26014728",
+      "past": true
     },
     {
       "id": "cd959607f",
@@ -7609,7 +7610,7 @@
       "added": "2026-12-22",
       "source": "web",
       "source_url": "https://supple.kr/news/cmxmk2wv229ekvrxhigp7miij",
-      "source_name": "연합뉴스(전재)"
+      "source_name": "연합뉴스"
     },
     {
       "id": "w94decef1",
@@ -7703,7 +7704,7 @@
       "added": "2026-12-22",
       "source": "web",
       "source_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202612020001",
-      "source_name": "콘테스트코리아(주최 홈페이지로 자격·방법 확인)"
+      "source_name": "콘테스트코리아"
     },
     {
       "id": "w70ae3191",
@@ -7842,7 +7843,7 @@
       "added": "2026-12-22",
       "source": "web",
       "source_url": "https://newsseoul.co.kr/news/view/1065576023116397",
-      "source_name": "뉴스서울(검색)"
+      "source_name": "뉴스서울"
     },
     {
       "id": "w41629bbd",
@@ -9283,7 +9284,7 @@
       "added": "2026-12-22",
       "source": "web",
       "source_url": "https://www.hscity.go.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1019&q_bbscttSn=20230828114348330",
-      "source_name": "화성시 시정알림(2023년 안내)"
+      "source_name": "화성시 시정알림"
     },
     {
       "id": "w2b01ee46",
@@ -9376,7 +9377,7 @@
       "added": "2026-12-22",
       "source": "web",
       "source_url": "https://www.museum.go.kr/",
-      "source_name": "국립중앙박물관(검색)"
+      "source_name": "국립중앙박물관"
     },
     {
       "id": "w4757967e",
@@ -9399,7 +9400,7 @@
       "added": "2026-12-22",
       "source": "web",
       "source_url": "https://www.bokjiro.go.kr/ssis-tbu/cms/pc/news/promotion/1307645_1118.html",
-      "source_name": "복지로 안내(검색 결과)"
+      "source_name": "복지로 안내"
     },
     {
       "id": "w4da81373",
@@ -9445,7 +9446,7 @@
       "added": "2026-12-22",
       "source": "web",
       "source_url": "https://hangyo.com/mobile/article.html?no=110297",
-      "source_name": "한국교육신문(검색 결과)"
+      "source_name": "한국교육신문"
     },
     {
       "id": "w541576c9",
@@ -9469,7 +9470,7 @@
       "added": "2026-12-22",
       "source": "web",
       "source_url": "https://hsmuseum.hscity.go.kr/hsMuseum/index.jsp",
-      "source_name": "화성시역사박물관 누리집(검색 결과)"
+      "source_name": "화성시역사박물관 누리집"
     },
     {
       "id": "w576f0f25",
@@ -9539,7 +9540,7 @@
       "added": "2026-12-22",
       "source": "web",
       "source_url": "https://about.ebs.co.kr/kor/elearning/grade?tabVal=aipengtalk",
-      "source_name": "EBS 교육플랫폼 안내(검색 결과)"
+      "source_name": "EBS 교육플랫폼 안내"
     },
     {
       "id": "w5c202fc1",
@@ -9790,7 +9791,7 @@
       "how": "화성시 통합예약시스템, 선착순",
       "org": "화성국민체육센터",
       "link": "https://yeyak.hscity.go.kr/1002/3001/lectureList.do",
-      "summary": "월·수·금 저녁에 하는 농구교실이에요. 18시반은 초5부터 중학생까지이고 월 3만5천원이에요. 접수일이 일찍 열리니 통합예약시스템을 확인하세요.",
+      "summary": "월·수·금 저녁에 하는 농구교실이에요. 오후 6시에 하는 반은 초5부터 중학생까지이고 월 3만5천원이에요. 접수일이 일찍 열리니 통합예약시스템을 확인하세요.",
       "pdfs": [],
       "added": "2026-12-22",
       "source": "web",
@@ -10995,7 +10996,7 @@
       "added": "2026-12-22",
       "source": "web",
       "source_url": "https://www.iapc.or.kr",
-      "source_name": "스마트쉼센터(세부 내용은 민간 정리 글)"
+      "source_name": "스마트쉼센터"
     },
     {
       "id": "wdd2ae299",
@@ -11111,7 +11112,7 @@
       "added": "2026-12-22",
       "source": "web",
       "source_url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156506177",
-      "source_name": "정책브리핑(검색 결과)"
+      "source_name": "정책브리핑"
     },
     {
       "id": "wfb6df3f9",
