@@ -1,0 +1,3141 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>우리 반 성장 알림판</title>
+<meta property="og:title" content="우리 반 성장 알림판">
+<meta property="og:description" content="5학년에게 맞는 대회·체험·공연·지원 소식을 마감 가까운 순으로 모았어요.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23111827'/%3E%3Cg fill='none' stroke='white' stroke-width='2.4'%3E%3Crect x='7' y='7' width='8' height='8' rx='2'/%3E%3Crect x='18' y='7' width='7' height='5' rx='2'/%3E%3Crect x='18' y='15' width='7' height='10' rx='2'/%3E%3Crect x='7' y='18' width='8' height='7' rx='2'/%3E%3C/g%3E%3C/svg%3E">
+<style>
+  :root {
+    /* BentoGrids 모던 쿨 포슬린 벤토 팔레트 */
+    --bg: #F4F5F7;
+    --surface: #FFFFFF;
+    --well: #F7F8FA;
+    --well-hover: #EEF1F5;
+    --line: #E5E8EE;
+    --line-strong: #CFD5DF;
+    --ink: #111827;
+    --ink-2: #4B5563;
+    --ink-3: #5B6472;
+
+    /* D-day 5단계 색 (카드당 유일한 강조색, WCAG AA 이상) */
+    --u-crit-bg: #B91C1C;
+    --u-crit-fg: #FFFFFF;
+    --u-soon-bg: #FFF1EB;
+    --u-soon-fg: #B83A0B;
+    --u-mid-bg: #FEF6E4;
+    --u-mid-fg: #8C5308;
+    --u-calm-bg: #E7F5F2;
+    --u-calm-fg: #0F6358;
+    --u-calm-dot: #147D6F;
+    --u-far-bg: #EDF2F6;
+    --u-far-fg: #3C4F60;
+
+    /* 마감 지난 카드 회색 팔레트 (AA >= 5.2:1) */
+    --past-bg: #ECEFF3;
+    --past-well: #E4E8EE;
+    --past-line: #D8DEE7;
+    --past-ink: #4B5563;
+    --past-sub: #5B6472;
+    --past-pill-bg: #DDE2E9;
+    --past-pill-fg: #444E5B;
+
+    /* 이중 프레임 반경 & 레이어드 섀도우 */
+    --r-outer: 20px;
+    --r-card: 18px;
+    --r-inner: 13px;
+    --r-pill: 999px;
+    --shadow-bento: 0 1px 2px rgba(15, 23, 42, 0.04), 0 12px 28px -18px rgba(15, 23, 42, 0.12);
+    --shadow-card-hover: 0 2px 6px rgba(15, 23, 42, 0.05), 0 14px 28px -16px rgba(15, 23, 42, 0.16);
+
+    /* 고정 막대 높이: 스크립트가 실제 높이를 재서 넣음 */
+    --topbar-h: 60px;
+    --chips-h: 56px;
+    --feedbar-h: 110px;
+
+    --font: -apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo", "Segoe UI Variable Text", "Noto Sans KR", "Malgun Gothic", sans-serif;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font);
+    font-size: 15px;
+    line-height: 1.55;
+    letter-spacing: -0.015em;
+    font-variant-numeric: tabular-nums;
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+    -webkit-font-smoothing: antialiased;
+  }
+  button { font: inherit; color: inherit; cursor: pointer; background: none; border: 0; padding: 0; }
+  a { color: inherit; text-decoration: none; }
+  button:focus-visible, a:focus-visible, [tabindex="-1"]:focus-visible {
+    outline: 2.5px solid #111827;
+    outline-offset: 2px;
+    border-radius: 8px;
+  }
+  [hidden] { display: none !important; }
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  .skip {
+    position: absolute;
+    left: -999px;
+    top: 8px;
+    background: var(--surface);
+    color: var(--ink);
+    padding: 10px 14px;
+    border-radius: 10px;
+    border: 1px solid var(--line-strong);
+    font-weight: 700;
+    z-index: 60;
+  }
+  .skip:focus { left: 8px; }
+
+  /* 상단 앱바 */
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: rgba(244, 245, 247, 0.88);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--line);
+  }
+  .topbar-inner {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 6px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 6px 10px;
+  }
+  .brand-group {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    min-width: 0;
+    min-height: 46px;
+    flex: 1 1 9.5em;
+    text-align: left;
+  }
+  .brand-mark {
+    width: 32px;
+    height: 32px;
+    border-radius: 10px;
+    background: var(--ink);
+    color: #FFFFFF;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+  }
+  .brand-text { display: flex; flex-direction: column; min-width: 0; }
+  .brand-title {
+    font-size: 15px;
+    font-weight: 800;
+    line-height: 1.25;
+    letter-spacing: -0.025em;
+  }
+  .grade-tag:empty { display: none; }
+  .grade-tag {
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.35;
+    color: var(--ink-3);
+  }
+  .lang-switch {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px;
+    padding: 2px;
+    border-radius: 23px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+  }
+  .lang-btn {
+    min-width: 44px;
+    min-height: 40px;
+    padding: 4px 10px;
+    border-radius: var(--r-pill);
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--ink-2);
+    white-space: nowrap;
+    transition: background 0.14s ease, color 0.14s ease;
+  }
+  .lang-btn:hover { color: var(--ink); background: var(--well); }
+  .lang-btn.is-active {
+    background: var(--ink);
+    color: #FFFFFF;
+  }
+  .lang-full { display: none; }
+  html[lang="vi"] body,
+  html[lang="ru"] body {
+    word-break: normal;
+    letter-spacing: -0.005em;
+  }
+  /* 전체 컨테이너 */
+  .wrap {
+    max-width: 1180px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 16px 14px 64px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .wrap > * { min-width: 0; max-width: 100%; }
+
+  /* 상단 안내: 핵심 한 줄 + 펼쳐 보기 (소프트 앰버 틴트) */
+  .ai-notice {
+    border-radius: 14px;
+    background: #FEF8EC;
+    border: 1px solid #F2D7A1;
+    color: #6B3F05;
+    font-size: 13.5px;
+    line-height: 1.5;
+  }
+  .ai-notice summary {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    min-height: 44px;
+    padding: 9px 14px;
+    cursor: pointer;
+    list-style: none;
+    border-radius: 14px;
+  }
+  .ai-notice summary::-webkit-details-marker { display: none; }
+  .ai-notice summary:focus-visible { outline: 2.5px solid #111827; outline-offset: 2px; }
+  .ai-notice-ico { width: 18px; height: 18px; color: #B46909; flex-shrink: 0; }
+  .ai-notice-key { flex: 1; min-width: 0; font-weight: 600; }
+  .ai-notice .chev { color: #8A5A12; flex-shrink: 0; }
+  .ai-notice[open] .chev { transform: rotate(180deg); }
+  .ai-notice p { margin: 0; padding: 0 14px 12px 41px; }
+
+  /* 번역 실패·내려간 소식 같은 짧은 알림 */
+  .page-note {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px 12px;
+    padding: 9px 9px 9px 14px;
+    border-radius: 14px;
+    background: var(--surface);
+    border: 1px solid var(--line-strong);
+    font-size: 14px;
+    font-weight: 600;
+  }
+
+  /* 벤토 바깥 프레임 모듈 (20px) */
+  .bento-box {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--r-outer);
+    padding: 16px;
+    box-shadow: var(--shadow-bento);
+    min-width: 0;
+    max-width: 100%;
+    overflow: hidden;
+  }
+
+  /* 1단: 전체 폭 관심사 선택 벤토 (8개 분야 타일 + 대표 미리보기) */
+  .hero-bento {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .hero-head {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+  .hero-kicker {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2px 7px;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--ink-2);
+    letter-spacing: -0.01em;
+  }
+  .updated-meta { margin-left: auto; font-weight: 600; color: var(--ink-3); }
+  .live-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--u-calm-dot);
+    display: inline-block;
+    flex-shrink: 0;
+    animation: pulse 2.8s ease-in-out infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.32); opacity: 0.55; }
+  }
+  .hero-title {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 800;
+    line-height: 1.28;
+    letter-spacing: -0.03em;
+    color: var(--ink);
+  }
+  .hero-sub {
+    margin: 0;
+    font-size: 14px;
+    color: var(--ink-2);
+    line-height: 1.5;
+  }
+
+  /* 관심사 타일: 휴대폰 2열 → PC 4열×2행. 글자를 크게 키우면 1열로 접힘(em 기준) */
+  .interest-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 9em), 1fr));
+    gap: 9px;
+    align-items: stretch;
+  }
+  .interest-btn {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-rows: auto auto 1fr;
+    align-content: start;
+    column-gap: 9px;
+    row-gap: 1px;
+    min-width: 0;
+    padding: 11px 11px 12px;
+    border-radius: var(--r-inner);
+    background: var(--well);
+    border: 1px solid var(--line);
+    text-align: left;
+    transition: background 0.15s ease, border-color 0.15s ease, transform 0.12s ease, box-shadow 0.15s ease;
+  }
+  /* 같은 줄 타일끼리 이름·건수·예시 시작선 맞춤 */
+  @supports (grid-template-rows: subgrid) {
+    .interest-btn { grid-row: span 3; grid-template-rows: subgrid; }
+  }
+  .interest-btn:hover {
+    background: var(--well-hover);
+    border-color: var(--line-strong);
+    box-shadow: 0 4px 12px -8px rgba(15, 23, 42, 0.18);
+  }
+  .interest-btn:active { transform: scale(0.988); }
+  .interest-btn.is-active {
+    background: var(--ink);
+    border-color: var(--ink);
+    color: #FFFFFF;
+    box-shadow: 0 6px 16px -10px rgba(17, 24, 39, 0.42);
+  }
+  .interest-btn.is-empty .interest-ico { opacity: 0.62; }
+
+  .interest-ico {
+    grid-row: 1 / span 2;
+    align-self: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 9px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    color: var(--ink);
+    display: grid;
+    place-items: center;
+  }
+  .interest-ico svg { width: 17px; height: 17px; }
+  .interest-btn.is-active .interest-ico {
+    background: rgba(255, 255, 255, 0.14);
+    border-color: rgba(255, 255, 255, 0.2);
+    color: #FFFFFF;
+  }
+  .interest-name {
+    align-self: end;
+    font-size: 14px;
+    font-weight: 800;
+    line-height: 1.28;
+    letter-spacing: -0.02em;
+  }
+  .interest-count {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 9px;
+    font-size: 12.5px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--ink-3);
+  }
+  .interest-count span { white-space: nowrap; }
+  .interest-count span:first-child { color: var(--ink-2); font-weight: 700; }
+  .interest-btn.is-active .interest-count, .interest-btn.is-active .interest-count span { color: rgba(255, 255, 255, 0.84); }
+
+  /* 분야 타일 내부 대표 소식 2건 미리보기 (균일 높이 + 2줄 클램프 안전) */
+  .interest-previews {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 3px;
+    grid-column: 1 / -1;
+    margin-top: 8px;
+    min-width: 0;
+    min-height: 46px;
+    padding-top: 8px;
+    border-top: 1px solid var(--line);
+  }
+  .interest-btn.is-active .interest-previews {
+    border-top-color: rgba(255, 255, 255, 0.14);
+  }
+  .interest-preview-row {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    min-width: 0;
+    width: 100%;
+    font-size: 12.5px;
+    line-height: 1.42;
+    color: var(--ink-2);
+  }
+  .interest-preview-row.is-past-preview {
+    color: var(--ink-3);
+  }
+  .interest-preview-dot {
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background: var(--line-strong);
+    flex-shrink: 0;
+  }
+  .interest-preview-row:not(.is-past-preview) .interest-preview-dot {
+    background: var(--ink-3);
+  }
+  .interest-preview-text {
+    display: block;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    min-width: 0;
+    flex: 1;
+  }
+  .interest-btn.is-active .interest-preview-row {
+    color: rgba(255, 255, 255, 0.86);
+  }
+  .interest-btn.is-active .interest-preview-row.is-past-preview {
+    color: rgba(255, 255, 255, 0.68);
+  }
+  .interest-btn.is-active .interest-preview-dot {
+    background: rgba(255, 255, 255, 0.56);
+  }
+  .interest-preview-empty {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    font-size: 12.5px;
+    line-height: 1.45;
+    color: var(--ink-3);
+  }
+  .interest-btn.is-active .interest-preview-empty {
+    color: rgba(255, 255, 255, 0.68);
+  }
+
+  .hero-foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 6px 12px;
+    padding-top: 12px;
+    border-top: 1px solid var(--line);
+  }
+  .legend-label {
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--ink-3);
+    white-space: nowrap;
+  }
+  .all-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-height: 44px;
+    padding: 8px 18px;
+    border-radius: var(--r-pill);
+    font-size: 14px;
+    font-weight: 700;
+    background: var(--ink);
+    border: 1px solid var(--ink);
+    color: #FFFFFF;
+  }
+  .all-btn:hover { background: #263142; }
+  .err-box { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; }
+  .err-box p { margin: 0; font-size: 15px; color: var(--ink-2); }
+  .scale-legend {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px 10px;
+    font-size: 12.5px;
+    color: var(--ink-3);
+  }
+  .legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    white-space: nowrap;
+  }
+  .legend-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    display: inline-block;
+  }
+
+  /* 1.5단: 우리 동네 화성시 소식 전용 벤토 모듈 */
+  .hwaseong-bento {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .hwaseong-head {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .hwaseong-title-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .hwaseong-pin {
+    width: 28px;
+    height: 28px;
+    border-radius: 9px;
+    background: var(--well);
+    border: 1px solid var(--line);
+    color: var(--ink);
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+  }
+  .hwaseong-pin svg { width: 15px; height: 15px; }
+  .hwaseong-badge {
+    display: inline-flex;
+    align-items: center;
+    min-height: 26px;
+    padding: 2px 10px;
+    border-radius: var(--r-pill);
+    background: var(--well);
+    border: 1px solid var(--line-strong);
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--ink-2);
+    white-space: nowrap;
+  }
+  .hwaseong-sub {
+    margin: 0;
+    font-size: 14px;
+    color: var(--ink-2);
+    line-height: 1.48;
+  }
+  .hwaseong-note {
+    margin: 0;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #7A4A22;
+  }
+  /* 2단: 이번 주 마감 벤토 스트립 (PC 3열 꽉 참, 모바일 가로 스크롤) */
+  .section-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 4px 12px;
+    margin-bottom: 12px;
+  }
+  .section-title {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 800;
+    line-height: 1.3;
+    letter-spacing: -0.025em;
+    color: var(--ink);
+  }
+  .section-title:focus, .hero-title:focus { outline: none; }
+  .section-title:focus-visible, .hero-title:focus-visible { outline: 2.5px solid #111827; outline-offset: 3px; border-radius: 6px; }
+  .section-sub {
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--ink-2);
+  }
+  .head-text { display: flex; align-items: baseline; flex-wrap: wrap; gap: 2px 10px; min-width: 0; }
+  .urgent-rail {
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+    padding-bottom: 4px;
+    scroll-snap-type: x proximity;
+    -webkit-overflow-scrolling: touch;
+  }
+  .urgent-rail::-webkit-scrollbar { height: 5px; }
+  .urgent-rail::-webkit-scrollbar-thumb { background: #CFD5DF; border-radius: 999px; }
+  .urgent-card {
+    flex: 0 0 44%;
+    min-width: 0;
+    scroll-snap-align: start;
+    background: var(--surface);
+    border: 1px solid #F3D9D6;
+    border-radius: var(--r-inner);
+    padding: 9px 11px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    transition: border-color 0.15s ease, transform 0.14s ease;
+  }
+  .urgent-card:hover { border-color: #E3AFA9; transform: translateY(-1px); }
+  .urgent-card .dday { font-size: 12px; padding: 3px 7px; min-height: 0; }
+  .urgent-title {
+    font-size: 13.5px;
+    font-weight: 600;
+    line-height: 1.35;
+    color: var(--ink);
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  html:not([lang="ko"]) .urgent-title { -webkit-line-clamp: 3; }
+  /* 맨 위 구역은 낮게: 제목 줄과 안쪽 여백을 줄임 */
+  #urgentSection { background: #FFF1F0; border-color: #F6CFCB; padding: 7px 12px 10px; }
+  #urgentSection .section-head { margin-bottom: 5px; flex-wrap: nowrap; }
+  #urgentSection .section-title { font-size: 15px; }
+  #urgentAll { position: relative; flex: 0 0 auto; min-height: 28px; padding: 2px 10px; font-size: 13px; }
+  /* 보이는 크기는 그대로, 손가락이 닿는 높이만 44px */
+  #urgentAll::after { content: ""; position: absolute; inset: -11px 0 -7px; }
+
+  /* 고정 미니 관심사 탭 필터 */
+  .sticky-chips {
+    position: sticky;
+    top: var(--topbar-h);
+    z-index: 30;
+    background: rgba(244, 245, 247, 0.92);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    padding: 3px 0;
+    margin: 0 -5px;
+    min-width: 0;
+    overflow: hidden;
+  }
+  .chip-scroll {
+    position: relative;
+    display: flex;
+    gap: 6px;
+    overflow-x: auto;
+    max-width: 100%;
+    padding: 5px;               /* 초점 테두리가 잘리지 않을 여유 */
+    scrollbar-width: none;
+  }
+  .chip-scroll::-webkit-scrollbar { display: none; }
+  .chip {
+    flex: 0 0 auto;
+    min-height: 40px;
+    padding: 6px 14px;
+    border-radius: var(--r-pill);
+    background: var(--surface);
+    color: var(--ink-2);
+    font-size: 14px;
+    font-weight: 600;
+    border: 1px solid var(--line);
+    white-space: nowrap;
+    transition: background 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+  }
+  .chip:hover { border-color: var(--line-strong); color: var(--ink); }
+  .chip.is-active {
+    background: var(--ink);
+    color: #FFFFFF;
+    border-color: var(--ink);
+  }
+
+  /* D-day 5단계 배지 (카드당 유일한 강조색) */
+  .dday {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 26px;
+    padding: 1px 9px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+  .dday-crit { background: var(--u-crit-bg); color: var(--u-crit-fg); }
+  .dday-soon { background: var(--u-soon-bg); color: var(--u-soon-fg); }
+  .dday-mid  { background: var(--u-mid-bg);  color: var(--u-mid-fg); }
+  .dday-calm { background: var(--u-calm-bg); color: var(--u-calm-fg); }
+  .dday-far  { background: var(--u-far-bg);  color: var(--u-far-fg); }
+  .dday-past { background: var(--past-pill-bg); color: var(--past-pill-fg); }
+
+  /* 3단: 하단 소식 카드 그리드 (PC 3열 / 태블릿 2열 / 모바일 1열) */
+  .feed-section {
+    scroll-margin-top: var(--topbar-h);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .feed-bar {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 9px 14px;
+    padding: 0 2px;
+  }
+  .feed-bar .head-text { flex: 1 1 auto; }
+
+  /* 찾기: 검색 + 조건 (분야와 함께 걸림) */
+  .finder { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; min-width: 0; max-width: 100%; }
+  .search-box {
+    position: relative;
+    display: flex;
+    align-items: center;
+    flex: 1 1 100%;
+    min-width: 0;
+    padding-right: 3px;
+    border-radius: 12px;
+    border: 1px solid var(--line-strong);
+    background: var(--surface);
+  }
+  .search-box svg { position: absolute; left: 13px; top: 50%; width: 17px; height: 17px; margin-top: -8.5px; color: var(--ink-3); pointer-events: none; }
+  .search-box input {
+    flex: 1 1 0;
+    width: 0;
+    min-width: 0;
+    min-height: 42px;
+    padding: 7px 8px 7px 37px;
+    border-radius: 11px;
+    border: 0;
+    background: transparent;
+    color: var(--ink);
+    font: inherit;
+    font-size: 16px;
+    text-overflow: ellipsis;
+  }
+  .search-box input::placeholder { color: var(--ink-3); opacity: 1; }
+  .search-box input::-webkit-search-cancel-button { display: none; }
+  .clear-btn {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    min-height: 40px;
+    padding: 4px 11px;
+    border-radius: 10px;
+    background: var(--well);
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--ink);
+  }
+  .clear-btn:hover { background: var(--well-hover); }
+  .search-box input:focus-visible { outline: 2.5px solid #111827; outline-offset: 2px; }
+  .filter-row { display: flex; flex-wrap: wrap; gap: 6px; min-width: 0; }
+  .filter-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    min-height: 40px;
+    padding: 5px 11px;
+    border-radius: 11px;
+    background: var(--surface);
+    border: 1px solid var(--line-strong);
+    color: var(--ink-2);
+    font-size: 13.5px;
+    font-weight: 700;
+    transition: background 0.14s ease, border-color 0.14s ease;
+  }
+  .filter-btn:hover { color: var(--ink); border-color: #B8C1CE; }
+  .filter-btn.is-active { background: var(--ink); border-color: var(--ink); color: #FFFFFF; }
+
+  .card-grid {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+    align-items: stretch;
+  }
+  .list-more { grid-column: 1 / -1; min-height: 1px; }
+  .list-more .all-btn { width: 100%; min-height: 48px; margin: 0; }
+
+  .feed-divider {
+    grid-column: 1 / -1;
+    padding: 11px 16px;
+    border-radius: var(--r-inner);
+    background: #E6EAF0;
+    border: 1px solid var(--past-line);
+    color: var(--past-ink);
+    font-size: 13.5px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-top: 4px;
+  }
+
+  .opp-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--r-card);
+    box-shadow: var(--shadow-bento);
+    padding: 16px;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    cursor: pointer;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  }
+  .opp-card:hover { border-color: var(--line-strong); box-shadow: var(--shadow-card-hover); }
+  .opp-card.is-past { background: var(--past-bg); border-color: var(--past-line); box-shadow: none; }
+  .opp-card.is-past:hover { border-color: #C4CCD7; box-shadow: none; }
+
+  .row-top { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 8px; }
+  .row-date { font-size: 13.5px; font-weight: 700; color: var(--ink-2); }
+  .row-field { margin-left: auto; font-size: 13px; font-weight: 600; color: var(--ink-3); }
+  .new-flag {
+    display: inline-flex;
+    align-items: center;
+    min-height: 24px;
+    padding: 0 8px;
+    border-radius: 8px;
+    border: 1.5px solid var(--ink);
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--ink);
+    background: var(--surface);
+  }
+  .saved-mark { display: inline-flex; color: var(--ink); }
+  .saved-mark svg { width: 16px; height: 16px; fill: currentColor; }
+
+  .row-head { display: flex; flex-direction: column; gap: 1px; }
+  .row-lead { font-size: 13px; font-weight: 600; color: var(--ink-3); }
+  .row-title-btn { display: block; width: 100%; text-align: left; }
+  .row-title {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 800;
+    line-height: 1.4;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+  }
+  .row-summary {
+    margin: 0;
+    font-size: 14px;
+    color: var(--ink-2);
+    line-height: 1.52;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  /* 대상·비용·주최: 이름표와 값으로 나눠 훑어보기 쉽게 */
+  .fact-list {
+    display: grid;
+    grid-template-columns: max-content minmax(0, 1fr);
+    gap: 3px 10px;
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.45;
+  }
+  .fact-list dt { color: var(--ink-3); font-weight: 600; }
+  .fact-list dd { margin: 0; color: var(--ink); font-weight: 600; min-width: 0; }
+  .opp-card .fact-list dd.is-minor {
+    color: var(--ink-2);
+    font-weight: 500;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  /* 휴대폰에서 칸보다 긴 카드: 마감일과 버튼이 한 번에 보이게 덜 중요한 글만 줄임(제목·대상·비용은 그대로) */
+  .opp-card.is-brief .row-summary { -webkit-line-clamp: 1; }
+  .opp-card.is-briefer .row-summary { display: none; }
+  /* 다 보여 주고도 빈자리가 크면 버튼을 글 가까이 둠 */
+  .opp-card.is-short .row-actions { margin-top: 0; }
+  /* PC에서 남는 높이에 넣는 일정·신청 방법(넘치면 끝을 줄임) */
+  .row-more {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.45;
+    color: var(--ink-2);
+    font-weight: 500;
+    display: -webkit-box;
+    -webkit-line-clamp: var(--more-lines, 1);
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .row-more b { margin-right: 8px; color: var(--ink-3); font-weight: 600; }
+  .is-past .row-more, .is-past .row-more b { color: var(--past-sub); }
+  /* 긴 언어: 이름표 옆에서 시작해 다음 줄부터 카드 전체 폭을 씀 */
+  html:not([lang="ko"]) .opp-card .fact-list { display: block; }
+  html:not([lang="ko"]) .opp-card .fact-list dt { float: left; margin-right: 8px; }
+  html:not([lang="ko"]) .opp-card .fact-list dd { display: block; margin-bottom: 4px; overflow: visible; }
+  html[lang] .opp-card.is-brief .fact-list dd.is-minor { display: block; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+  .cost-flag {
+    display: inline-block;
+    margin-right: 6px;
+    padding: 0 6px;
+    border-radius: 6px;
+    background: var(--ink);
+    color: #FFFFFF;
+    font-size: 12px;
+    font-weight: 800;
+    line-height: 1.6;
+  }
+  .is-past .row-date, .is-past .row-field, .is-past .row-lead, .is-past .row-summary,
+  .is-past .fact-list dt, .is-past .fact-list dd, .is-past .row-source { color: var(--past-sub); }
+  .is-past .row-title { color: var(--past-ink); }
+  .is-past .cost-flag { background: #5B6472; }
+
+  /* 이동 버튼 줄 (카드 아래쪽 정렬) */
+  .row-actions {
+    margin-top: auto;
+    padding-top: 11px;
+    border-top: 1px solid var(--line);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px 10px;
+    flex-wrap: wrap;
+  }
+  .opp-card.is-past .row-actions { border-top-color: var(--past-line); }
+  .row-source { font-size: 13px; color: var(--ink-3); min-width: 0; }
+  .row-source.is-school { color: var(--ink); font-weight: 700; }
+  .action-links { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+  .btn-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    min-height: 42px;
+    padding: 6px 13px;
+    border-radius: 11px;
+    font-size: 14px;
+    font-weight: 700;
+    background: var(--well);
+    color: var(--ink);
+    border: 1px solid var(--line-strong);
+    transition: background 0.14s ease, border-color 0.14s ease;
+  }
+  .btn-link:hover { background: var(--well-hover); border-color: #B8C1CE; }
+  .btn-link svg { width: 15px; height: 15px; flex-shrink: 0; }
+  .opp-card.is-past .btn-link { background: var(--past-well); border-color: #C7CFD9; color: var(--past-ink); }
+  .chev { width: 16px; height: 16px; transition: transform 0.18s ease; }
+
+  /* 카드 클릭 → 상세 팝업. 마감일·닫기와 버튼 줄은 고정, 내용만 스크롤 */
+  .opp-dialog {
+    width: min(640px, calc(100% - 24px));
+    max-height: min(88vh, 900px);
+    max-height: min(88dvh, 900px);
+    padding: 0;
+    border: 1px solid var(--line);
+    border-radius: var(--r-outer);
+    background: var(--surface);
+    color: var(--ink);
+    box-shadow: 0 24px 60px -20px rgba(15, 23, 42, 0.35);
+    overflow: hidden;
+  }
+  .opp-dialog[open] { display: flex; flex-direction: column; }
+  .opp-dialog::backdrop { background: rgba(15, 23, 42, 0.45); backdrop-filter: blur(2px); }
+  .dlg-bar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 10px 10px 20px;
+    border-bottom: 1px solid var(--line);
+    flex-shrink: 0;
+  }
+  .dlg-bar-text { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 8px; flex: 1; min-width: 0; }
+  .dlg-close {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 1px solid var(--line);
+    background: var(--well);
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+  }
+  .dlg-close svg { width: 18px; height: 18px; }
+  .dlg-close:hover { background: var(--well-hover); }
+  .dlg-scroll { overflow-y: auto; overscroll-behavior: contain; padding: 16px 20px 18px; display: flex; flex-direction: column; gap: 12px; min-height: 0; }
+  .dlg-title { margin: 0; font-size: 20px; font-weight: 800; line-height: 1.38; letter-spacing: -0.02em; }
+  .dlg-summary { margin: 0; font-size: 15px; color: var(--ink-2); line-height: 1.62; }
+  .dlg-past { margin: 0; padding: 9px 12px; border-radius: 11px; background: var(--past-bg); color: var(--past-ink); font-size: 14px; font-weight: 600; }
+  .dlg-facts { padding: 13px 14px; border-radius: var(--r-inner); background: var(--well); border: 1px solid var(--line); gap: 8px 14px; font-size: 14.5px; }
+  .dlg-facts.is-stack { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+  .dlg-facts.is-stack dd { margin-bottom: 8px; }
+  .dlg-facts dt { white-space: pre-line; }
+  .dlg-facts dd { font-weight: 500; overflow-wrap: anywhere; }
+  .dlg-foot {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 12px 20px;
+    border-top: 1px solid var(--line);
+    flex-shrink: 0;
+  }
+  .dlg-foot .action-links { flex: 1 1 auto; gap: 8px; }
+  .dlg-foot .btn-link { min-height: 44px; }
+  .dlg-foot .btn-link.is-main { background: var(--ink); border-color: var(--ink); color: #FFFFFF; }
+  .dlg-foot .btn-link.is-main:hover { background: #263142; }
+  .btn-tool[aria-pressed="true"] svg { fill: currentColor; }
+  /* 글자를 크게 키워 고정된 줄이 내용을 밀어내면(is-loose), 화면이 낮으면(아래 @media) 창 전체를 스크롤 */
+  .opp-dialog.is-loose { overflow: auto; scroll-padding-top: 5.5em; }
+  .opp-dialog.is-loose[open] { display: block; }
+  .is-loose .dlg-bar { position: sticky; top: 0; z-index: 1; background: var(--surface); }
+  .is-loose .dlg-scroll { overflow: visible; }
+  @media (max-height: 520px) {
+    .opp-dialog { overflow: auto; }
+    .opp-dialog[open] { display: block; }
+    .dlg-bar { position: sticky; top: 0; background: var(--surface); }
+    .dlg-scroll { overflow: visible; }
+  }
+  body.dlg-open { overflow: hidden; }
+
+  /* 우리 동네 화성시 소식: 파스텔 주황 톤 (화성시 상징색) */
+  .hwaseong-bento { background: #FFF4EA; border-color: #F8D9BD; }
+  .hwaseong-pin { background: #FFE3CA; border-color: #F6C9A0; color: #B4530F; }
+  .hwaseong-badge { background: #FFE3CA; border-color: #F6C9A0; color: #9A4A0E; }
+  .hwaseong-sub { color: #6B4A33; }
+  .hwaseong-bento .opp-card { border-color: #F8D9BD; box-shadow: none; }
+  .hwaseong-bento .opp-card:hover { background: #FFFBF7; border-color: #F1BE91; }
+  .hwaseong-bento .opp-card.is-past { border-color: var(--past-line); }
+
+  /* 공모전·대회 목록: 칸 안에서 스크롤 */
+  .feed-scroll {
+    max-height: min(70vh, 760px);
+    max-height: clamp(340px, calc(100dvh - var(--topbar-h) - var(--chips-h) - var(--feedbar-h) - 40px), 780px);
+    overflow-y: auto;
+    padding: 12px;
+    background: var(--well);
+    border: 1px solid var(--line);
+    border-radius: var(--r-outer);
+    box-shadow: inset 0 -14px 14px -14px rgba(15, 23, 42, 0.18);
+    scrollbar-width: thin;
+    scrollbar-color: var(--line-strong) transparent;
+  }
+  .feed-scroll:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+  .feed-scroll::-webkit-scrollbar { width: 8px; }
+  .feed-scroll::-webkit-scrollbar-thumb { background: var(--line-strong); border-radius: 8px; }
+  .hs-scroll { max-height: min(64vh, 700px); background: transparent; padding: 2px 4px 2px 2px; border: 0; border-radius: var(--r-inner); box-shadow: inset 0 -14px 14px -14px rgba(154, 74, 14, 0.22); scrollbar-color: #F1BE91 transparent; }
+  .hs-scroll::-webkit-scrollbar-thumb { background: #F1BE91; }
+
+  /* 빈 상태 · 오류 상태 */
+  .empty-box {
+    grid-column: 1 / -1;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--r-outer);
+    padding: 40px 20px;
+    text-align: center;
+    color: var(--ink-2);
+    line-height: 1.65;
+  }
+  .empty-box strong { color: var(--ink); }
+  .empty-box p { margin: 0 0 14px; font-size: 15px; }
+
+  /* 4단: 푸터 벤토 모듈 */
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .footer-well {
+    background: var(--well);
+    border: 1px solid var(--line);
+    border-radius: var(--r-inner);
+    padding: 16px;
+  }
+  .footer-sub {
+    margin: 6px 0 12px;
+    font-size: 14px;
+    color: var(--ink-2);
+    line-height: 1.55;
+  }
+  .ext-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .ext-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    min-height: 44px;
+    padding: 7px 14px;
+    border-radius: 11px;
+    background: var(--surface);
+    border: 1px solid var(--line-strong);
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--ink);
+  }
+  .ext-link:hover { background: var(--well-hover); }
+  .notice-list {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    font-size: 13.5px;
+    color: var(--ink-2);
+    line-height: 1.6;
+  }
+  .notice-list p { margin: 0; }
+  .notice-list strong { color: var(--ink); }
+
+  .ext-link::after { content: "↗"; white-space: nowrap; }
+  .dlg-nolink { display: flex; flex-wrap: wrap; align-items: center; gap: 9px 12px; padding: 12px 14px; border: 1px solid var(--line-strong); border-radius: var(--r-inner); }
+  .dlg-nolink p { flex: 1 1 14em; margin: 0; font-size: 14.5px; font-weight: 600; color: var(--ink-2); line-height: 1.5; }
+  .dlg-msg { flex: 1 1 100%; margin: 0; font-size: 14px; font-weight: 600; color: var(--u-calm-fg); }
+  .dlg-msg:empty { display: none; }
+  .no-stick .topbar, .no-stick .sticky-chips { position: static; }
+  .is-error .hero-kicker, .is-error .hero-sub, .is-error #tiles, .is-error #heroFoot,
+  .is-error #stickyChipsNav, .is-error #feedSection, .is-error #hwaseongSection, .is-error #urgentSection { display: none; }
+
+  @media (max-width: 679px) {
+    .bento-box { padding: 14px; }
+    .hero-bento { gap: 13px; }
+    /* 휴대폰: 목록을 칸 안에 가두지 않고 페이지로 내려 봄. 10건씩 '더 보기' */
+    .feed-scroll { max-height: none; overflow: visible; box-shadow: none; }
+    /* 휴대폰: 분야명은 아이콘 옆(긴 언어는 두 줄), 건수는 타일 전체 폭 */
+    .interest-btn { column-gap: 7px; padding-left: 10px; padding-right: 10px; }
+    .interest-ico { grid-row: 1; width: 30px; height: 30px; }
+    .interest-ico svg { width: 15px; height: 15px; }
+    .interest-name { align-self: center; font-size: 13.5px; }
+    .interest-count { grid-column: 1 / -1; margin-top: 5px; }
+    html:not([lang="ko"]) .interest-name { font-size: 13px; }
+    /* 긴 언어의 예시는 한 개를 두 줄로 */
+    html:not([lang="ko"]) .interest-preview-row + .interest-preview-row { display: none; }
+    html:not([lang="ko"]) .interest-preview-row { align-items: flex-start; }
+    html:not([lang="ko"]) .interest-preview-dot { margin-top: 7px; }
+    html:not([lang="ko"]) .interest-preview-text { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; white-space: normal; }
+    /* 좁은 화면의 긴 언어: 목록 머리는 건수만 */
+    html:not([lang="ko"]) .sort-note { display: none; }
+    .filter-btn { padding-left: 10px; padding-right: 10px; }
+    .dlg-foot .action-links { flex-basis: 100%; }
+    .dlg-foot .action-links .btn-link { flex: 1 1 auto; }
+    .dlg-foot .btn-tool { flex: 1 1 auto; }
+    /* 조건은 분야 메뉴처럼 한 줄로 옆으로 넘김: 목록이 보이는 높이를 지킴 */
+    .filter-row { flex: 1 1 100%; flex-wrap: nowrap; overflow-x: auto; margin: -5px; padding: 5px; scrollbar-width: none; max-width: calc(100% + 10px); }
+    .filter-row::-webkit-scrollbar { display: none; }
+    .filter-row .filter-btn { flex: 0 0 auto; white-space: nowrap; }
+    /* 분야를 골랐을 때 건수는 늘 이름 아랫줄: 건수가 짧아져도 버튼 줄이 움직이지 않음 */
+    .feed-bar.is-cat .head-text { flex-direction: column; gap: 1px; }
+  }
+
+  /* 태블릿 (680px~): 관심사 2열, 카드 2열 */
+  @media (min-width: 680px) {
+    .topbar-inner { padding: 7px 22px; }
+    .brand-group { flex: 0 1 auto; }
+    .brand-text { flex-direction: row; align-items: center; flex-wrap: wrap; gap: 0 10px; }
+    .brand-title { font-size: 17px; }
+    .grade-tag { font-size: 13px; }
+    .lang-full { display: inline; }
+    .lang-short { display: none; }
+    .wrap { padding: 20px 22px 72px; gap: 18px; }
+    .bento-box { padding: 22px 24px; }
+    .hero-title { font-size: 26px; }
+    .hero-sub { font-size: 15px; }
+    .interest-grid { grid-template-columns: repeat(auto-fit, minmax(max(14em, (100% - 11px) / 2), 1fr)); gap: 11px; }
+    .interest-btn { padding: 13px 14px; }
+    .interest-name { font-size: 15px; }
+    .interest-count { font-size: 13px; }
+    .card-grid { grid-template-columns: repeat(auto-fit, minmax(max(17em, (100% - 14px) / 2), 1fr)); gap: 14px; }
+    .urgent-rail {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+      overflow: visible;
+      padding-bottom: 0;
+    }
+    .urgent-card { min-width: 0; }
+    .chip-scroll { flex-wrap: wrap; overflow: visible; }
+    .finder { flex: 0 0 auto; }
+    /* 긴 언어·좁은 창은 제목 줄과 찾기 줄을 늘 나눠, 조건을 눌러도 버튼이 옮겨 다니지 않게 함 */
+    .feed-bar .head-text { flex-basis: 100%; }
+    .search-box { flex: 0 1 auto; width: 290px; }
+    .search-box input { font-size: 14px; }
+    html:not([lang="ko"]) .search-box { width: 320px; }
+    /* 옆 카드보다 짧은 카드는 남는 높이만큼 요약을 더 보여 줌 */
+    .row-summary { -webkit-line-clamp: var(--sum-lines, 2); }
+    .dlg-foot .btn-tool { padding-left: 11px; padding-right: 11px; }
+  }
+
+  /* 데스크톱 (980px~): 관심사 4열×2행 + 3열 카드 */
+  @media (min-width: 980px) {
+    html[lang="ko"] .feed-bar { flex-wrap: nowrap; min-height: 52px; }
+    html[lang="ko"] .feed-bar .head-text { flex: 1 1 auto; }
+    html[lang="ko"] .finder { flex: 0 0 auto; flex-wrap: nowrap; }
+    .interest-grid { grid-template-columns: repeat(auto-fit, minmax(max(11em, (100% - 36px) / 4), 1fr)); gap: 12px; }
+    .urgent-rail { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px; }
+    .card-grid { grid-template-columns: repeat(auto-fill, minmax(max(17em, (100% - 28px) / 3), 1fr)); }
+    .footer-grid { grid-template-columns: 1.05fr 1.95fr; gap: 14px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .live-dot { animation: none; }
+    .chev { transition: none; }
+    *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" id="skipLink" href="#main">본문으로 건너뛰기</a>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <button type="button" class="brand-group" id="brandBtn" aria-label="맨 위로 이동하고 전체 소식 보기">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="5" rx="2"/><rect x="13" y="10" width="8" height="11" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/></svg>
+      </span>
+      <span class="brand-text">
+        <span class="brand-title" id="brandTitle">우리 반 성장 알림판</span>
+        <span class="grade-tag" id="gradeTag">배움과 체험 소식 모음</span>
+      </span>
+    </button>
+    <div class="lang-switch" id="langSwitch" role="group" aria-label="언어 선택">
+      <button type="button" class="lang-btn is-active" data-lang="ko" lang="ko" aria-pressed="true">한국어</button>
+      <button type="button" class="lang-btn" data-lang="vi" lang="vi" aria-pressed="false" aria-label="Tiếng Việt"><span class="lang-short">Việt</span><span class="lang-full">Tiếng Việt</span></button>
+      <button type="button" class="lang-btn" data-lang="ru" lang="ru" aria-pressed="false" aria-label="Русский"><span class="lang-short">Рус</span><span class="lang-full">Русский</span></button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="main" tabindex="-1">
+  <!-- 7일 안 마감: 맨 위 작은 카드 -->
+  <section class="bento-box" id="urgentSection" aria-labelledby="urgentTitle" hidden>
+    <div class="section-head">
+      <div class="head-text">
+        <h2 class="section-title" id="urgentTitle">곧 마감이에요</h2>
+        <span class="section-sub" id="urgentCount"></span>
+      </div>
+      <button type="button" class="filter-btn" id="urgentAll" hidden></button>
+    </div>
+    <div class="urgent-rail" id="urgentRail"></div>
+  </section>
+
+  <!-- 안내: 꼭 볼 한 줄만 먼저, 나머지는 펼쳐 보기 -->
+  <details class="ai-notice" id="aiNotice">
+    <summary>
+      <svg class="ai-notice-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+      <span class="ai-notice-key" id="aiNoticeKey">AI가 모은 소식이라 빠지거나 다를 수 있어요. 신청 전에 원문과 e알리미도 꼭 확인해 주세요.</span>
+      <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"/></svg>
+    </summary>
+    <p id="aiNoticeBody"></p>
+  </details>
+
+  <div class="page-note" id="pageNote" role="status" hidden></div>
+
+  <!-- 상단 풀폭 관심사 선택 벤토 (PC 4열×2행, 각 타일 대표 2건 미리보기) -->
+  <section class="bento-box hero-bento" aria-labelledby="heroTitle">
+    <div class="hero-head">
+      <div class="hero-kicker"><span class="live-dot" aria-hidden="true"></span><span id="liveSummary">진행 중인 소식을 불러오고 있어요</span><span class="updated-meta" id="updated"></span></div>
+      <h1 class="hero-title" id="heroTitle" tabindex="-1">우리 아이는 무엇을 좋아하나요?</h1>
+      <p class="hero-sub" id="heroSub">분야를 누르면 마감 가까운 순으로 보여 드려요.</p>
+    </div>
+
+    <div class="err-box" id="errBox" role="alert" hidden></div>
+
+    <div class="interest-grid" id="tiles" role="group" aria-label="관심 분야 선택"></div>
+
+    <div class="hero-foot" id="heroFoot">
+      <span class="legend-label" id="legendLabel">남은 기간 안내</span>
+      <div class="scale-legend" id="scaleLegend" aria-label="남은 기간 색 안내">
+        <span class="legend-item"><span class="legend-dot" style="background:#B91C1C"></span><span id="legendCrit">D-3·오늘</span></span>
+        <span class="legend-item"><span class="legend-dot" style="background:#DC4A15"></span><span id="legendSoon">D-7</span></span>
+        <span class="legend-item"><span class="legend-dot" style="background:#C2780A"></span><span id="legendMid">D-14</span></span>
+        <span class="legend-item"><span class="legend-dot" style="background:#147D6F"></span><span id="legendCalm">D-29</span></span>
+        <span class="legend-item"><span class="legend-dot" style="background:#586F82"></span><span id="legendFar">여유</span></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 하단 소식 벤토 카드 그리드 (PC 3열 / 태블릿 2열 / 모바일 1열) -->
+  <section class="feed-section" id="feedSection" aria-labelledby="feedHeading">
+    <!-- 분야 바꾸기: 이 구역을 보는 동안만 위에 고정 -->
+    <nav class="sticky-chips" id="stickyChipsNav" aria-label="관심사 바꾸기">
+      <div class="chip-scroll" id="chips"></div>
+    </nav>
+
+    <div class="feed-bar" id="feedBar">
+      <div class="head-text">
+        <h2 class="section-title" id="feedHeading" tabindex="-1">전체 소식</h2>
+        <span class="section-sub" id="feedStats" role="status"></span>
+      </div>
+      <div class="finder">
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg>
+          <input type="search" id="searchInput" autocomplete="off" enterkeyhint="search" maxlength="60">
+          <button type="button" class="clear-btn" id="clearBtn" hidden>지우기</button>
+        </div>
+        <div class="filter-row" id="filters" role="group"></div>
+      </div>
+    </div>
+
+    <div class="feed-scroll" id="feedScroll" tabindex="0" aria-labelledby="feedHeading">
+      <ul class="card-grid" id="cards">
+        <li class="empty-box"><p id="initialLoading">소식을 불러오고 있어요…</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 우리 동네 화성시 소식 전용 벤토 모듈 -->
+  <section class="bento-box hwaseong-bento" id="hwaseongSection" aria-labelledby="hwaseongTitle" hidden>
+    <div class="hwaseong-head">
+      <div class="hwaseong-title-row">
+        <span class="hwaseong-pin" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6-5.3-6-11a6 6 0 1 1 12 0c0 5.7-6 11-6 11z"/><circle cx="12" cy="10" r="2.3"/></svg>
+        </span>
+        <h2 class="section-title" id="hwaseongTitle">우리 동네 화성시 소식</h2>
+        <span class="hwaseong-badge" id="hwaseongCount"></span>
+      </div>
+      <p class="hwaseong-sub" id="hwaseongSub">가까워서 바로 참여하기 좋은 화성시 행사·강좌·대회예요</p>
+      <p class="hwaseong-note" id="hwaseongScope" hidden></p>
+      <p class="hwaseong-note" id="hwaseongNote" hidden></p>
+    </div>
+    <div class="feed-scroll hs-scroll" id="hwaseongScroll" tabindex="0" aria-labelledby="hwaseongTitle">
+      <ul class="card-grid" id="hwaseongGrid"></ul>
+    </div>
+  </section>
+
+  <!-- 소식 상세 팝업 -->
+  <dialog class="opp-dialog" id="oppDialog" aria-labelledby="oppDialogTitle"></dialog>
+
+  <!-- 푸터 벤토 모듈 -->
+  <footer class="bento-box">
+    <div class="footer-grid">
+      <section class="footer-well" aria-labelledby="moreTitle">
+        <h2 class="section-title" id="moreTitle">더 많은 공모전이 궁금하다면</h2>
+        <p class="footer-sub" id="footerSub">초등학생이 참여할 수 있는 공모전을 모아 둔 외부 사이트예요. 누르면 해당 사이트로 이동해요.</p>
+        <div class="ext-links">
+          <a class="ext-link" id="extWevity" href="https://www.wevity.com/?c=find&amp;cidx=31&amp;gub=2" target="_blank" rel="noopener noreferrer">위비티 · 어린이·초등</a>
+          <a class="ext-link" id="extContest" href="https://www.contestkorea.com/boad/bd_boad/egolist.php?bd=8" target="_blank" rel="noopener noreferrer">콘테스트코리아 · 청소년</a>
+        </div>
+      </section>
+      <div class="footer-well notice-list" id="footerNotices">
+        <p><strong id="notice1Strong">공개된 소식만 모았어요.</strong><span id="notice1Body"> 누구나 볼 수 있는 누리집과 공공데이터에서 고른 소식이에요. 학교로 온 공문은 싣지 않아요.</span></p>
+        <p><strong id="notice2Strong">학교 공식 안내가 우선이에요.</strong><span id="notice2Body"> 이 모음판은 편하게 훑어보시라고 만든 참고용이에요. e알리미 내용은 수집하지 않아 일부 안내가 누락될 수 있으니 e알리미도 함께 참고해 주세요. 일정·비용·신청 방법은 바뀔 수 있으니 신청 전에 학교 공식 안내와 주최 측 안내를 꼭 확인해 주세요. 업체 행사나 유료 프로그램, 공공기관 소식은 학교가 권장하는 것이 아니에요.</span></p>
+        <p id="notice3"></p>
+      </div>
+    </div>
+  </footer>
+</main>
+
+<script>
+'use strict';
+/* ---------- 정적 아이콘(데이터 아님: 고정 SVG만 innerHTML 사용) ---------- */
+const S = 'viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"';
+const ICON = {
+  art:   `<svg ${S}><circle cx="13.5" cy="6.5" r=".8" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".8" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".8" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".8" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.9 0 1.6-.7 1.6-1.6 0-.4-.2-.8-.4-1.1-.3-.3-.4-.7-.4-1.1 0-.9.7-1.6 1.6-1.6H16c3.3 0 6-2.7 6-6 0-4.9-4.5-8.6-10-8.6z"/></svg>`,
+  book:  `<svg ${S}><path d="M2 4h6a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h7z"/></svg>`,
+  sci:   `<svg ${S}><path d="M9 3h6"/><path d="M10 3v6.5L4.8 19a2 2 0 0 0 1.7 3h11a2 2 0 0 0 1.7-3L14 9.5V3"/><path d="M8.5 14h7"/></svg>`,
+  code:  `<svg ${S}><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>`,
+  ball:  `<svg ${S}><circle cx="12" cy="12" r="9"/><path d="M6.3 6.3l11.4 11.4"/><path d="M17.7 6.3L6.3 17.7"/></svg>`,
+  ticket:`<svg ${S}><path d="M3 9a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v1a2 2 0 0 0 0 4v1a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-1a2 2 0 0 0 0-4V9z"/><path d="M13 7v10"/></svg>`,
+  tent:  `<svg ${S}><path d="M3 20h18L12 4 3 20z"/><path d="M12 13v7"/></svg>`,
+  gift:  `<svg ${S}><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg>`,
+  doc:   `<svg ${S}><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><rect x="8" y="12" width="8" height="2.4" rx=".5" fill="currentColor" stroke="none"/><path d="M8 17.5h5"/></svg>`,
+  ext:   `<svg ${S}><path d="M8 16L17 7"/><path d="M9 7h8v8"/></svg>`,
+  save:  `<svg ${S}><path d="M6 4h12v16l-6-4.4L6 20z"/></svg>`,
+  share: `<svg ${S}><path d="M12 15V4"/><path d="M8 7.5L12 3.5l4 4"/><path d="M5 12v7a1.5 1.5 0 0 0 1.5 1.5h11A1.5 1.5 0 0 0 19 19v-7"/></svg>`,
+  close: `<svg ${S}><path d="M6 6l12 12"/><path d="M18 6L6 18"/></svg>`
+};
+
+const CATS = [
+  { id: "예술",       short: "예술(음악·미술)", icon: "art" },
+  { id: "글쓰기/독서", short: "글쓰기/독서",    icon: "book" },
+  { id: "과학/발명",   short: "과학/발명",      icon: "sci" },
+  { id: "코딩/SW",    short: "코딩/SW",        icon: "code" },
+  { id: "체육",       short: "체육",           icon: "ball" },
+  { id: "공연/전시",   short: "공연/전시",      icon: "ticket" },
+  { id: "체험/캠프",   short: "체험/캠프",      icon: "tent" },
+  { id: "지원/혜택",   short: "지원/혜택",      icon: "gift" }
+];
+const CAT = Object.fromEntries(CATS.map(c => [c.id, c]));
+/* 태그 개편 호환: 미술·음악/예술·음악 → 예술 */
+const TAG_ALIAS = { "미술": "예술", "음악/예술": "예술", "음악": "예술" };
+const LANG_STORAGE_KEY = 'class_opp_lang';
+const SEEN_STORAGE_KEY = 'class_opp_seen';
+const SAVED_STORAGE_KEY = 'class_opp_saved';
+const SUPPORTED_LANGS = ['ko', 'vi', 'ru'];
+
+/* ---------- 3개 국어 UI 사전 (한국어 · 베트남어 · 러시아어) ---------- */
+const I18N = {
+  ko: {
+    pageTitle: '우리 반 성장 알림판',
+    updatedFmt: (y, m, d) => `${y}.${m}.${d} 기준`,
+    aiNoticeKey: 'AI가 모은 소식이라 빠지거나 다를 수 있어요. 신청 전에 원문과 e알리미도 꼭 확인해 주세요.',
+    aiNoticeBody: '매일 아침 7시 30분경 새 소식이 자동으로 업데이트됩니다. 이 페이지의 소식은 AI가 자동으로 수집·정리한 내용으로 실제 일정·대상·참가비와 다를 수 있으니, 신청 전 반드시 원문과 주최 기관 안내를 확인해 주세요. 또한 e알리미 내용은 수집하지 않아 일부 안내가 누락될 수 있으니 e알리미도 함께 참고해 주세요.',
+    liveSummary: (a, n) => `지금 신청할 수 있는 소식 ${a}건${n ? ` · 새 소식 ${n}건` : ''}`,
+    heroSub: '분야를 누르면 마감 가까운 순으로 보여 드려요.',
+    urgentTitle: '7일 안에 마감돼요',
+    urgentCount: (n, shown) => n > shown ? `${n}건 중 ${shown}건` : `${n}건`,
+    urgentAll: n => `${n}건 모두 보기`,
+    chipAll: n => `진행 전체 ${n}`,
+    feedStats: (a, p) => (a + p) > 0 ? `진행 ${a}건${p > 0 ? ` · 지난 ${p}건` : ''}` : '0건',
+    sortNote: ' · 마감 가까운 순',
+    searchPh: '제목·기관·대상으로 찾기',
+    filtersAria: '조건으로 좁히기',
+    fWeek: '7일 이내',
+    fFree: '무료',
+    fHwaseong: '화성시',
+    fNew: n => `새 소식 ${n}`,
+    fSaved: n => n > 0 ? `저장한 소식 ${n}` : '저장한 소식',
+    clearBtn: '검색과 조건 모두 지우기',
+    clearLabels: { all: ['모두 지우기', '검색과 조건 모두 지우기'], cond: ['조건 지우기', '조건 지우기'], q: ['지우기', '검색어 지우기'] },
+    emptyFilterTitle: '조건에 맞는 소식이 없어요.',
+    emptyFilterBody: '조건을 줄이거나 다른 낱말로 찾아 보세요.',
+    emptySavedTitle: '아직 저장한 소식이 없어요.',
+    emptySavedBody: '소식을 누르고 ‘저장’을 누르면 이 휴대폰(PC)에 모아 둘 수 있어요.',
+    newBadge: '새 소식',
+    btnSave: '저장',
+    btnSaved: '저장됨',
+    btnShare: '공유',
+    savedMsg: '저장했어요. 이 기기의 ‘저장한 소식’에서 다시 볼 수 있어요.',
+    unsavedMsg: '저장을 풀었어요.',
+    copiedMsg: '제목·마감일·링크를 복사했어요. 대화창에 붙여 넣어 주세요.',
+    saveFailMsg: '이 기기에 저장하지 못했어요. ‘공유’로 나에게 보내 두세요.',
+    noLink: org => `원문을 바로 열 수 없는 소식이에요. ${org ? `‘${org}’` : '주최 기관'} 누리집에서 제목으로 찾아 주세요.`,
+    btnCopyTitle: '제목 복사',
+    titleCopied: '제목을 복사했어요. 검색창에 붙여 넣어 주세요.',
+    copyFailMsg: '복사하지 못했어요. 주소창의 주소를 복사해 보내 주세요.',
+    itemGone: '찾으시는 소식은 목록에서 내려갔어요.',
+    trFail: '번역을 불러오지 못해 일부가 한국어로 보여요.',
+    trRetry: '다시 시도',
+    ddayCheck: '날짜 확인',
+    dateCheck: '마감일 확인 필요',
+    dateOngoing: '일정은 원문 확인',
+    pastNote: '접수가 끝난 소식이에요. 내년 준비에 참고해 주세요.',
+    dtHowPast: '지난 신청 방법',
+    dtSource: '출처',
+    dtOrgSource: '주최·출처',
+    srcOther: '외부 사이트',
+    btnApply: '신청 안내',
+    btnSource: '원문 보기',
+    btnPast: '지난 안내 보기',
+    newWindow: ' (새 창)',
+    pdfAria: ' (개인정보 가림, 새 창)',
+    extWevity: '위비티 · 어린이·초등',
+    extContest: '콘테스트코리아 · 청소년',
+    skip: '본문으로 건너뛰기',
+    brandAria: '맨 위로 이동하고 전체 소식 보기',
+    brandTitle: '우리 반 성장 알림판',
+    gradeTag: '배움과 체험 소식 모음',
+    langAria: '언어 선택',
+    updatedUnknown: '갱신일 미상',
+    liveLoading: '진행 중인 소식을 불러오고 있어요',
+    heroTitle: '우리 아이는 무엇을 좋아하나요?',
+    tilesAria: '관심 분야 선택',
+    cats: {
+      '예술': '예술(음악·미술)',
+      '글쓰기/독서': '글쓰기/독서',
+      '과학/발명': '과학/발명',
+      '코딩/SW': '코딩/SW',
+      '체육': '체육',
+      '공연/전시': '공연/전시',
+      '체험/캠프': '체험/캠프',
+      '지원/혜택': '지원/혜택'
+    },
+    types: {},
+    tileCount: (open, all) => open > 0 ? [`진행 ${open}`, `전체 ${all}`] : [all > 0 ? `지난 ${all}건` : '아직 없어요'],
+    tileEmptyPreview: '아직 등록된 소식이 없어요',
+    tileAria: (name, open, all) => `${name}, 진행 중 ${open}건, 전체 ${all}건`,
+    legendLabel: '남은 기간 안내',
+    legendCrit: 'D-3·오늘',
+    legendSoon: 'D-7',
+    legendMid: 'D-14',
+    legendCalm: 'D-29',
+    legendFar: '여유',
+    hwaseongTitle: '우리 동네 화성시 소식',
+    hwaseongSub: '가까워서 바로 참여하기 좋은 화성시 행사·강좌·대회예요',
+    hwaseongScope: '위에서 고른 분야·조건과 상관없이 화성시 소식을 모두 보여 드려요.',
+    hwaseongBadgeActive: n => `진행 ${n}건`,
+    hwaseongBadgeRef: n => `참고 ${n}건`,
+    hwaseongNoteNone: '지금 접수 중인 화성시 소식은 없어요. 내년 참고용으로 최근 소식을 보여드려요.',
+    hwaseongNoteFew: '진행 중 소식이 적어 최근 마감된 참고 소식도 함께 보여드려요.',
+    chipsAria: '관심사 바꾸기',
+    feedAll: '전체 소식',
+    initialLoading: '소식을 불러오고 있어요…',
+    pastDividerText: '마감된 소식 · 내년 일정 참고용',
+    countUnit: n => `${n}건`,
+    emptyAll: '지금은 모인 소식이 없어요.',
+    emptyCat: name => `아직 ${name} 분야 소식이 없어요.`,
+    emptySub: '새 소식이 모이면 여기에 보여 드려요.',
+    emptyOthers: list => `진행 중인 소식은 ${list} 분야에 있어요.`,
+    viewAllBtn: '전체 소식 보기',
+    moreBtn: n => `더 보기 (${n}건 남음)`,
+    errTitle: '소식을 불러오지 못했어요.',
+    errBody: '인터넷 연결을 확인하신 뒤 잠시 후 다시 열어 주세요. 계속 안 되면 선생님께 살짝 알려 주세요.',
+    retryBtn: '다시 불러오기',
+    ddayPast: '마감됨',
+    ddayOngoing: '상시',
+    ddayToday: 'D-DAY',
+    weekdays: ['일', '월', '화', '수', '목', '금', '토'],
+    formatDate: (dl, wd) => `${dl.m}월 ${dl.dd}일 (${wd})`,
+    dateDeadline: txt => `${txt} 마감`,
+    datePastNoDl: '작년 기준 마감',
+    untitled: '제목 없는 소식',
+    srcSchool: '학교 안내',
+    srcPublic: '공공기관 소식',
+    srcWeb: name => `${name || '외부 사이트'}에서 모음`,
+    free: '무료',
+    paid: '유료',
+    partPaid: '일부 유료',
+    vendor: '업체 행사',
+    benefit: '혜택',
+    cost: '비용',
+    costCheckOrg: '주최 측 안내 확인',
+    checkOriginal: '원문 확인',
+    dtPeriod: '일정·기간',
+    dtTarget: '대상',
+    dtHow: '신청 방법',
+    dtOrg: '주최',
+    dtPlace: '장소',
+    dtField: '분야',
+    btnPdf: '공문 PDF',
+    btnPdfN: i => `공문 ${i}`,
+    btnClose: '닫기',
+    moreTitle: '더 많은 공모전이 궁금하다면',
+    footerSub: '초등학생이 참여할 수 있는 공모전을 모아 둔 외부 사이트예요. 누르면 해당 사이트로 이동해요.',
+    notice1Strong: '공개된 소식만 모았어요.',
+    notice1Body: ' 누구나 볼 수 있는 누리집과 공공데이터에서 고른 소식이에요. 학교로 온 공문은 싣지 않아요.',
+    notice2Strong: '학교 공식 안내가 우선이에요.',
+    notice2Body: ' 이 모음판은 편하게 훑어보시라고 만든 참고용이에요. e알리미 내용은 수집하지 않아 일부 안내가 누락될 수 있으니 e알리미도 함께 참고해 주세요. 일정·비용·신청 방법은 바뀔 수 있으니 신청 전에 학교 공식 안내와 주최 측 안내를 꼭 확인해 주세요. 업체 행사나 유료 프로그램, 공공기관 소식은 학교가 권장하는 것이 아니에요.',
+    notice3Pre: '"공공기관 소식"은 공공데이터(문화정보)에서, "○○에서 모음"은 공모전 모음 사이트·지역 공공기관 누리집에서 골라 온 소식이에요(원문 링크 포함). 마감이 지난 소식은 회색 카드(',
+    notice3Post: ')로 목록 아래에 남아 내년을 미리 준비할 수 있어요.'
+  },
+  vi: {
+    pageTitle: 'Bảng trưởng thành lớp mình',
+    updatedFmt: (y, m, d) => `Cập nhật ${d}.${m}.${y}`,
+    aiNoticeKey: 'Tin do AI thu thập, có thể thiếu hoặc sai. Hãy xem bài gốc và e알리미 (e-Alimi) trước khi đăng ký.',
+    aiNoticeBody: 'Tin mới được tự động cập nhật vào khoảng 7:30 sáng hằng ngày. Nội dung trên trang do AI tự động thu thập và tổng hợp, có thể khác với lịch trình, đối tượng hoặc chi phí thực tế. Vui lòng kiểm tra bài gốc và thông báo của đơn vị tổ chức trước khi đăng ký. Ngoài ra, nội dung từ e알리미 (e-Alimi) không được thu thập nên một số thông báo có thể bị thiếu, mong phụ huynh tham khảo thêm trên e알리미.',
+    liveSummary: (a, n) => `Đang mở đăng ký ${a} tin${n ? ` · Mới ${n}` : ''}`,
+    heroSub: 'Chọn lĩnh vực để xem tin theo hạn chót gần nhất.',
+    urgentTitle: 'Hết hạn trong 7 ngày',
+    urgentCount: (n, shown) => n > shown ? `${shown} tin gần nhất trong ${n} tin` : `${n} tin`,
+    urgentAll: n => `Xem tất cả ${n} tin`,
+    chipAll: n => `Tất cả đang mở ${n}`,
+    feedStats: (a, p) => (a + p) > 0 ? `Đang mở ${a}${p > 0 ? ` · Đã qua ${p}` : ''}` : '0 tin',
+    sortNote: ' · Gần hạn chót trước',
+    searchPh: 'Tìm tên, đơn vị',
+    filtersAria: 'Lọc theo điều kiện',
+    fWeek: 'Trong 7 ngày',
+    fFree: 'Miễn phí',
+    fHwaseong: 'Hwaseong',
+    fNew: n => `Tin mới ${n}`,
+    fSaved: n => n > 0 ? `Đã lưu ${n}` : 'Đã lưu',
+    clearBtn: 'Xóa tìm kiếm và điều kiện',
+    clearLabels: { all: ['Xóa hết', 'Xóa hết tìm kiếm và điều kiện'], cond: ['Xóa điều kiện', 'Xóa điều kiện'], q: ['Xóa', 'Xóa từ khóa tìm kiếm'] },
+    emptyFilterTitle: 'Không có tin phù hợp.',
+    emptyFilterBody: 'Hãy bớt điều kiện hoặc tìm bằng từ khác.',
+    emptySavedTitle: 'Bạn chưa lưu tin nào.',
+    emptySavedBody: 'Mở một tin rồi nhấn “Lưu” để giữ lại trên máy này.',
+    newBadge: 'Mới',
+    btnSave: 'Lưu',
+    btnSaved: 'Đã lưu',
+    btnShare: 'Chia sẻ',
+    savedMsg: 'Đã lưu trên máy này. Xem lại ở mục “Đã lưu” phía trên danh sách.',
+    unsavedMsg: 'Đã bỏ lưu.',
+    copiedMsg: 'Đã sao chép tên, hạn chót và liên kết. Hãy dán vào khung trò chuyện.',
+    saveFailMsg: 'Không lưu được trên máy này. Hãy dùng “Chia sẻ” để gửi cho chính mình.',
+    noLink: org => `Không mở trực tiếp được bài gốc. Hãy tìm theo tên trên trang web của ${org ? `“${org}”` : 'đơn vị tổ chức'}.`,
+    btnCopyTitle: 'Chép tên tiếng Hàn',
+    titleCopied: 'Đã chép tên tiếng Hàn. Hãy dán vào ô tìm kiếm.',
+    copyFailMsg: 'Không sao chép được. Hãy sao chép địa chỉ trên trình duyệt.',
+    itemGone: 'Tin này không còn trong danh sách.',
+    trFail: 'Không tải được bản dịch nên một số nội dung hiện bằng tiếng Hàn.',
+    trRetry: 'Thử lại',
+    ddayCheck: 'Xem ngày',
+    dateCheck: 'Cần kiểm tra hạn chót',
+    dateOngoing: 'Xem lịch ở bài gốc',
+    pastNote: 'Tin này đã hết hạn đăng ký. Hãy tham khảo để chuẩn bị cho năm sau.',
+    dtHowPast: 'Cách đăng ký (đã qua)',
+    dtSource: 'Nguồn',
+    dtOrgSource: 'Đơn vị\nvà nguồn',
+    srcOther: 'Trang ngoài',
+    btnApply: 'Đăng ký',
+    btnSource: 'Bài gốc',
+    btnPast: 'Xem tin đã qua',
+    newWindow: ' (cửa sổ mới)',
+    pdfAria: ' (đã ẩn thông tin cá nhân, cửa sổ mới)',
+    extWevity: 'Wevity · Thiếu nhi & Tiểu học',
+    extContest: 'ContestKorea · Thanh thiếu niên',
+    skip: 'Chuyển đến nội dung chính',
+    brandAria: 'Về đầu trang và xem tất cả tin tức',
+    brandTitle: 'Bảng trưởng thành lớp mình',
+    gradeTag: 'Học và trải nghiệm',
+    langAria: 'Chọn ngôn ngữ',
+    updatedUnknown: 'Chưa rõ ngày cập nhật',
+    liveLoading: 'Đang tải các tin tức hiện có',
+    heroTitle: 'Con bạn thích lĩnh vực nào?',
+    tilesAria: 'Chọn lĩnh vực quan tâm',
+    cats: {
+      '예술': 'Nghệ thuật (Nhạc·Mỹ thuật)',
+      '글쓰기/독서': 'Viết lách / Đọc sách',
+      '과학/발명': 'Khoa học / Sáng chế',
+      '코딩/SW': 'Lập trình / Phần mềm',
+      '체육': 'Thể thao',
+      '공연/전시': 'Biểu diễn / Triển lãm',
+      '체험/캠프': 'Trải nghiệm / Trại hè',
+      '지원/혜택': 'Hỗ trợ / Phúc lợi'
+    },
+    types: {
+      '대회·공모전': 'Cuộc thi · Tuyển chọn',
+      '체험·캠프': 'Trải nghiệm · Trại hè',
+      '공연·전시': 'Biểu diễn · Triển lãm',
+      '지원·혜택': 'Hỗ trợ · Phúc lợi',
+      '강좌·교육': 'Lớp học · Giáo dục',
+      '행사·축제': 'Sự kiện · Lễ hội'
+    },
+    tileCount: (open, all) => open > 0 ? [`Đang mở ${open}`, `Tổng ${all}`] : [all > 0 ? `Đã qua ${all}` : 'Chưa có tin'],
+    tileEmptyPreview: 'Chưa có tin tức nào được đăng',
+    tileAria: (name, open, all) => `${name}, đang mở ${open}, tổng cộng ${all}`,
+    legendLabel: 'Chú thích hạn chót',
+    legendCrit: 'D-3 · Hôm nay',
+    legendSoon: 'D-7',
+    legendMid: 'D-14',
+    legendCalm: 'D-29',
+    legendFar: 'Còn nhiều',
+    hwaseongTitle: 'Tin tức khu vực Hwaseong',
+    hwaseongSub: 'Các sự kiện, lớp học và cuộc thi gần nhà tại TP. Hwaseong, dễ dàng tham gia',
+    hwaseongScope: 'Hiển thị toàn bộ tin Hwaseong, không theo lĩnh vực hay điều kiện đã chọn ở trên.',
+    hwaseongBadgeActive: n => `Đang mở ${n}`,
+    hwaseongBadgeRef: n => `Tham khảo ${n}`,
+    hwaseongNoteNone: 'Hiện chưa có tin ở Hwaseong đang mở đăng ký. Dưới đây là các tin gần đây để tham khảo cho năm sau.',
+    hwaseongNoteFew: 'Hiện có ít tin đang mở nên hiển thị thêm một số tin vừa hết hạn để tham khảo.',
+    chipsAria: 'Chuyển lĩnh vực quan tâm',
+    feedAll: 'Tất cả tin tức',
+    initialLoading: 'Đang tải tin tức…',
+    pastDividerText: 'Tin đã hết hạn · Tham khảo cho năm sau',
+    countUnit: n => `${n} tin`,
+    emptyAll: 'Hiện chưa có tin tức nào.',
+    emptyCat: name => `Chưa có tin tức nào trong mục ${name}.`,
+    emptySub: 'Khi có tin mới, tin sẽ hiển thị ở đây.',
+    emptyOthers: list => `Các tin đang mở hiện có ở mục: ${list}.`,
+    viewAllBtn: 'Xem tất cả tin tức',
+    moreBtn: n => `Xem thêm (còn ${n} tin)`,
+    errTitle: 'Không thể tải tin tức.',
+    errBody: 'Vui lòng kiểm tra kết nối mạng và mở lại sau giây lát. Nếu vẫn lỗi, hãy nhắn cho giáo viên nhé.',
+    retryBtn: 'Tải lại',
+    ddayPast: 'Đã đóng',
+    ddayOngoing: 'Thường xuyên',
+    ddayToday: 'D-DAY',
+    weekdays: ['CN', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7'],
+    formatDate: (dl, wd) => `${dl.dd}/${dl.m} (${wd})`,
+    dateDeadline: txt => `Hạn ${txt}`,
+    datePastNoDl: 'Hết hạn (năm trước)',
+    untitled: 'Tin chưa có tiêu đề',
+    srcSchool: 'Thông báo trường',
+    srcPublic: 'Tin cơ quan công',
+    srcWeb: name => `Từ ${name || 'trang ngoài'}`,
+    free: 'Miễn phí',
+    paid: 'Có phí',
+    partPaid: 'Có phí một phần',
+    vendor: 'Sự kiện tư nhân',
+    benefit: 'Quyền lợi',
+    cost: 'Chi phí',
+    costCheckOrg: 'Xem thông báo của đơn vị tổ chức',
+    checkOriginal: 'Xem bài gốc',
+    dtPeriod: 'Thời gian',
+    dtTarget: 'Đối tượng',
+    dtHow: 'Cách đăng ký',
+    dtOrg: 'Đơn vị',
+    dtPlace: 'Địa điểm',
+    dtField: 'Lĩnh vực',
+    btnPdf: 'Công văn PDF',
+    btnPdfN: i => `Công văn ${i}`,
+    btnClose: 'Đóng',
+    moreTitle: 'Muốn xem thêm nhiều cuộc thi hơn?',
+    footerSub: 'Các trang web bên ngoài tổng hợp cuộc thi dành cho học sinh tiểu học. Nhấn vào để chuyển đến trang.',
+    notice1Strong: 'Chỉ tổng hợp tin đã công khai.',
+    notice1Body: ' Tin được chọn từ các trang web và dữ liệu công mà ai cũng xem được. Chúng tôi không đăng công văn gửi đến trường.',
+    notice2Strong: 'Thông báo chính thức của trường được ưu tiên.',
+    notice2Body: ' Bảng này chỉ mang tính tham khảo cho tiện theo dõi. Nội dung từ e알리미 (e-Alimi) không được thu thập nên một số thông báo có thể bị thiếu, vui lòng tham khảo thêm trên e알리미. Lịch trình, chi phí và cách đăng ký có thể thay đổi, nên vui lòng kiểm tra lại thông báo chính thức của trường và đơn vị tổ chức. Các sự kiện tư nhân, chương trình có phí hay tin cơ quan công không phải do nhà trường khuyến nghị.',
+    notice3Pre: '"Tin cơ quan công" từ dữ liệu công (thông tin văn hóa), "Từ ○○" từ các trang tổng hợp cuộc thi và trang web cơ quan địa phương (có kèm link gốc). Các tin đã hết hạn hiển thị dạng thẻ xám (',
+    notice3Post: ') ở cuối danh sách để chuẩn bị cho năm sau.'
+  },
+  ru: {
+    pageTitle: 'Доска развития класса',
+    updatedFmt: (y, m, d) => `На ${d}.${m}.${y}`,
+    aiNoticeKey: 'Новости собирает ИИ: возможны пропуски и неточности. До заявки проверьте оригинал и e알리미 (e-Alimi).',
+    aiNoticeBody: 'Новые объявления обновляются автоматически каждый день около 7:30 утра. Информация собрана и структурирована ИИ автоматически и может отличаться от фактических дат, условий или стоимости. Перед подачей заявки обязательно проверьте оригинал и объявление организатора. Кроме того, сообщения из e알리미 (e-Alimi) здесь не собираются и могут отсутствовать, поэтому обязательно проверяйте и e알리미.',
+    liveSummary: (a, n) => `Открыт приём: ${a}${n ? ` · Новых: ${n}` : ''}`,
+    heroSub: 'Выберите направление — покажем новости по ближайшим срокам.',
+    urgentTitle: 'Завершаются за 7 дней',
+    urgentCount: (n, shown) => n > shown ? `ближайшие ${shown} из ${n}` : `${n}`,
+    urgentAll: n => `Показать все ${n}`,
+    chipAll: n => `Все открытые ${n}`,
+    feedStats: (a, p) => (a + p) > 0 ? `Открыто ${a}${p > 0 ? ` · Прошло ${p}` : ''}` : '0',
+    sortNote: ' · Сначала срочные',
+    searchPh: 'Поиск по названию',
+    filtersAria: 'Уточнить условия',
+    fWeek: 'До 7 дней',
+    fFree: 'Бесплатно',
+    fHwaseong: 'Хвасон',
+    fNew: n => `Новые ${n}`,
+    fSaved: n => n > 0 ? `Сохранено ${n}` : 'Сохранено',
+    clearBtn: 'Сбросить поиск и условия',
+    clearLabels: { all: ['Сбросить всё', 'Сбросить всё: поиск и условия'], cond: ['Снять условия', 'Снять условия'], q: ['Стереть', 'Стереть слова поиска'] },
+    emptyFilterTitle: 'Подходящих новостей нет.',
+    emptyFilterBody: 'Уберите часть условий или попробуйте другое слово.',
+    emptySavedTitle: 'Сохранённых новостей пока нет.',
+    emptySavedBody: 'Откройте новость и нажмите «Сохранить» — она останется на этом устройстве.',
+    newBadge: 'Новое',
+    btnSave: 'Сохранить',
+    btnSaved: 'Сохранено',
+    btnShare: 'Поделиться',
+    savedMsg: 'Сохранено на этом устройстве. Смотрите в «Сохранено» над списком.',
+    unsavedMsg: 'Удалено из сохранённых.',
+    copiedMsg: 'Название, срок и ссылка скопированы. Вставьте их в чат.',
+    saveFailMsg: 'Не удалось сохранить на этом устройстве. Отправьте себе через «Поделиться».',
+    noLink: org => `Оригинал нельзя открыть напрямую. Найдите по названию на сайте ${org ? `«${org}»` : 'организатора'}.`,
+    btnCopyTitle: 'Копировать корейское название',
+    titleCopied: 'Корейское название скопировано. Вставьте его в поиск.',
+    copyFailMsg: 'Не удалось скопировать. Скопируйте адрес из строки браузера.',
+    itemGone: 'Этой новости больше нет в списке.',
+    trFail: 'Перевод не загрузился, часть текста показана на корейском.',
+    trRetry: 'Повторить',
+    ddayCheck: 'Дата?',
+    dateCheck: 'Уточните срок',
+    dateOngoing: 'Даты — в оригинале',
+    pastNote: 'Приём заявок завершён. Используйте для подготовки к следующему году.',
+    dtHowPast: 'Как подавали',
+    dtSource: 'Источник',
+    dtOrgSource: 'Организатор\nи источник',
+    srcOther: 'Внешний сайт',
+    btnApply: 'Заявка',
+    btnSource: 'Оригинал',
+    btnPast: 'Прошедшее',
+    newWindow: ' (новое окно)',
+    pdfAria: ' (личные данные скрыты, новое окно)',
+    extWevity: 'Wevity · Дети и нач. школа',
+    extContest: 'ContestKorea · Школьники',
+    skip: 'Перейти к основному содержанию',
+    brandAria: 'Наверх и показать все новости',
+    brandTitle: 'Доска развития класса',
+    gradeTag: 'Учёба и досуг',
+    langAria: 'Выбор языка',
+    updatedUnknown: 'Дата неизвестна',
+    liveLoading: 'Загружаем актуальные новости',
+    heroTitle: 'Чем интересуется ваш ребёнок?',
+    tilesAria: 'Выбор направления',
+    cats: {
+      '예술': 'Искусство (муз.·изо)',
+      '글쓰기/독서': 'Письмо / Чтение',
+      '과학/발명': 'Наука / Изобретения',
+      '코딩/SW': 'Кодинг / IT',
+      '체육': 'Спорт',
+      '공연/전시': 'Спектакли / Выставки',
+      '체험/캠프': 'Опыт / Лагеря',
+      '지원/혜택': 'Поддержка / Льготы'
+    },
+    types: {
+      '대회·공모전': 'Конкурс · Олимпиада',
+      '체험·캠프': 'Опыт · Лагерь',
+      '공연·전시': 'Спектакль · Выставка',
+      '지원·혜택': 'Поддержка · Льготы',
+      '강좌·교육': 'Кружок · Обучение',
+      '행사·축제': 'Мероприятие · Фестиваль'
+    },
+    tileCount: (open, all) => open > 0 ? [`Открыто ${open}`, `Всего ${all}`] : [all > 0 ? `Прошло ${all}` : 'Пока нет'],
+    tileEmptyPreview: 'Пока нет добавленных новостей',
+    tileAria: (name, open, all) => `${name}, активных ${open}, всего ${all}`,
+    legendLabel: 'Сроки до дедлайна',
+    legendCrit: 'D-3 · Сегодня',
+    legendSoon: 'D-7',
+    legendMid: 'D-14',
+    legendCalm: 'D-29',
+    legendFar: 'Есть время',
+    hwaseongTitle: 'Новости нашего города Хвасон',
+    hwaseongSub: 'Мероприятия, кружки и конкурсы рядом с домом в городе Хвасон',
+    hwaseongScope: 'Показаны все новости Хвасона — выбранные выше направление и условия здесь не действуют.',
+    hwaseongBadgeActive: n => `Актив. ${n}`,
+    hwaseongBadgeRef: n => `Справка ${n}`,
+    hwaseongNoteNone: 'Сейчас нет открытых наборов в Хвасоне. Показываем недавние события для ориентира на следующий год.',
+    hwaseongNoteFew: 'Активных объявлений немного, поэтому добавлены недавно завершившиеся для справки.',
+    chipsAria: 'Сменить направление',
+    feedAll: 'Все новости',
+    initialLoading: 'Загружаем новости…',
+    pastDividerText: 'Завершённые · Для справки на след. год',
+    countUnit: n => `${n}`,
+    emptyAll: 'Сейчас новостей нет.',
+    emptyCat: name => `В разделе «${name}» пока нет новостей.`,
+    emptySub: 'Новые объявления появятся здесь.',
+    emptyOthers: list => `Актуальные новости есть в разделах: ${list}.`,
+    viewAllBtn: 'Показать все новости',
+    moreBtn: n => `Показать ещё (осталось ${n})`,
+    errTitle: 'Не удалось загрузить новости.',
+    errBody: 'Проверьте подключение к интернету и откройте страницу чуть позже. Если ошибка повторится, сообщите учителю.',
+    retryBtn: 'Повторить',
+    ddayPast: 'Закрыто',
+    ddayOngoing: 'Постоянно',
+    ddayToday: 'D-DAY',
+    weekdays: ['Вс', 'Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб'],
+    formatDate: (dl, wd) => `${dl.dd}.${String(dl.m).padStart(2, '0')} (${wd})`,
+    dateDeadline: txt => `До ${txt}`,
+    datePastNoDl: 'Завершено (прошлый год)',
+    untitled: 'Без названия',
+    srcSchool: 'От школы',
+    srcPublic: 'Госучреждение',
+    srcWeb: name => `Источник: ${name || 'внешний сайт'}`,
+    free: 'Бесплатно',
+    paid: 'Платно',
+    partPaid: 'Частично платно',
+    vendor: 'Частное событие',
+    benefit: 'Льготы',
+    cost: 'Стоимость',
+    costCheckOrg: 'См. информацию организатора',
+    checkOriginal: 'См. оригинал',
+    dtPeriod: 'Сроки',
+    dtTarget: 'Участники',
+    dtHow: 'Заявка',
+    dtOrg: 'Организатор',
+    dtPlace: 'Место',
+    dtField: 'Направление',
+    btnPdf: 'Письмо PDF',
+    btnPdfN: i => `Письмо ${i}`,
+    btnClose: 'Закрыть',
+    moreTitle: 'Хотите найти ещё больше конкурсов?',
+    footerSub: 'Внешние сайты с подборками конкурсов для младших школьников. Нажмите, чтобы перейти.',
+    notice1Strong: 'Только открытые новости.',
+    notice1Body: ' Новости взяты с открытых сайтов и из открытых данных. Официальные письма, пришедшие в школу, мы не публикуем.',
+    notice2Strong: 'Официальные сообщения школы в приоритете.',
+    notice2Body: ' Эта доска создана для удобного обзора. Сообщения из e알리미 (e-Alimi) не собираются и могут отсутствовать, поэтому обязательно проверяйте и e알리미. Даты, стоимость и порядок заявки могут меняться — перед участием проверьте официальную информацию школы и организаторов. Частные, платные и внешние программы не являются рекомендацией школы.',
+    notice3Pre: '«Госучреждение» — из открытых данных культуры, «Источник: ○○» — с сайтов конкурсов и местных учреждений (со ссылкой на оригинал). Завершённые события остаются внизу серыми карточками (',
+    notice3Post: ') для планирования на следующий год.'
+  }
+};
+
+function detectInitialLang() {
+  const q = new URLSearchParams(location.search).get('lang');
+  if (q && SUPPORTED_LANGS.includes(q)) {
+    try { localStorage.setItem(LANG_STORAGE_KEY, q); } catch {}
+    return q;
+  }
+  try {
+    const saved = localStorage.getItem(LANG_STORAGE_KEY);
+    if (saved && SUPPORTED_LANGS.includes(saved)) return saved;
+  } catch {}
+  return 'ko';
+}
+
+let currentLang = detectInitialLang();
+let dataLoaded = false;
+let dataLoadFailed = false;
+let lastUpdatedDl = null;
+const i18nCache = { ko: {} };
+const i18nPromises = {};
+
+const L = () => I18N[currentLang] || I18N.ko;
+const catLabel = id => (L().cats && L().cats[id]) || (CAT[id] ? CAT[id].short : id);
+const catShort = id => catLabel(id).replace(/\s*\([^)]*\)/, '');
+
+/* 번역 파일 불러오기. 실패하면 false 를 돌려주고 다음에 다시 시도할 수 있게 비워 둠 */
+function loadTranslations(lang) {
+  if (i18nCache[lang]) return Promise.resolve(true);
+  if (i18nPromises[lang]) return i18nPromises[lang];
+  i18nPromises[lang] = fetch(`./i18n/${lang}.json`, { cache: 'no-cache' })
+    .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(data => {
+      if (!data || !data.items || typeof data.items !== 'object') throw new Error('번역 형식 오류');
+      i18nCache[lang] = data.items;
+      return true;
+    })
+    .catch(err => { console.warn('번역 불러오기 실패:', lang, err); return false; })
+    .finally(() => { delete i18nPromises[lang]; });
+  return i18nPromises[lang];
+}
+
+function localizeCostFallback(rawCost) {
+  if (!rawCost || currentLang === 'ko') return rawCost;
+  const dict = L();
+  const c = rawCost.trim();
+  if (c === '무료') return dict.free;
+  if (c === '유료') return dict.paid;
+  if (c === '원문 확인') return dict.checkOriginal;
+  if (c === '무료(원문 확인)') return `${dict.free} (${dict.checkOriginal})`;
+  if (c === '유료(원문 확인)') return `${dict.paid} (${dict.checkOriginal})`;
+  return rawCost;
+}
+
+function getItemView(it) {
+  const dict = L();
+  const tr = (currentLang !== 'ko' && i18nCache[currentLang] && i18nCache[currentLang][it.id]) || null;
+  const title = (tr && str(tr.title)) || it.title || dict.untitled;
+  const summary = (tr && str(tr.summary)) || it.summary;
+  const org = (tr && str(tr.org)) || it.org;
+  const place = (tr && str(tr.place)) || it.place;
+  const target = (tr && str(tr.target)) || it.target;
+  const cost = (tr && (str(tr.fee) || str(tr.cost))) || localizeCostFallback(it.cost);
+  const how = (tr && str(tr.how)) || it.how;
+  const period = (tr && str(tr.period)) || it.period;
+  const type = (dict.types && dict.types[it.type]) || it.type;
+  const srcNameDisplay = (it.source_name && it.org && it.source_name === it.org && org) ? org : it.source_name;
+  const srcLabel = it.isWeb
+    ? dict.srcWeb(srcNameDisplay)
+    : (it.isPublic ? dict.srcPublic : dict.srcSchool);
+  const srcName = it.isWeb ? (srcNameDisplay || dict.srcOther) : srcLabel;   // 이름표가 따로 있는 표 안에서 씀
+  const urg = getUrgency(it.d, it.past, it.badDate);
+  const dateLine = it.dl ? dict.dateDeadline(formatDate(it.dl))
+    : (it.isPast ? dict.datePastNoDl : (it.badDate ? dict.dateCheck : dict.dateOngoing));
+  // 맨 앞 [기관·지역·기간] 머리말은 떼어 작은 글씨로: 제목은 활동 이름부터 보이게
+  const m = title.match(/^\s*\[([^\]]{1,60})\]\s*(\S.*)$/);
+  return { title, lead: m ? m[1].trim() : '', main: m ? m[2].trim() : title,
+    summary, org, place, target, cost, how, period, type, srcLabel, srcName, dateLine, urg };
+}
+
+/* ---------- 안전한 DOM 생성 도우미 ---------- */
+const $ = s => document.querySelector(s);
+function h(tag, props, ...kids) {
+  const el = document.createElement(tag);
+  if (props) {
+    for (const [k, v] of Object.entries(props)) {
+      if (v == null || v === false) continue;
+      if (k === 'class') el.className = v;
+      else if (k === 'text') el.textContent = v;
+      else if (k.startsWith('on')) el.addEventListener(k.slice(2), v);
+      else el.setAttribute(k, v === true ? '' : v);
+    }
+  }
+  for (const kid of kids.flat(Infinity)) {
+    if (kid == null || kid === false || kid === '') continue;
+    el.append(kid instanceof Node ? kid : document.createTextNode(String(kid)));
+  }
+  return el;
+}
+const tpl = document.createElement('template');
+function icon(name) {
+  tpl.innerHTML = ICON[name] || '';
+  return tpl.content.firstElementChild.cloneNode(true);
+}
+const str = v => (typeof v === 'string' ? v.trim() : (typeof v === 'number' ? String(v) : ''));
+
+/* 다시 그려도 키보드 초점이 같은 버튼에 남게 함 */
+const byKey = k => document.querySelector(`[data-fkey="${CSS.escape(k)}"]`);
+function keepFocus(fn) {
+  const k = document.activeElement && document.activeElement.dataset ? document.activeElement.dataset.fkey : '';
+  fn();
+  const el = k && byKey(k);
+  if (el && el !== document.activeElement) focusQuiet(el);
+}
+let quietFocus = false;
+function focusQuiet(el) {
+  quietFocus = true;
+  el.focus({ preventScroll: true });
+  quietFocus = false;
+}
+/* 고정된 상단·분야 메뉴에 가리거나 화면 밖이면 보이게 스크롤 */
+function reveal(el) {
+  const r = el.getBoundingClientRect();
+  const bar = $('.topbar').getBoundingClientRect().bottom;
+  const chips = $('#stickyChipsNav').getBoundingClientRect();
+  const limit = Math.max(0, bar, !el.closest('#stickyChipsNav') && chips.top <= bar + 1 ? chips.bottom : 0) + 6;
+  const view = innerHeight - 6;
+  let dy = 0;
+  if (r.top < limit) dy = r.top - limit;
+  else if (r.bottom > view) dy = Math.min(r.bottom - view, r.top - limit);
+  if (Math.abs(dy) > 1) window.scrollBy({ top: dy, behavior: 'instant' });
+}
+document.addEventListener('focusin', e => {
+  const el = e.target;
+  if (quietFocus || !el.matches(':focus-visible') || el.closest('.topbar, .skip, .opp-dialog')) return;
+  requestAnimationFrame(() => reveal(el));
+});
+
+/* 보안 주소(https)가 없는 기관도 있어 http 원문도 열어 줌 */
+function safeUrl(u) {
+  if (typeof u !== 'string') return null;
+  try {
+    const x = new URL(u.trim());
+    return /^https?:$/.test(x.protocol) && !x.username && !x.password ? x.href : null;
+  } catch {
+    return null;
+  }
+}
+function safePdf(p) {
+  return (typeof p === 'string' && /^pdf\/[A-Za-z0-9][A-Za-z0-9._-]*\.pdf$/.test(p) && !p.includes('..')) ? p : null;
+}
+
+/* 이 기기에만 남기는 기록(저장한 소식, 지난번에 본 목록) */
+function readStore(key) {
+  try { return JSON.parse(localStorage.getItem(key)); } catch { return null; }
+}
+function writeStore(key, value) {
+  try { localStorage.setItem(key, JSON.stringify(value)); return true; } catch { return false; }
+}
+
+/* 실제 오늘 날짜(기기 시간 기준) */
+const dayNow = () => { const n = new Date(); return Date.UTC(n.getFullYear(), n.getMonth(), n.getDate()); };
+const TODAY_UTC = dayNow();
+function parseDate(d) {
+  if (typeof d !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(d)) return null;
+  const [y, m, dd] = d.split('-').map(Number);
+  const t = Date.UTC(y, m - 1, dd);
+  const back = new Date(t);
+  return back.getUTCMonth() === m - 1 && back.getUTCDate() === dd ? { t, y, m, dd } : null;
+}
+function formatDate(dl) {
+  if (!dl) return '';
+  const dict = L();
+  const wd = dict.weekdays[new Date(dl.t).getUTCDay()];
+  return dict.formatDate(dl, wd);
+}
+
+/* 분야 타일 대표 소식 제목을 깔끔히 축약 */
+function shortenPreviewTitle(rawTitle) {
+  const limit = currentLang === 'ko' ? 20 : 48;
+  let t = str(rawTitle).replace(/\s+/g, ' ');
+  if (t.length > limit) {
+    const noTrailParen = t.replace(/\s*\([^)]{1,18}\)\s*$/, '').trim();
+    if (noTrailParen.length >= 8) t = noTrailParen;
+  }
+  if (t.length <= limit) return t;
+  const cut = t.slice(0, limit).replace(/[\s([<《「『·,:\-\/'"]+$/, '').trim();
+  return (cut || t.slice(0, limit).trim()) + '…';
+}
+
+/* D-day 5단계 + 지난 소식(D+n). 날짜가 잘못 적힌 소식은 '상시'로 보이지 않게 따로 표시 */
+function getUrgency(d, pastFlag, badDate) {
+  const dict = L();
+  if (pastFlag || (d !== null && d < 0)) {
+    return {
+      label: d !== null && d < 0 ? `D+${Math.abs(d)}` : dict.ddayPast,
+      cls: 'dday-past',
+      group: 2
+    };
+  }
+  if (badDate)    return { label: dict.ddayCheck,   cls: 'dday-mid',  group: 1 };
+  if (d === null) return { label: dict.ddayOngoing, cls: 'dday-far',  group: 1 };
+  if (d === 0)    return { label: dict.ddayToday,   cls: 'dday-crit', group: 0 };
+  if (d <= 3)     return { label: `D-${d}`,         cls: 'dday-crit', group: 0 };
+  if (d <= 7)     return { label: `D-${d}`,         cls: 'dday-soon', group: 0 };
+  if (d <= 14)    return { label: `D-${d}`,         cls: 'dday-mid',  group: 0 };
+  if (d <= 29)    return { label: `D-${d}`,         cls: 'dday-calm', group: 0 };
+  return                 { label: `D-${d}`,         cls: 'dday-far',  group: 0 };
+}
+
+/* ---------- 상태 ---------- */
+const FILTER_IDS = ['week', 'free', 'hs', 'new', 'saved'];
+let ITEMS = [];
+let FRESH = new Set();              // 지난번에 본 뒤 새로 들어온 소식
+let SAVED = new Set();              // 이 기기에 저장한 소식
+let activeCat = '전체';
+let filters = new Set();
+let query = '';
+let detailItemId = null;
+let detailFrom = '';                // 팝업을 닫으면 초점을 돌려줄 카드
+let savedDirty = false;
+const scrollMemory = new Map();     // 화면(분야+조건)별 목록 스크롤 위치
+const viewKey = () => [activeCat, [...filters].sort().join(','), query].join('|');
+
+/* 화성시 소식 자동 판별 (오탐 방지 포함) */
+const HS_STRIP_FP = /화성\s*인근|수원\s*화성|화성행궁|호매실|화성\s*(?:탐사|행성|표면|이주|기지|학|법)/g;
+const HS_PLACE_RE = /화성시|화성특례시|화성오산|화성|동탄|봉담|향남|병점|조암|새솔|팔탄|양감|이음터|두빛나래|왕배푸른숲|(?:남양|송산|마도|태안|진안|우정|정남|비봉|매송|서신|장안)(?:읍|면|동|도서관|작은도서관|어린이도서관|복지관|청소년|문화의집|이음터|그린시티)/;
+
+function isHwaseongItem(item) {
+  if (!item) return false;
+  const src = str(item.source);
+  const srcLower = src.toLowerCase();
+  if (src === 'hs_yeyak' || src === 'hs_youth' || src === 'goe_hslib' || srcLower.startsWith('hs_') || srcLower.includes('hwaseong')) {
+    return true;
+  }
+  const srcName = str(item.source_name).replace(HS_STRIP_FP, ' ');
+  if (/화성/.test(srcName)) return true;
+  const text = [item.title, item.org, item.place, item.summary]
+    .map(str)
+    .join(' ')
+    .replace(HS_STRIP_FP, ' ');
+  return HS_PLACE_RE.test(text);
+}
+
+/* '무료' 조건: 유료 표시가 없고, 재료비·자부담 같은 단서가 붙지 않은 것만 */
+const isFreeCost = (paid, cost) => !paid &&
+  (/^전액 무료/.test(cost) || (/무료/.test(cost) && !/유료|자부담|재료비|교재비|입장권|입장료|입장객/.test(cost)));
+
+function normalize(raw) {
+  const dl = parseDate(raw.deadline);
+  const badDate = !dl && raw.deadline != null && str(raw.deadline) !== '';
+  const d = dl ? Math.round((dl.t - TODAY_UTC) / 86400000) : null;
+  const pastFlag = raw.past === true;
+  const tags = [...new Set(
+    (Array.isArray(raw.tags) ? raw.tags.filter(t => typeof t === 'string') : [])
+      .map(t => TAG_ALIAS[t] || t)
+  )];
+  const source = str(raw.source) || 'gongram';
+  const isPublic = source === 'youth_api' || source === 'culture_api';
+  const isWeb = source === 'web' || source.startsWith('hs_') || source === 'goe_hslib' || source.toLowerCase().includes('hwaseong');
+  const urg = getUrgency(d, pastFlag, badDate);
+  const cost = str(raw.cost);
+  const paid = raw.paid === true;
+  return {
+    id: str(raw.id),
+    title: str(raw.title),
+    type: str(raw.type),
+    tags,
+    target: str(raw.target),
+    period: str(raw.period),
+    cost,
+    how: str(raw.how),
+    org: str(raw.org),
+    place: str(raw.place),
+    summary: str(raw.summary),
+    paid,
+    vendor: raw.vendor === true,
+    free: isFreeCost(paid, cost),
+    hs: isHwaseongItem(raw),
+    past: pastFlag,
+    link: safeUrl(raw.link),
+    source_url: safeUrl(raw.source_url),
+    pdfs: (Array.isArray(raw.pdfs) ? raw.pdfs : []).map(safePdf).filter(Boolean),
+    source,
+    source_name: str(raw.source_name),
+    isPublic,
+    isWeb,
+    dl,
+    d,
+    badDate,
+    group: urg.group,
+    isPast: urg.group === 2
+  };
+}
+
+const inCat = (it, id) => id === '전체' || it.tags.includes(id);
+const allIn = id => ITEMS.filter(it => inCat(it, id));
+const activeIn = id => ITEMS.filter(it => !it.isPast && inCat(it, id));
+const isHot = it => !it.isPast && it.d !== null && it.d >= 0 && it.d <= 7;
+
+const FILTER_TEST = {
+  week: isHot,
+  free: it => it.free,
+  hs: it => it.hs,
+  new: it => FRESH.has(it.id),
+  saved: it => SAVED.has(it.id)
+};
+/* 띄어쓰기·대소문자·베트남어 성조를 무시하고 찾기 */
+const fold = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f\s]/g, '').replace(/đ/g, 'd');
+function matchesQuery(it, words) {
+  if (!words.length) return true;
+  const v = getItemView(it);
+  const hay = fold([it.title, it.org, it.place, it.target, it.summary, it.source_name, it.type, it.tags.map(t => CAT[t] ? CAT[t].short : t),
+    v.title, v.org, v.place, v.target, v.summary, it.tags.map(catLabel)].flat().join('\n'));
+  return words.every(w => hay.includes(w));
+}
+function visibleItems() {
+  const words = query.split(/\s+/).map(fold).filter(Boolean);
+  return ITEMS.filter(it => inCat(it, activeCat) && [...filters].every(f => FILTER_TEST[f](it)) && matchesQuery(it, words));
+}
+
+function sortItems(list) {
+  // 마감 가까운 순 → 마감일 확인 필요 → 상시(마감일 없음) → 지난 소식(최근 마감부터)
+  return list.sort((a, b) => {
+    if (a.group !== b.group) return a.group - b.group;
+    if (a.group === 0 && a.d !== b.d) return a.d - b.d;
+    if (a.group === 1 && a.badDate !== b.badDate) return b.badDate - a.badDate;
+    if (a.group === 2) {
+      if (a.d === null || b.d === null) return (a.d === null) - (b.d === null);
+      if (a.d !== b.d) return b.d - a.d;
+    }
+    return a.title.localeCompare(b.title, 'ko');
+  });
+}
+
+/* 지난번에 본 목록과 비교해 새 소식을 가림. 첫 방문에는 표시하지 않고,
+   새로 온 소식마다 처음 본 때부터 20시간 동안 표시(새로고침해도 유지, 다음 날 풀림) */
+const FRESH_MS = 20 * 3600000;
+function updateSeen() {
+  const ids = ITEMS.map(it => it.id);
+  if (!ids.length) return;
+  const nowMs = Date.now();
+  const prev = readStore(SEEN_STORAGE_KEY);
+  const first = !prev || !Array.isArray(prev.ids);
+  const known = new Set(first ? ids : prev.ids);
+  const fresh = {};
+  for (const [id, at] of Object.entries((!first && prev.fresh) || {})) {
+    if (nowMs - Number(at) < FRESH_MS) fresh[id] = Number(at);
+  }
+  ids.forEach(id => { if (!known.has(id)) fresh[id] = nowMs; });
+  writeStore(SEEN_STORAGE_KEY, { ids: [...new Set([...ids, ...known])].slice(0, 4000), fresh });
+  FRESH = new Set(ITEMS.filter(it => !it.isPast && fresh[it.id]).map(it => it.id));
+}
+function loadSaved() {
+  const v = readStore(SAVED_STORAGE_KEY);
+  SAVED = new Set(Array.isArray(v) ? v.filter(x => typeof x === 'string') : []);
+}
+const savedCount = () => ITEMS.filter(it => SAVED.has(it.id)).length;
+
+/* ---------- 정적 UI 텍스트 다국어 반영 ---------- */
+function applyStaticTexts() {
+  const dict = L();
+  document.documentElement.lang = currentLang;
+  document.title = dict.pageTitle;
+
+  $('#skipLink').textContent = dict.skip;
+  $('#brandBtn').setAttribute('aria-label', dict.brandAria);
+  $('#brandTitle').textContent = dict.brandTitle;
+  $('#gradeTag').textContent = dict.gradeTag;
+  $('#langSwitch').setAttribute('aria-label', dict.langAria);
+
+  document.querySelectorAll('#langSwitch .lang-btn').forEach(btn => {
+    const act = btn.dataset.lang === currentLang;
+    btn.classList.toggle('is-active', act);
+    btn.setAttribute('aria-pressed', String(act));
+  });
+
+  if (dataLoaded) {
+    $('#updated').textContent = lastUpdatedDl
+      ? dict.updatedFmt(lastUpdatedDl.y, String(lastUpdatedDl.m).padStart(2, '0'), String(lastUpdatedDl.dd).padStart(2, '0'))
+      : dict.updatedUnknown;
+    $('#liveSummary').textContent = dict.liveSummary(activeIn('전체').length, FRESH.size);
+  } else {
+    $('#updated').textContent = '';
+    $('#liveSummary').textContent = dict.liveLoading;
+  }
+
+  $('#aiNoticeKey').textContent = dict.aiNoticeKey;
+  $('#aiNoticeBody').textContent = dict.aiNoticeBody;
+
+  $('#heroTitle').textContent = dataLoadFailed ? dict.errTitle : dict.heroTitle;
+  $('#heroSub').textContent = dict.heroSub;
+  $('#tiles').setAttribute('aria-label', dict.tilesAria);
+  $('#legendLabel').textContent = dict.legendLabel;
+  $('#legendCrit').textContent = dict.legendCrit;
+  $('#legendSoon').textContent = dict.legendSoon;
+  $('#legendMid').textContent = dict.legendMid;
+  $('#legendCalm').textContent = dict.legendCalm;
+  $('#legendFar').textContent = dict.legendFar;
+
+  $('#hwaseongTitle').textContent = dict.hwaseongTitle;
+  $('#hwaseongSub').textContent = dict.hwaseongSub;
+  $('#urgentTitle').textContent = dict.urgentTitle;
+  $('#stickyChipsNav').setAttribute('aria-label', dict.chipsAria);
+  $('#searchInput').placeholder = dict.searchPh;
+  $('#searchInput').setAttribute('aria-label', dict.searchPh);
+  $('#filters').setAttribute('aria-label', dict.filtersAria);
+  const initLoading = $('#initialLoading');
+  if (initLoading) initLoading.textContent = dict.initialLoading;
+
+  $('#moreTitle').textContent = dict.moreTitle;
+  $('#footerSub').textContent = dict.footerSub;
+  $('#extWevity').textContent = dict.extWevity;
+  $('#extContest').textContent = dict.extContest;
+  $('#notice1Strong').textContent = dict.notice1Strong;
+  $('#notice1Body').textContent = dict.notice1Body;
+  $('#notice2Strong').textContent = dict.notice2Strong;
+  $('#notice2Body').textContent = dict.notice2Body;
+  $('#notice3').replaceChildren(dict.notice3Pre, h('strong', { text: 'D+n' }), dict.notice3Post);
+}
+
+/* 짧은 알림 한 줄(번역 실패, 내려간 소식) */
+function showNote(text, btnText, onclick) {
+  const box = $('#pageNote');
+  box.replaceChildren(h('span', { text }), h('button', { type: 'button', class: 'filter-btn', text: btnText, onclick }));
+  box.hidden = false;
+}
+const hideNote = () => { $('#pageNote').hidden = true; };
+
+/* ---------- 언어 전환 ---------- */
+function applyLangData() {
+  const lang = currentLang;
+  loadTranslations(lang).then(ok => {
+    if (currentLang !== lang || !dataLoaded) return;
+    const at = pagePlace();
+    if (ok) hideNote();
+    else showNote(L().trFail, L().trRetry, applyLangData);
+    renderAll(titleFirst(at.list), titleFirst(at.hs));
+    backToPlace(at);
+  });
+}
+function setLang(lang) {
+  if (!SUPPORTED_LANGS.includes(lang) || lang === currentLang) return;
+  const at = dataLoaded && pagePlace();
+  currentLang = lang;
+  try { localStorage.setItem(LANG_STORAGE_KEY, lang); } catch {}
+  try { history.replaceState(history.state, '', makeUrl(detailItemId, true)); } catch {}
+  hideNote();
+  applyStaticTexts();
+  if (dataLoadFailed) { showLoadError(); return; }
+  if (!dataLoaded) { renderTiles(); return; }
+  if (i18nCache[lang]) renderAll(titleFirst(at.list), titleFirst(at.hs));
+  backToPlace(at);
+  if (!i18nCache[lang]) applyLangData();
+}
+
+/* ---------- 렌더링: 관심사 타일 + 대표 소식 2건 미리보기 ---------- */
+function renderTiles() {
+  const dict = L();
+  $('#tiles').replaceChildren(...CATS.map(c => {
+    const name = catLabel(c.id);
+    const all = allIn(c.id);
+    const open = all.filter(it => !it.isPast).length;
+    const isAct = activeCat === c.id;
+    // 진행 중 우선 → 부족하면 최근 지난 항목으로 최대 2건 미리보기
+    const views = [];
+    const head = t => fold(t).slice(0, 7);
+    for (const it of all.slice(0, 12)) {
+      const v = getItemView(it);
+      if (views.length < 2 && !views.some(x => head(x[1].main) === head(v.main))) views.push([it, v]);
+    }
+    const rows = views.map(([it, v]) => {
+      return h('span', { class: `interest-preview-row${it.isPast ? ' is-past-preview' : ''}` },
+        h('span', { class: 'interest-preview-dot' }),
+        h('span', { class: 'interest-preview-text', text: shortenPreviewTitle(v.main) })
+      );
+    });
+    return h('button', {
+      type: 'button',
+      class: `interest-btn${isAct ? ' is-active' : ''}${dataLoaded && !all.length ? ' is-empty' : ''}`,
+      'data-fkey': `tile:${c.id}`,
+      disabled: !dataLoaded,
+      'aria-pressed': String(isAct),
+      'aria-label': dataLoaded ? dict.tileAria(name, open, all.length) : name,
+      onclick: () => go(activeCat === c.id ? '전체' : c.id, true)
+    },
+      h('span', { class: 'interest-ico', 'aria-hidden': 'true' }, icon(c.icon)),
+      h('span', { class: 'interest-name', text: name }),
+      h('span', { class: 'interest-count' }, (dataLoaded ? dict.tileCount(open, all.length) : ['…']).map(t => h('span', { text: t }))),
+      h('span', { class: 'interest-previews', 'aria-hidden': 'true' },
+        rows.length ? rows : (dataLoaded && ITEMS.length ? h('span', { class: 'interest-preview-empty', text: dict.tileEmptyPreview }) : null))
+    );
+  }));
+}
+
+/* ---------- 렌더링: 고정 칩바 (숫자는 모두 '진행 중' 기준) ---------- */
+function renderChips() {
+  const dict = L();
+  const box = $('#chips');
+  box.replaceChildren(...['전체', ...CATS.map(c => c.id)].map(id => {
+    const open = activeIn(id).length;
+    const isAct = activeCat === id;
+    return h('button', {
+      type: 'button',
+      class: `chip${isAct ? ' is-active' : ''}`,
+      'data-fkey': `chip:${id}`,
+      'aria-pressed': String(isAct),
+      onclick: () => go(id, false),
+      text: id === '전체' ? dict.chipAll(open) : (open > 0 ? `${catLabel(id)} ${open}` : catLabel(id))
+    });
+  }));
+  // 고른 분야가 가로 메뉴 밖에 숨지 않게 메뉴 안에서만 옮김
+  const act = box.querySelector('.is-active');
+  if (act) box.scrollLeft = act.offsetLeft - (box.clientWidth - act.offsetWidth) / 2;
+}
+
+/* ---------- 렌더링: 조건 버튼 ---------- */
+const hasConditions = () => filters.size > 0 || query !== '';
+function renderFilters() {
+  const dict = L();
+  const btn = (id, label) => h('button', {
+    type: 'button',
+    class: `filter-btn${filters.has(id) ? ' is-active' : ''}`,
+    'data-fkey': `filter:${id}`,
+    'aria-pressed': String(filters.has(id)),
+    onclick: () => toggleFilter(id)
+  }, label);
+  const box = $('#filters');
+  const left = box.scrollLeft;
+  box.replaceChildren(...[
+    btn('week', dict.fWeek),
+    btn('free', dict.fFree),
+    btn('hs', dict.fHwaseong),
+    (FRESH.size > 0 || filters.has('new')) && btn('new', dict.fNew(FRESH.size)),
+    btn('saved', dict.fSaved(savedCount()))
+  ].filter(Boolean));
+  box.scrollLeft = left;
+  // 무엇이 지워지는지 버튼에 그대로 적음
+  const [label, aria] = dict.clearLabels[!query ? 'cond' : (filters.size ? 'all' : 'q')];
+  $('#clearBtn').textContent = label;
+  $('#clearBtn').setAttribute('aria-label', aria);
+  $('#clearBtn').hidden = !hasConditions();
+}
+
+/* ---------- 렌더링: 공통 소식 카드 (화성시 / 전체 피드 공용) ---------- */
+/* '무료 · 재료비 2만 원'처럼 참가비만 무료인 소식은 '일부 유료' */
+const costFlags = it => [it.paid && (/^[^\d(]*무료/.test(it.cost) ? L().partPaid : L().paid), it.vendor && L().vendor].filter(Boolean);
+const costLabel = it => (it.type === '지원·혜택' && !it.paid) ? L().benefit : L().cost;
+function costValue(it, v) {
+  const flags = costFlags(it);
+  const text = v.cost || (flags.length ? L().costCheckOrg : '');
+  if (!text) return null;
+  return [flags.map(f => h('span', { class: 'cost-flag', text: f })), text === L().paid && it.paid ? '' : text];
+}
+const factRows = rows => rows.filter(r => r[1]).map(([k, val, minor]) => [h('dt', { text: k }), h('dd', { class: minor && 'is-minor' }, val)]);
+const srcEl = (it, v) => h('span', { class: `row-source${it.source === 'gongram' ? ' is-school' : ''}`, text: v.srcLabel });
+const newFlag = it => FRESH.has(it.id) && h('span', { class: 'new-flag', text: L().newBadge });
+
+function buildOpportunityCard(it, where) {
+  const dict = L();
+  const v = getItemView(it);
+  const actions = buildActions(it, v);
+  const showSrc = !(it.isWeb && it.source_name && it.source_name === it.org);
+  const fkey = `${where}:${it.id}`;
+  return h('li', {
+    class: `opp-card${it.isPast ? ' is-past' : ''}`,
+    'data-id': it.id,
+    onclick: e => { if (!e.target.closest('a')) openDetail(it.id, fkey); }
+  },
+    h('div', { class: 'row-top' },
+      h('span', { class: `dday ${v.urg.cls}`, text: v.urg.label }),
+      h('span', { class: 'row-date', text: v.dateLine }),
+      newFlag(it),
+      SAVED.has(it.id) && h('span', { class: 'saved-mark', role: 'img', 'aria-label': dict.btnSaved }, icon('save')),
+      h('span', { class: 'row-field', text: it.tags.map(catShort).join(' · ') })
+    ),
+    h('div', { class: 'row-head' },
+      v.lead && h('span', { class: 'row-lead', text: v.lead }),
+      h('button', { type: 'button', class: 'row-title-btn', 'aria-haspopup': 'dialog', 'data-fkey': fkey, 'aria-label': v.lead ? v.title : null },
+        h('h3', { class: 'row-title', text: v.main }))
+    ),
+    v.summary && h('p', { class: 'row-summary', text: v.summary }),
+    h('dl', { class: 'fact-list' }, factRows([
+      [dict.dtTarget, v.target],
+      [costLabel(it), costValue(it, v)],
+      [dict.dtPlace, v.place, true],
+      [dict.dtOrg, v.org, true]
+    ])),
+    h('div', { class: 'row-actions' }, h('div', { class: 'action-links' }, actions), showSrc && srcEl(it, v))
+  );
+}
+
+const cardMaker = (it, where) => Object.assign(() => buildOpportunityCard(it, where), { id: it.id });
+
+/* PC 여러 열: 버튼 줄 위에 빈 곳이 남는 카드는 요약을 더 펼치고, 그래도 남으면 일정·신청 방법을 보여 줌 */
+function useSlack(cards) {
+  const jobs = [];
+  for (const card of cards) {
+    const sum = card.querySelector('.row-summary');
+    const facts = card.querySelector('.fact-list');
+    const foot = card.querySelector('.row-actions');
+    if (!sum || !facts || !foot) continue;
+    const line = parseFloat(getComputedStyle(sum).lineHeight);
+    const spare = foot.getBoundingClientRect().top - facts.getBoundingClientRect().bottom - 9;
+    if (spare >= line) jobs.push([card, sum, facts, foot, Math.round(sum.clientHeight / line) + Math.floor(spare / line)]);
+  }
+  jobs.forEach(([, sum, , , n]) => sum.style.setProperty('--sum-lines', n));
+  const gap = (facts, foot) => foot.getBoundingClientRect().top - facts.getBoundingClientRect().bottom - 9;
+  for (const [card, , facts, foot] of jobs) {
+    if (gap(facts, foot) < 44) continue;
+    let cut = null;
+    const it = ITEMS.find(x => x.id === card.dataset.id);
+    const v = getItemView(it);
+    for (const row of [[L().dtPeriod, v.period, true], [it.isPast ? L().dtHowPast : L().dtHow, v.how, true]]) {
+      const tall = card.offsetHeight;
+      const els = factRows([row]).flat();
+      facts.append(...els);
+      if (card.offsetHeight > tall) { els.forEach(el => el.remove()); cut = cut || row; }   // 줄이 늘어나면 넣지 않음
+    }
+    // 다 넣기엔 길면 남는 줄 수만큼만
+    const lines = Math.floor((gap(facts, foot) - 9) / 20.4);
+    if (!cut) card.classList.toggle('is-short', lines > 1);
+    if (!cut || lines < 1) continue;
+    const p = h('p', { class: 'row-more' }, h('b', { text: cut[0] }), cut[1]);
+    p.style.setProperty('--more-lines', lines);
+    facts.after(p);
+  }
+}
+
+/* 휴대폰: 마감일부터 첫 버튼까지가 칸보다 긴 카드는 요약·장소·주최를 줄임(전체는 팝업에 있음) */
+function trimTall(cards) {
+  const room = innerHeight - $('.topbar').offsetHeight - $('#stickyChipsNav').offsetHeight - 14;
+  const tooTall = card => {
+    const btn = card.querySelector('.btn-link');
+    return btn && btn.getBoundingClientRect().bottom - card.querySelector('.row-top').getBoundingClientRect().top > room;
+  };
+  let tall = cards.filter(c => c.classList.contains('opp-card') && tooTall(c));
+  for (const step of ['is-brief', 'is-briefer']) {
+    tall.forEach(c => c.classList.add(step));
+    tall = tall.filter(tooTall);
+  }
+}
+const isPhone = () => innerWidth < 680;
+const PHONE_STEP = 10;
+const fitCards = cards => isPhone() ? trimTall(cards) : useSlack(cards);
+
+/* 칸 안에서 지금 보는 소식과 그 위치. 언어나 창 너비가 바뀌어 높이가 달라져도 같은 소식으로 돌아감 */
+function listPlace(scroller) {
+  if (isPhone()) {   // 펼친 건수와, 화면 위쪽에 보이는 카드
+    const ul = scroller.querySelector('.card-grid');
+    const top = Math.max(0, $('.topbar').getBoundingClientRect().bottom, $('#stickyChipsNav').getBoundingClientRect().bottom);
+    const card = [...ul.querySelectorAll('.opp-card')].find(c => c.getBoundingClientRect().bottom > top + 40);
+    const y = card ? card.getBoundingClientRect().top : innerHeight;
+    return { shown: ul.querySelectorAll(':scope > li:not(.list-more)').length, ...(y < innerHeight * 0.6 && { id: card.dataset.id, off: y }) };
+  }
+  if (scroller.scrollTop < 4) return null;
+  const box = scroller.getBoundingClientRect();
+  const cards = [...scroller.querySelectorAll('.opp-card')].map(c => [c.dataset.id, c.getBoundingClientRect()]);
+  const seen = r => Math.min(r.bottom, box.bottom) - Math.max(r.top, box.top);
+  const hit = cards.find(([, r]) => seen(r) >= Math.min(r.height, box.height) / 2) || cards.find(([, r]) => seen(r) > 0);
+  return hit ? { id: hit[0], off: hit[1].top - box.top, part: (hit[1].top - box.top) / hit[1].height, y: scroller.scrollTop } : null;
+}
+/* 언어를 바꿀 때는 제목부터 견줘 볼 수 있게 카드 첫 줄이 보이는 곳으로 */
+const toCard = (ul, p) => {
+  const card = p && p.id && [...ul.children].find(c => c.dataset.id === p.id);
+  if (card) window.scrollBy({ top: card.getBoundingClientRect().top - p.off, behavior: 'instant' });
+  return Boolean(card);
+};
+const titleFirst = p => p && { ...p, off: Math.max(p.off, 8) };
+
+/* 긴 목록은 보이는 만큼만 먼저 그리고, 칸 안에서 내려가면 이어서 그림 */
+const listWatchers = new Map();
+function fillList(ul, scroller, makers, restoreTo) {
+  if (listWatchers.has(ul)) listWatchers.get(ul).disconnect();
+  let i = 0;
+  const more = h('li', { class: 'list-more', role: 'presentation' });
+  const phone = isPhone();
+  if (phone) scroller.removeAttribute('tabindex'); else scroller.tabIndex = 0;
+  const add = () => {
+    const part = makers.slice(i, i + (phone ? PHONE_STEP : 15)).map(f => f());
+    i += part.length;
+    more.before(...part);
+    fitCards(part);
+    if (i >= makers.length) more.remove();
+    else if (phone) {
+      more.replaceChildren(h('button', {
+        type: 'button',
+        class: 'all-btn',
+        onclick: () => {
+          const from = i;
+          add();
+          const next = [...ul.children].slice(from).find(c => c.dataset.id);
+          if (next) focusQuiet(next.querySelector('.row-title-btn'));
+        },
+        text: L().moreBtn(makers.slice(i).filter(f => f.id).length)
+      }));
+    }
+  };
+  ul.replaceChildren(more);
+  add();
+  if (phone) {
+    const upTo = Math.max((restoreTo && restoreTo.shown) || 0, restoreTo && restoreTo.id ? makers.findIndex(f => f.id === restoreTo.id) + 1 : 0);
+    while (i < makers.length && i < upTo) add();
+    return;
+  }
+  let want = (restoreTo && restoreTo.y) || 0;
+  const at = restoreTo ? makers.findIndex(f => f.id === restoreTo.id) : -1;
+  while (at >= i) add();
+  const spot = () => {
+    if (at < 0) return want;
+    const r = ul.children[at].getBoundingClientRect();
+    const off = restoreTo.off < 0 ? restoreTo.part * r.height : Math.min(restoreTo.off, scroller.clientHeight - 80);
+    return Math.max(0, r.top - scroller.getBoundingClientRect().top + scroller.scrollTop - off);
+  };
+  while (i < makers.length && scroller.scrollHeight < spot() + scroller.clientHeight * 2) add();
+  want = spot();
+  scroller.scrollTop = want;
+  if (i >= makers.length) return;
+  if (typeof IntersectionObserver !== 'function') { while (i < makers.length) add(); return; }
+  const io = new IntersectionObserver(es => {
+    if (!es.some(e => e.isIntersecting)) return;
+    add();
+    io.unobserve(more);
+    if (i < makers.length) io.observe(more); else io.disconnect();
+  }, { root: scroller, rootMargin: '900px 0px' });
+  io.observe(more);
+  listWatchers.set(ul, io);
+}
+
+/* ---------- 소식 상세 팝업 ---------- */
+function buildDetailContent(it) {
+  const dict = L();
+  const v = getItemView(it);
+  const msg = h('p', { class: 'dlg-msg', role: 'status' });
+  const isSaved = SAVED.has(it.id);
+  const links = buildActions(it, v, true);
+  const saveBtn = h('button', {
+    type: 'button', class: 'btn-link btn-tool', 'data-fkey': 'dlg:save', 'aria-pressed': String(isSaved),
+    onclick: () => toggleSaved(it.id)
+  }, icon('save'), isSaved ? dict.btnSaved : dict.btnSave);
+  const shareBtn = h('button', {
+    type: 'button', class: 'btn-link btn-tool', 'data-fkey': 'dlg:share', onclick: () => shareItem(it)
+  }, icon('share'), dict.btnShare);
+  return [
+    h('div', { class: 'dlg-bar' },
+      h('div', { class: 'dlg-bar-text' },
+        h('span', { class: `dday ${v.urg.cls}`, text: v.urg.label }),
+        h('span', { class: 'row-date', text: v.dateLine }),
+        newFlag(it)
+      ),
+      h('button', { type: 'button', class: 'dlg-close', 'data-fkey': 'dlg:close', 'aria-label': dict.btnClose, onclick: closeDetail }, icon('close'))
+    ),
+    h('div', { class: 'dlg-scroll' },
+      h('h2', { class: 'dlg-title', id: 'oppDialogTitle', text: v.title }),
+      it.isPast && h('p', { class: 'dlg-past', text: dict.pastNote }),
+      v.summary && h('p', { class: 'dlg-summary', text: v.summary }),
+      !links.length && h('div', { class: 'dlg-nolink' },
+        h('p', { text: dict.noLink(v.org) }),
+        h('button', { type: 'button', class: 'btn-link', 'data-fkey': 'dlg:copy', onclick: async () => {
+          detailMessage(await copyText(it.title) ? dict.titleCopied : dict.copyFailMsg);
+        } }, dict.btnCopyTitle)),
+      h('dl', { class: 'fact-list dlg-facts' }, factRows([
+        [dict.dtPeriod, v.period],
+        [dict.dtTarget, v.target],
+        [costLabel(it), costValue(it, v)],
+        [it.isPast ? dict.dtHowPast : dict.dtHow, v.how],
+        [dict.dtPlace, v.place],
+        [v.org === v.srcName ? dict.dtOrgSource : dict.dtOrg, v.org],
+        [dict.dtField, [v.type, ...it.tags.map(catShort)].filter((x, i, a) => x && a.findIndex(y => fold(y).replace(/[·\/]/g, '') === fold(x).replace(/[·\/]/g, '')) === i).join(' · ')],
+        [dict.dtSource, v.org === v.srcName ? '' : v.srcName]
+      ]))
+    ),
+    h('div', { class: 'dlg-foot' },
+      links.length > 0 && h('div', { class: 'action-links' }, links),
+      saveBtn, shareBtn, msg)
+  ];
+}
+
+function drawDetail(it) {
+  const dlg = $('#oppDialog');
+  dlg.replaceChildren(...buildDetailContent(it).filter(Boolean));
+  if (detailSizes) { detailSizes.disconnect(); dlg.querySelectorAll('.dlg-bar, .dlg-foot').forEach(el => detailSizes.observe(el)); }
+  fitDetail();
+}
+/* 고정된 위아래 줄이 커져 내용이 창의 절반도 안 되면, 고정을 풀고 창 전체를 스크롤 */
+function fitDetail() {
+  const dlg = $('#oppDialog');
+  const body = dlg.open && dlg.querySelector('.dlg-scroll');
+  if (!body) return;
+  const top = dlg.scrollTop;
+  const facts = dlg.querySelector('.dlg-facts');
+  const value = facts.querySelector('dd');
+  facts.classList.remove('is-stack');   // 값 칸이 한 줄에 몇 글자뿐이면 이름표 아래로 내림
+  facts.classList.toggle('is-stack', Boolean(value) && value.clientWidth < parseFloat(getComputedStyle(value).fontSize) * 8);
+  dlg.classList.remove('is-loose');
+  dlg.classList.toggle('is-loose', body.scrollHeight > body.clientHeight + 1 && body.clientHeight < dlg.clientHeight * 0.5);
+  dlg.scrollTop = top;
+}
+const detailSizes = typeof ResizeObserver === 'function' ? new ResizeObserver(fitDetail) : null;
+/* 보던 위치와 초점을 지키며 팝업을 다시 그림 */
+function redrawDetail() {
+  const dlg = $('#oppDialog');
+  const [a, b] = [dlg.scrollTop, dlg.querySelector('.dlg-scroll').scrollTop];
+  keepFocus(() => drawDetail(ITEMS.find(x => x.id === detailItemId)));
+  dlg.scrollTop = a;
+  dlg.querySelector('.dlg-scroll').scrollTop = b;
+}
+function openDetail(id, from, fromHistory) {
+  const it = ITEMS.find(x => x.id === id);
+  const dlg = $('#oppDialog');
+  if (!it) {
+    if (fromHistory) {
+      try { history.replaceState(null, '', makeUrl('')); } catch {}
+      showNote(L().itemGone, L().btnClose, hideNote);
+    }
+    return;
+  }
+  detailItemId = id;
+  if (from) detailFrom = from;
+  drawDetail(it);
+  if (!dlg.open) {
+    dlg.showModal();
+    fitDetail();
+    document.body.classList.add('dlg-open');
+    // 팝업을 방문 기록에 남겨 휴대폰 '뒤로'가 팝업부터 닫게 함
+    if (!fromHistory) { try { history.pushState({ dlg: true }, '', makeUrl(id)); } catch {} }
+  }
+}
+function closeDetail() {
+  const dlg = $('#oppDialog');
+  if (dlg.open) dlg.close();
+}
+function onDetailClosed() {
+  const id = detailItemId;
+  detailItemId = null;
+  document.body.classList.remove('dlg-open');
+  if (savedDirty) refreshLists();
+  // 누른 카드로, 공유 주소로 들어왔으면 지금 보이는 제목으로 초점을 돌림
+  const seen = el => { if (!el) return false; const r = el.getBoundingClientRect(); return r.top >= 0 && r.bottom <= innerHeight; };
+  const back = (detailFrom && byKey(detailFrom)) || [byKey(`feed:${id}`), $('#heroTitle'), $('#feedHeading')].find(seen);
+  if (back) focusQuiet(back); else showFeed();
+  detailFrom = '';
+  if (!new URLSearchParams(location.search).has('item')) return;
+  if (history.state && history.state.dlg) history.back();
+  else { try { history.replaceState(null, '', makeUrl('')); } catch {} }
+}
+
+function detailMessage(text) {
+  const el = $('#oppDialog .dlg-msg');
+  if (el) el.textContent = text;
+}
+function toggleSaved(id) {
+  const want = !SAVED.has(id);
+  loadSaved();                      // 다른 탭에서 저장한 것까지 합친 뒤 이 소식만 바꿈
+  if (want) SAVED.add(id); else SAVED.delete(id);
+  const ok = writeStore(SAVED_STORAGE_KEY, [...SAVED]);
+  if (!ok) { if (want) SAVED.delete(id); else SAVED.add(id); }
+  savedDirty = true;
+  renderFilters();
+  redrawDetail();
+  detailMessage(!ok ? L().saveFailMsg : (want ? L().savedMsg : L().unsavedMsg));
+}
+/* 저장 표시가 바뀐 목록 다시 그리기(보던 위치 유지) */
+function refreshLists() {
+  savedDirty = false;
+  const at = isPhone() && pagePlace();
+  keepFocus(() => { renderHwaseong(listPlace($('#hwaseongScroll'))); renderFeed(listPlace($('#feedScroll'))); });
+  if (at) backToPlace(at);
+}
+window.addEventListener('storage', e => {
+  if (!dataLoaded || (e.key !== SAVED_STORAGE_KEY && e.key !== null)) return;
+  loadSaved();
+  if (!detailItemId) { refreshLists(); return; }
+  savedDirty = true;
+  renderFilters();
+  redrawDetail();
+});
+async function shareItem(it) {
+  const dict = L();
+  const v = getItemView(it);
+  const url = new URL(location.pathname, location.origin);
+  if (currentLang !== 'ko') url.searchParams.set('lang', currentLang);
+  url.searchParams.set('item', it.id);
+  const text = [
+    v.title,
+    `${v.urg.label} · ${v.dateLine}`,
+    v.target && `${dict.dtTarget}: ${v.target}`,
+    v.cost && `${costLabel(it)}: ${[...costFlags(it), v.cost].filter((x, i, a) => a.indexOf(x) === i).join(' · ')}`
+  ].filter(Boolean).join('\n');
+  if (navigator.share && matchMedia('(pointer: coarse)').matches) {
+    try { await navigator.share({ title: v.title, text, url: url.href }); return; }
+    catch (e) { if (e && e.name === 'AbortError') return; }
+  }
+  detailMessage(await copyText(`${text}\n${url.href}`) ? dict.copiedMsg : dict.copyFailMsg);
+}
+async function copyText(text) {
+  try { await navigator.clipboard.writeText(text); return true; } catch {}
+  // 복사 기능이 막힌 앱 속 브라우저용
+  const from = document.activeElement;
+  const ta = h('textarea', { class: 'sr-only', readonly: true });
+  ta.value = text;
+  $('#oppDialog').append(ta);
+  ta.select();
+  let ok = false;
+  try { ok = document.execCommand('copy'); } catch {}
+  ta.remove();
+  if (from) focusQuiet(from);
+  return ok;
+}
+
+/* ---------- 렌더링: 우리 동네 화성시 소식 ---------- */
+function renderHwaseong(restoreTo) {
+  const dict = L();
+  const sec = $('#hwaseongSection');
+  const noteEl = $('#hwaseongNote');
+  const hsAll = ITEMS.filter(it => it.hs);
+  sec.hidden = !hsAll.length;
+  if (!hsAll.length) return;
+
+  const active = hsAll.filter(it => !it.isPast);
+  const past = hsAll.filter(it => it.isPast);
+  const few = active.length < 3 && past.length > 0;
+  $('#hwaseongCount').textContent = active.length ? dict.hwaseongBadgeActive(active.length) : dict.hwaseongBadgeRef(past.length);
+  noteEl.hidden = !few;
+  noteEl.textContent = few ? (active.length ? dict.hwaseongNoteFew : dict.hwaseongNoteNone) : '';
+  fillList($('#hwaseongGrid'), $('#hwaseongScroll'),
+    (few ? [...active, ...past] : active).map(it => cardMaker(it, 'hs')), restoreTo);
+}
+
+/* ---------- 렌더링: 7일 안에 마감되는 소식 ---------- */
+function renderUrgent() {
+  const dict = L();
+  const hot = allIn(activeCat).filter(isHot);
+  const shown = hot.slice(0, 6);
+  $('#urgentSection').hidden = !hot.length;
+  $('#urgentCount').textContent = dict.urgentCount(hot.length, shown.length);
+  const allBtn = $('#urgentAll');
+  allBtn.hidden = hot.length <= shown.length;
+  allBtn.textContent = dict.urgentAll(hot.length);
+  $('#urgentRail').replaceChildren(...shown.map(it => {
+    const v = getItemView(it);
+    const fkey = `urg:${it.id}`;
+    return h('button', {
+      type: 'button',
+      class: 'urgent-card',
+      'aria-haspopup': 'dialog',
+      'data-fkey': fkey,
+      onclick: () => openDetail(it.id, fkey)
+    },
+      h('span', { class: `dday ${v.urg.cls}`, text: v.urg.label }),
+      h('span', { class: 'urgent-title', text: v.main })
+    );
+  }));
+}
+
+/* ---------- 렌더링: 신청·원문·공문 링크 ---------- */
+function buildActions(it, v, inDialog) {
+  const dict = L();
+  const links = [];
+  const add = (href, label, aria, before, after) => links.push(h('a', {
+    class: `btn-link${inDialog && !links.length && !it.isPast ? ' is-main' : ''}`,
+    href,
+    target: '_blank',
+    rel: 'noopener noreferrer',
+    'aria-label': `${label}: ${v.title}${aria}`
+  }, before && icon(before), label, after && icon(after)));
+  const sameUrl = Boolean(it.link && it.source_url && it.link === it.source_url);
+  if (it.link && !(sameUrl && it.isWeb)) {
+    add(it.link, it.isPast ? dict.btnPast : dict.btnApply, dict.newWindow, '', 'ext');
+  }
+  it.pdfs.forEach((p, i) => add(p, it.pdfs.length > 1 ? dict.btnPdfN(i + 1) : dict.btnPdf, dict.pdfAria, 'doc', ''));
+  if (it.source_url && !(sameUrl && !it.isWeb)) {
+    add(it.source_url, it.isPast && !links.length ? dict.btnPast : dict.btnSource, dict.newWindow, '', 'ext');
+  }
+  return links;
+}
+
+/* ---------- 렌더링: 전체 피드 ---------- */
+function emptyMessage() {
+  const dict = L();
+  if (filters.has('saved') && !savedCount()) return [dict.emptySavedTitle, dict.emptySavedBody];
+  if (hasConditions()) return [dict.emptyFilterTitle, dict.emptyFilterBody];
+  if (activeCat === '전체') return [dict.emptyAll, dict.emptySub];
+  const others = CATS.filter(x => x.id !== activeCat && activeIn(x.id).length).slice(0, 3);
+  return [dict.emptyCat(catLabel(activeCat)), dict.emptySub, others.length && dict.emptyOthers(others.map(o => catLabel(o.id)).join(', '))];
+}
+function renderFeed(restoreTo) {
+  const dict = L();
+  const list = visibleItems();
+  const activeCnt = list.filter(it => !it.isPast).length;
+  const pastCnt = list.length - activeCnt;
+
+  $('#feedBar').classList.toggle('is-cat', Boolean(CAT[activeCat]));
+  $('#feedHeading').textContent = CAT[activeCat] ? catLabel(activeCat) : dict.feedAll;
+  $('#feedStats').replaceChildren(dict.feedStats(activeCnt, pastCnt), activeCnt > 1 ? h('span', { class: 'sort-note', text: dict.sortNote }) : '');
+  renderFilters();
+  $('#hwaseongScope').textContent = dict.hwaseongScope;
+  $('#hwaseongScope').hidden = activeCat === '전체' && !hasConditions();
+  measureBars();   // 카드 길이를 맞추기 전에 목록 칸 높이부터 정함
+
+  if (!list.length) {
+    const [title, ...body] = emptyMessage();
+    fillList($('#cards'), $('#feedScroll'), [() => h('li', { class: 'empty-box' },
+      h('p', null, h('strong', { text: title }), body.filter(Boolean).map(t => [h('br'), t])),
+      (hasConditions() || activeCat !== '전체') && h('button', {
+        type: 'button',
+        class: 'all-btn',
+        onclick: () => {
+          if (hasConditions()) { clearConditions(); return; }
+          go('전체', false);
+          focusQuiet($('#feedHeading'));
+        },
+        text: hasConditions() ? dict.clearLabels[!query ? 'cond' : (filters.size ? 'all' : 'q')][1] : dict.viewAllBtn
+      })
+    )]);
+    return;
+  }
+
+  const makers = list.map(it => cardMaker(it, 'feed'));
+  if (pastCnt) {
+    makers.splice(activeCnt, 0, () => h('li', { class: 'feed-divider' },
+      h('span', { text: dict.pastDividerText }),
+      h('span', { text: dict.countUnit(pastCnt) })
+    ));
+  }
+  fillList($('#cards'), $('#feedScroll'), makers, restoreTo);
+}
+
+/* 분야·조건이 바뀌면 관련 칸만, 언어나 데이터가 바뀌면 전부 다시 그림 */
+function renderView(restoreTo) {
+  keepFocus(() => {
+    renderTiles();
+    renderUrgent();
+    renderChips();
+    renderFeed(restoreTo);
+  });
+  measureBars();
+}
+function renderAll(restoreTo, hsRestoreTo) {
+  keepFocus(() => {
+    applyStaticTexts();
+    renderView(restoreTo);
+    renderHwaseong(hsRestoreTo);
+    if (detailItemId) drawDetail(ITEMS.find(x => x.id === detailItemId));
+  });
+}
+
+/* ---------- 주소: ?lang=vi&tag=체육&f=free,hs&q=수영&item=소식ID (예전 #체육 주소도 읽음) ---------- */
+function readUrl() {
+  const q = new URLSearchParams(location.search);
+  let hash = '';
+  try { hash = decodeURIComponent(location.hash.slice(1)); } catch {}
+  const raw = CAT[hash] ? hash : (q.get('tag') || '');
+  const cat = TAG_ALIAS[raw] || raw;
+  return {
+    cat: CAT[cat] ? cat : '전체',
+    f: new Set((q.get('f') || '').split(',').filter(x => FILTER_IDS.includes(x))),
+    q: (q.get('q') || '').slice(0, 60),
+    item: q.get('item') || ''
+  };
+}
+function makeUrl(itemId, forceLang) {
+  const q = new URLSearchParams(location.search);
+  const put = (k, v) => { if (v) q.set(k, v); else q.delete(k); };
+  if (forceLang || q.has('lang')) q.set('lang', currentLang);
+  put('tag', activeCat === '전체' ? '' : activeCat);
+  put('f', [...filters].join(','));
+  put('q', query);
+  put('item', itemId || '');
+  const qs = q.toString();
+  return location.pathname + (qs ? '?' + qs : '');
+}
+const rememberScroll = () => scrollMemory.set(viewKey(), listPlace($('#feedScroll')));
+
+/* 뒤로·앞으로, 직접 연 주소를 화면에 반영 */
+function syncFromUrl(first) {
+  if (!dataLoaded) return;
+  const u = readUrl();
+  const before = viewKey();
+  if (!first) rememberScroll();
+  activeCat = u.cat;
+  filters = u.f;
+  query = u.q;
+  if (first || viewKey() !== before) {
+    $('#searchInput').value = query;
+    if (first) { renderAll(place && place.list, place && place.hs); restorePlace(); }
+    else {
+      const back = scrollMemory.get(viewKey());
+      renderView(back);
+      if (isPhone()) toCard($('#cards'), back);
+    }
+  }
+  if (u.item) { if (u.item !== detailItemId) openDetail(u.item, '', true); }
+  else closeDetail();
+  const want = makeUrl(detailItemId);
+  if (location.hash || want !== location.pathname + location.search) {
+    try { history.replaceState(history.state, '', want); } catch {}
+  }
+}
+
+const calmMotion = () => matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
+function go(id, toFeed) {
+  const next = CAT[id] ? id : '전체';
+  if (next !== activeCat) {
+    rememberScroll();
+    activeCat = next;
+    try { history.pushState(null, '', makeUrl('')); } catch {}
+    renderView();
+  }
+  const top = $('#feedSection').getBoundingClientRect().top;
+  if (toFeed) showFeed();
+  else if (top < 0 || top > innerHeight * 0.6) $('#feedSection').scrollIntoView({ behavior: calmMotion(), block: 'start' });
+}
+function showFeed() {
+  $('#feedSection').scrollIntoView({ behavior: calmMotion(), block: 'start' });
+  focusQuiet($('#feedHeading'));
+}
+function conditionsChanged() {
+  try { history.replaceState(history.state, '', makeUrl('')); } catch {}
+  keepFocus(() => renderFeed());
+  measureBars();
+}
+function toggleFilter(id) {
+  if (filters.has(id)) filters.delete(id); else filters.add(id);
+  conditionsChanged();
+}
+function clearConditions() {
+  filters.clear();
+  query = '';
+  $('#searchInput').value = '';
+  conditionsChanged();
+  focusQuiet($('#feedHeading'));
+  reveal($('#feedHeading'));
+}
+
+/* 상단 바·분야 메뉴의 실제 높이를 재서 목록 위치와 높이를 맞춤.
+   글자를 크게 키워 두 막대가 화면을 많이 차지하면 고정을 풂 */
+function measureBars() {
+  const root = document.documentElement;
+  const top = $('.topbar').offsetHeight;
+  const chips = $('#stickyChipsNav').offsetHeight;
+  const loose = top + chips > innerHeight * 0.28;
+  root.classList.toggle('no-stick', loose);
+  root.style.setProperty('--topbar-h', `${loose ? 0 : top}px`);
+  root.style.setProperty('--chips-h', `${loose ? 0 : chips}px`);
+  root.style.setProperty('--feedbar-h', `${$('#feedBar').offsetHeight}px`);
+}
+
+$('#langSwitch').addEventListener('click', e => {
+  const btn = e.target.closest('.lang-btn');
+  if (btn && btn.dataset.lang) setLang(btn.dataset.lang);
+});
+$('#brandBtn').addEventListener('click', () => {
+  if (dataLoaded) {
+    if (hasConditions()) clearConditions();
+    go('전체', false);
+  }
+  window.scrollTo({ top: 0, behavior: calmMotion() });
+  focusQuiet($('#brandBtn'));
+});
+/* 건너뛰기는 주소를 바꾸지 않음(고른 분야 유지) */
+$('#skipLink').addEventListener('click', e => {
+  e.preventDefault();
+  $('#main').focus({ preventScroll: true });
+  window.scrollTo({ top: 0 });
+});
+$('#urgentAll').addEventListener('click', () => {
+  // 버튼에 적힌 건수와 같게: 분야만 남기고 다른 조건은 비움
+  filters = new Set(['week']);
+  query = '';
+  $('#searchInput').value = '';
+  conditionsChanged();
+  showFeed();
+});
+let searchTimer = 0;
+$('#clearBtn').addEventListener('click', clearConditions);
+$('#searchInput').addEventListener('input', () => {
+  clearTimeout(searchTimer);
+  searchTimer = setTimeout(() => {
+    const v = $('#searchInput').value.trim();
+    if (!dataLoaded || v === query) return;
+    query = v;
+    conditionsChanged();
+  }, 180);
+});
+/* 휴대폰 자판의 '검색'을 누르면 자판을 내려 결과가 보이게 함 */
+$('#searchInput').addEventListener('keydown', e => {
+  if (e.key === 'Enter' && !e.isComposing && matchMedia('(pointer: coarse)').matches) e.target.blur();
+});
+
+$('#oppDialog').addEventListener('close', onDetailClosed);
+/* 팝업 바깥(배경) 클릭 = X 버튼과 동일. 안에서 누르고 밖에서 뗀 드래그는 무시 */
+const outsideBox = (el, e) => {
+  const r = el.getBoundingClientRect();
+  return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+};
+let dlgDownOutside = false;
+$('#oppDialog').addEventListener('pointerdown', e => {
+  dlgDownOutside = e.target === e.currentTarget && outsideBox(e.currentTarget, e);
+});
+$('#oppDialog').addEventListener('click', e => {
+  if (dlgDownOutside && e.target === e.currentTarget && outsideBox(e.currentTarget, e)) closeDetail();
+  dlgDownOutside = false;
+});
+window.addEventListener('popstate', () => syncFromUrl(false));
+/* 창 너비가 바뀌면 카드 높이 맞춤을 새로 함 */
+let fitWidth = innerWidth;
+let fitTimer = 0;
+window.addEventListener('resize', () => {
+  measureBars();
+  fitDetail();
+  if (innerWidth === fitWidth) return;
+  fitWidth = innerWidth;
+  clearTimeout(fitTimer);
+  fitTimer = setTimeout(() => { if (dataLoaded) refreshLists(); }, 180);
+});
+if (typeof ResizeObserver === 'function') {
+  const ro = new ResizeObserver(measureBars);
+  [$('.topbar'), $('#stickyChipsNav'), $('#feedBar')].forEach(el => ro.observe(el));
+}
+/* 자정을 넘긴 화면으로 돌아오면 D-day를 새로 계산(주소에 분야·조건이 남아 있어 그대로 복원) */
+const refreshIfNewDay = () => { if (!document.hidden && dayNow() !== TODAY_UTC) location.reload(); };
+document.addEventListener('visibilitychange', refreshIfNewDay);
+window.addEventListener('pageshow', e => { if (e.persisted) refreshIfNewDay(); });
+
+/* ---------- 데이터 불러오기 (fetch) ---------- */
+function showLoadError() {
+  const dict = L();
+  dataLoadFailed = true;
+  document.body.classList.add('is-error');
+  applyStaticTexts();
+  const box = $('#errBox');
+  box.replaceChildren(
+    h('p', { text: dict.errBody }),
+    h('button', { type: 'button', class: 'all-btn', onclick: () => location.reload(), text: dict.retryBtn })
+  );
+  box.hidden = false;
+}
+
+/* 지금 화면 가운데에 있는 구역과 두 목록의 위치 */
+const PARTS = ['#urgentSection', '.hero-bento', '#feedSection', '#hwaseongSection', 'footer'];
+function pagePlace() {
+  const at = PARTS.find(s => { const r = $(s).getBoundingClientRect(); return r.height && r.bottom > innerHeight * 0.5; });
+  return { y: scrollY, at, top: at ? $(at).getBoundingClientRect().top : 0, list: listPlace($('#feedScroll')), hs: listPlace($('#hwaseongScroll')) };
+}
+function backToPlace(p) {
+  if (isPhone() && (p.at === '#feedSection' ? toCard($('#cards'), p.list) : p.at === '#hwaseongSection' && toCard($('#hwaseongGrid'), p.hs))) return;
+  const el = p.y > 4 && PARTS.includes(p.at) ? $(p.at) : null;
+  window.scrollTo({ top: el && el.offsetHeight ? scrollY + el.getBoundingClientRect().top - p.top : p.y, behavior: 'instant' });
+}
+
+/* 새로고침하면 보던 곳으로 */
+const PLACE_KEY = 'class_opp_place';
+history.scrollRestoration = 'manual';
+window.addEventListener('pagehide', () => {
+  if (!dataLoaded) return;
+  try { sessionStorage.setItem(PLACE_KEY, JSON.stringify({ url: location.pathname + location.search, ...pagePlace() })); } catch {}
+  history.scrollRestoration = 'manual';
+});
+window.addEventListener('pageshow', e => { if (e.persisted) history.scrollRestoration = 'auto'; });
+function readPlace() {
+  const nav = performance.getEntriesByType('navigation')[0];
+  if (!nav || nav.type === 'navigate') return null;
+  try {
+    const p = JSON.parse(sessionStorage.getItem(PLACE_KEY));
+    return p && p.url === location.pathname + location.search ? p : null;
+  } catch { return null; }
+}
+const place = readPlace();
+function restorePlace() {
+  if (place) backToPlace(place);
+  history.scrollRestoration = 'auto';
+}
+
+applyStaticTexts();
+renderTiles();
+measureBars();
+
+Promise.all([
+  fetch('./data.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }),
+  loadTranslations(currentLang)
+])
+  .then(([data, trOk]) => {
+    if (!data || !Array.isArray(data.items)) throw new Error('소식 형식 오류');
+    const valid = data.items.filter(x => x && typeof x === 'object' && str(x.id) && str(x.title));
+    if (data.items.length && !valid.length) throw new Error('읽을 수 있는 소식이 없음');
+    const ids = new Set();   // ID가 겹치면 다른 소식의 상세가 열리므로 먼저 온 것만 씀
+    ITEMS = sortItems(valid.map(normalize).filter(it => !ids.has(it.id) && ids.add(it.id)));
+    lastUpdatedDl = parseDate(data.updated);
+    loadSaved();
+    updateSeen();
+    dataLoaded = true;
+    if (!trOk) showNote(L().trFail, L().trRetry, applyLangData);
+    syncFromUrl(true);
+  })
+  .catch(err => {
+    console.warn('data.json 불러오기 실패:', err);
+    showLoadError();
+  });
+</script>
+</body>
+</html>
