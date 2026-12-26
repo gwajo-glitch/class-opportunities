@@ -1021,12 +1021,12 @@
     },
     "w370def27": {
       "title": "Hướng dẫn Trại Khoa học Nghỉ đông năm 2027",
-      "summary": "Đây là Trại Khoa học Nghỉ đông năm 2027 dành cho học sinh tiểu học lớp 4–6 do Bảo tàng Khoa học Quốc gia (Daejeon) tổ chức. Thời gian hoạt động từ 05/01 đến 22/01/2027; vui lòng kiểm tra hạn đăng ký theo từng đợt và chi phí tại bản gốc.",
+      "summary": "Trại khoa học nghỉ đông 2 ngày 1 đêm cho học sinh lớp 4–6 tại Bảo tàng Khoa học Quốc gia (Daejeon). Có 6 đợt từ 05/01 đến 22/01/2027, mỗi đợt có hạn đăng ký riêng. Phí 220.000 won, gồm ăn ở.",
       "org": "Bảo tàng Khoa học Quốc gia (국립중앙과학관)",
       "target": "Học sinh tiểu học lớp 4–6 hoặc thanh thiếu niên cùng độ tuổi (11–13 tuổi)",
-      "period": "Học: 05/01/2027 ~ 22/01/2027 · Đăng ký từ 17/12",
-      "cost": "Xem bản gốc",
-      "how": "Đăng ký trên trang đặt chỗ tích hợp của Bảo tàng Khoa học Quốc gia (xem bản gốc)"
+      "period": "Hạn đăng ký từng đợt: 9:00 các ngày 30/12, 01/01, 06/01, 08/01, 13/01, 15/01 · Học 05/01–22/01/2027",
+      "cost": "220.000 won (gồm vật liệu thực hành, ăn ở)",
+      "how": "Đăng ký thành viên trang web bảo tàng bằng tên học sinh tham gia, rồi đặt chỗ theo thứ tự đăng ký trên cổng đặt chỗ tích hợp"
     },
     "wc1d69365": {
       "title": "Hòa nhạc Khai mạc Mùa diễn cùng Dàn nhạc Giao hưởng Quốc gia Hàn Quốc",
@@ -1039,21 +1039,21 @@
     },
     "wdb21a6c6": {
       "title": "Hướng dẫn Lớp học Khoa học Nghỉ đông năm 2027",
-      "summary": "Đây là Lớp học Khoa học Nghỉ đông 2027 do Bảo tàng Khoa học Quốc gia (Daejeon) tổ chức. Học sinh tiểu học có thể đăng ký theo chương trình từng khối lớp, thời gian học từ 05/01 đến 22/01/2027. Vui lòng xem lịch đăng ký từng đợt và học phí tại bản gốc.",
+      "summary": "Lớp học khoa học nghỉ đông tại Bảo tàng Khoa học Quốc gia (Daejeon). Học sinh tiểu học có thể đăng ký khóa theo khối lớp. Diễn ra từ 05/01 đến 22/01/2027, mỗi đợt có hạn đăng ký riêng. Khóa tiểu học 43.000 won hoặc 72.000 won.",
       "org": "Bảo tàng Khoa học Quốc gia (국립중앙과학관)",
       "target": "Trẻ mầm non (5 tuổi, sinh năm 2020) đến học sinh THCS hoặc độ tuổi tương đương",
-      "period": "Học: 05/01/2027 ~ 22/01/2027 · Đăng ký từ 16/12",
-      "cost": "Xem bản gốc",
-      "how": "Đăng ký trên trang đặt chỗ tích hợp của Bảo tàng Khoa học Quốc gia (xem bản gốc)"
+      "period": "Hạn đăng ký từng đợt: 9:00 các ngày 04/01, 06/01, 11/01, 13/01, 18/01, 20/01 · Học 05/01–22/01/2027",
+      "cost": "Tiểu học: 43.000 won hoặc 72.000 won (tùy khóa)",
+      "how": "Đăng ký thành viên trang web bảo tàng bằng tên học sinh theo học, rồi đặt chỗ theo thứ tự đăng ký trên cổng đặt chỗ tích hợp"
     },
     "w8fb374db": {
       "title": "Cuộc thi Mỹ thuật Học sinh Quốc tế 2027",
-      "summary": "Đây là cuộc thi thuộc lĩnh vực mỹ thuật, thiết kế và truyện tranh webtoon do Tạp chí Giáo dục Hàng tháng (Wolgan Gyoyuk Shinmun) tổ chức. Hạn nộp bài đến ngày 27/01 và có lệ phí tham dự (từ 1.000 KRW).",
+      "summary": "Cuộc thi vẽ tranh tự do do Tạp chí Giáo dục Hàng tháng tổ chức, dành cho bảng mẫu giáo và tiểu học. Gửi tranh qua bưu điện đến ngày 27/01, phí 1.000 won mỗi tác phẩm.",
       "org": "Tạp chí Giáo dục Hàng tháng (월간교육신문)",
       "target": "Học sinh mẫu giáo · tiểu học",
       "period": "Tiếp nhận: 05/12/2026 ~ 27/01/2027",
-      "cost": "Từ 1.000 KRW",
-      "how": "Gửi bài qua đường bưu điện (xem bản gốc)"
+      "cost": "1.000 won mỗi tác phẩm (quà lưu niệm đoạt giải tính phí riêng)",
+      "how": "Nhập thông tin dự thi trên trang web Kidjob, dán phiếu đăng ký vào mặt sau tranh rồi gửi bưu điện (dấu bưu điện đến 27/01)"
     },
     "w291f9c1c": {
       "title": "[Tháng 1/2027] Xem phim Rạp chiếu phim Tại nhà (Bangbadak Theater)",
@@ -1131,27 +1131,18 @@
       "title": "Cuộc thi Truyền thông Môi trường Thanh thiếu niên Quốc tế 2027",
       "summary": "Đây là cuộc thi truyền thông môi trường thanh thiếu niên quốc tế (bài viết, ảnh, video) do FEE KOREA tổ chức. Hạn nộp đến ngày 26/02; có lệ phí tham dự (50.000 KRW/người) và yêu cầu nộp bằng tiếng Anh (hoặc có phụ đề tiếng Anh), phụ huynh vui lòng xem kỹ bản gốc.",
       "org": "FEE KOREA",
-      "target": "Từ 11–25 tuổi (bao gồm học sinh lớp 5–6 tiểu học, THCS, THPT, đại học)",
-      "period": "Tiếp nhận: 04/01/2027 ~ 26/02/2027",
+      "target": "Từ 11–25 tuổi tính đến ngày nộp bài (nhóm tính theo người lớn tuổi nhất)",
+      "period": "Tiếp nhận: 16/12/2026 ~ 23:59 ngày 26/02/2027",
       "cost": "Từ 50.000 KRW",
       "how": "Đăng ký trực tuyến (xem bản gốc)"
     },
-    "w92141778": {
-      "title": "Cuộc thi Phiên tòa Giả định Luật Quốc tế Thiếu nhi Thế giới lần thứ 1",
-      "summary": "Đây là cuộc thi phiên tòa giả định luật quốc tế do First Class Hannam tổ chức. Hạn đăng ký đến ngày 27/02; đây là sự kiện doanh nghiệp với lệ phí khá cao (từ 500.000 KRW), phụ huynh vui lòng kiểm tra kỹ chi phí và hình thức tổ chức tại bản gốc.",
-      "org": "First Class Hannam (퍼스트클래스 한남)",
-      "target": "Học sinh tiểu học, THCS, THPT từ 10–18 tuổi (có bảng 10–12 tuổi)",
-      "period": "Tiếp nhận: 01/10/2026 ~ 27/02/2027",
-      "cost": "Từ 500.000 KRW",
-      "how": "Đăng ký qua email (xem bản gốc)"
-    },
     "w97e64e04": {
       "title": "Chương trình trải nghiệm chính 《Hai vùng DMZ》",
-      "summary": "Đây là chương trình trải nghiệm tại phòng trưng bày dành cho gia đình đi cùng học sinh tiểu học tại Bảo tàng Trẻ em tỉnh Gyeonggi (Yongin). Có thể đặt chỗ trước đến ngày 28/02/2027 và miễn phí trải nghiệm (vui lòng kiểm tra vé vào cửa bảo tàng tại bản gốc).",
+      "summary": "Đây là chương trình trải nghiệm tại phòng trưng bày dành cho gia đình đi cùng học sinh tiểu học tại Bảo tàng Trẻ em tỉnh Gyeonggi (Yongin). Có thể đặt chỗ trước đến ngày 28/02/2027. Trải nghiệm miễn phí nhưng phải mua vé vào bảo tàng riêng.",
       "org": "Bảo tàng Trẻ em tỉnh Gyeonggi (경기도어린이박물관)",
       "target": "5 gia đình đi cùng học sinh tiểu học",
       "period": "Diễn ra: 26/09/2021 ~ 28/02/2027 · Đăng ký: 26/09/2021 ~ 28/02/2027",
-      "cost": "Miễn phí",
+      "cost": "Trải nghiệm miễn phí (vé vào bảo tàng mua riêng)",
       "how": "Đặt chỗ trước trên trang web Bảo tàng Trẻ em tỉnh Gyeonggi và GG Members (xem bản gốc)"
     },
     "wc65c6e4e": {
@@ -1159,17 +1150,17 @@
       "summary": "Đây là cuộc thi âm nhạc TP. Hwaseong (piano, thanh nhạc, khí nhạc...) do Hiệp hội Âm nhạc Deutsche tổ chức. Hạn đăng ký đến ngày 07/03 và có lệ phí dự thi bảng tiểu học (100.000 KRW); phụ huynh vui lòng kiểm tra chi phí và thể lệ tại bản gốc.",
       "org": "Hiệp hội Âm nhạc Deutsche (도이치음악협회)",
       "target": "Bảng mầm non · tiểu học (lớp nhỏ/lớp lớn) · THCS · THPT · đại học · tự do",
-      "period": "Tiếp nhận: 12/12/2026 ~ 07/03/2027 (Thi đấu: 13/03 tại Nhà hát Banseok Art Hall)",
-      "cost": "Mầm non · Tiểu học: 100.000 KRW (THCS · THPT: 120.000 KRW)",
+      "period": "Tiếp nhận: 12/12/2026 ~ 20:00 ngày 07/03/2027 (Thi đấu: 13/03 tại Nhà hát Banseok Art Hall)",
+      "cost": "Mầm non · Tiểu học: 100.000 won (2 bài +50.000 won, nhờ hiệp hội giới thiệu người đệm đàn +70.000 won); nhạc thính phòng 80.000 won/người (tối đa 300.000 won/nhóm)",
       "how": "Đăng ký theo thông báo của đơn vị tổ chức (xem bản gốc)"
     },
     "w819e33ed": {
       "title": "Chương trình trải nghiệm Sân chơi Khỏe mạnh <Jack và Cây đậu thần thế kỷ 21>",
-      "summary": "Đây là chương trình trải nghiệm vận động tại phòng trưng bày Bảo tàng Trẻ em tỉnh Gyeonggi (Yongin, gần Hwaseong). Hoạt động đến ngày 31/03/2027 và miễn phí tham gia chương trình (vui lòng kiểm tra vé vào cửa bảo tàng và cách đặt chỗ tại bản gốc).",
+      "summary": "Đây là chương trình trải nghiệm vận động tại Bảo tàng Trẻ em tỉnh Gyeonggi (Yongin, gần Hwaseong). Hoạt động đến ngày 31/03/2027. Trải nghiệm miễn phí nhưng phải mua vé vào bảo tàng riêng.",
       "org": "Bảo tàng Trẻ em tỉnh Gyeonggi (경기도어린이박물관)",
       "target": "Trẻ cao từ 120cm trở lên (giới hạn 30 em/suất)",
       "period": "Diễn ra: 01/09/2026 ~ 31/03/2027 · Đăng ký: 01/09/2026 ~ 31/03/2027",
-      "cost": "Miễn phí",
+      "cost": "Trải nghiệm miễn phí (vé vào bảo tàng mua riêng)",
       "how": "Đặt chỗ trước trên trang web Bảo tàng Trẻ em tỉnh Gyeonggi và GG Members (xem bản gốc)"
     },
     "w2c548184": {
@@ -1215,7 +1206,7 @@
       "target": "Người khuyết tật đã đăng ký từ 5–69 tuổi (sinh 01/01/1958–31/12/2022, không giới hạn thu nhập)",
       "period": "Sử dụng quanh năm (kiểm tra đợt đăng ký bổ sung tại địa phương)",
       "cost": "Miễn phí (hỗ trợ tối đa 110.000 KRW/tháng, tối đa 1.320.000 KRW/năm)",
-      "how": "Đăng ký trực tuyến trên trang chủ dvoucher.kspo.or.kr hoặc đến Trung tâm Hành chính Phúc lợi nơi cư trú"
+      "how": "Đăng ký trực tuyến trên trang chủ dvoucher.kspo.or.kr hoặc đến chính quyền thành phố/huyện/quận hay Trung tâm Hành chính Phúc lợi nơi cư trú"
     },
     "wbengovmnuri": {
       "title": "Thẻ Văn hóa Nuri: dùng hết tiền hỗ trợ năm nay (문화누리카드)",
@@ -1230,7 +1221,7 @@
       "title": "Phiếu Trợ cấp Giáo dục (교육급여 바우처 · Hỗ trợ chi phí học tập)",
       "summary": "Hỗ trợ chi phí hoạt động học tập dưới dạng điểm voucher để mua đồ dùng học tập, sách tham khảo và tham gia hoạt động học tập. Mức hỗ trợ cho học sinh tiểu học là 502.000 KRW/năm (2026) và 513.000 KRW/năm (2027). Sau khi được duyệt tư cách nhận Trợ cấp Giáo dục, phụ huynh cần đăng ký riêng trên trang web của Quỹ Học bổng Hàn Quốc; voucher năm 2026 đăng ký đến 28/02/2027 (hạn dùng 31/03/2027) và đợt 2027 mở vào khoảng tháng 4.",
       "org": "Bộ Giáo dục · Sở Giáo dục các tỉnh/thành · Quỹ Học bổng Hàn Quốc (KOSAF)",
-      "target": "Học sinh tiểu học, THCS, THPT thuộc hộ có thu nhập dưới 50% thu nhập trung vị chuẩn",
+      "target": "Học sinh tiểu học, THCS, THPT thuộc hộ có thu nhập không vượt quá 50% thu nhập trung vị chuẩn",
       "period": "Voucher 2026 đăng ký đến 28/02/2027 (đợt 2027 dự kiến tháng 4)",
       "cost": "Miễn phí (tiểu học: 502.000 KRW năm 2026 / 513.000 KRW năm 2027)",
       "how": "Đăng ký xét duyệt Trợ cấp Giáo dục tại Bokjiro hoặc Trung tâm Hành chính Phúc lợi, sau đó đăng ký trực tuyến riêng tại e-voucher.kosaf.go.kr"
@@ -1269,13 +1260,13 @@
       "target": "Thanh thiếu niên từ 9–18 tuổi (tất cả học sinh lớp 5–6 tiểu học, không phân biệt đang đi học hay không)",
       "period": "Đăng ký quanh năm",
       "cost": "Miễn phí (miễn lệ phí cấp thẻ; tự trả cước bưu điện nếu chọn nhận qua thư bảo đảm)",
-      "how": "Mang 1 ảnh thẻ (3,5×4,5cm) đến Trung tâm Hành chính Phúc lợi gần nhất để đăng ký (nếu phụ huynh đi làm thay cần mang giấy tờ tùy thân và giấy chứng minh quan hệ)"
+      "how": "Mang 1 ảnh thẻ theo quy cách trong thông báo gốc đến Trung tâm Hành chính Phúc lợi gần nhất. Người nộp thay cần mang giấy tờ tùy thân và giấy chứng minh quan hệ."
     },
     "wbengovidolbom": {
       "title": "Dịch vụ Chăm sóc Trẻ em tại nhà (아이돌봄서비스 · Hỗ trợ theo giờ)",
       "summary": "Dịch vụ cử nhân viên chăm sóc trẻ đến tận nhà hỗ trợ các gia đình có khoảng trống chăm sóc con do bố mẹ đi làm, hộ đơn thân hoặc gia đình đông con. Loại cơ bản theo giờ được sử dụng tối đa 960 giờ/năm với mức hỗ trợ từ chính phủ tùy theo thu nhập hộ gia đình (mức giá chuẩn 12.790 KRW/giờ). Gia đình có con lớp 5–6 (từ 12 tuổi trở xuống) vẫn thuộc diện áp dụng khi cần người chăm sóc sau giờ tan học.",
       "org": "Bộ Bình đẳng giới và Gia đình · Dịch vụ Idolbom",
-      "target": "Gia đình có khoảng trống chăm sóc trẻ từ 3 tháng đến 12 tuổi trở xuống (hỗ trợ chính phủ với hộ thu nhập dưới 250% trung vị chuẩn)",
+      "target": "Gia đình có khoảng trống chăm sóc trẻ từ 3 tháng đến 12 tuổi trở xuống (hỗ trợ chính phủ với hộ thu nhập không vượt quá 250% mức thu nhập trung vị chuẩn)",
       "period": "Đăng ký quanh năm (tối đa 960 giờ/năm)",
       "cost": "Đồng chi trả theo thu nhập (giá chuẩn gói cơ bản 12.790 KRW/giờ, chính phủ hỗ trợ theo mức)",
       "how": "Đăng ký xét duyệt hỗ trợ tại Bokjiro hoặc Trung tâm Hành chính Phúc lợi, sau đó tạo tài khoản và đặt dịch vụ trên idolbom.go.kr"
@@ -1323,16 +1314,16 @@
       "target": "Học sinh tiểu học, thanh thiếu niên, phụ huynh và mọi cư dân",
       "period": "Học miễn phí quanh năm",
       "cost": "Miễn phí",
-      "how": "Truy cập trang web gseek.kr hoặc ứng dụng di động GSEEK, chọn khóa học trực tuyến/lớp học video và học miễn phí"
+      "how": "Truy cập trang web gseek.kr hoặc ứng dụng di động GSEEK, chọn khóa học trực tuyến/lớp học video và học miễn phí. Cần tạo tài khoản để nhận chứng chỉ và quản lý lịch sử học tập."
     },
     "wbengggonguschool": {
       "title": "Trường Chia Sẻ Gyeonggi (경기공유학교 · Chương trình học ngoại khóa theo địa phương)",
-      "summary": "Nền tảng học tập ngoại khóa do Sở Giáo dục tỉnh Gyeonggi và Phòng Giáo dục Hwaseong–Osan phối hợp với địa phương tổ chức, mang đến các lớp học chuyên sâu về AI, lập trình, nghệ thuật và hướng nghiệp. Học sinh có thể chọn lớp tuyển sinh theo từng đợt để đăng ký trực tuyến và xét chọn qua hệ thống. Học phí cơ bản miễn phí (một số lớp có thể thu phí học liệu tùy thông báo riêng của khu vực TP. Hwaseong).",
+      "summary": "Nền tảng học tập ngoại khóa do Sở Giáo dục tỉnh Gyeonggi và Phòng Giáo dục Hwaseong–Osan phối hợp với địa phương tổ chức, mang đến các lớp học chuyên sâu về AI, lập trình, nghệ thuật và hướng nghiệp. Học sinh có thể chọn lớp tuyển sinh theo từng đợt để đăng ký trực tuyến và nhận kết quả xét chọn (có thể bằng bốc thăm điện tử). Học phí cơ bản miễn phí (một số lớp có thể thu phí học liệu tùy thông báo riêng của khu vực TP. Hwaseong).",
       "org": "Sở Giáo dục tỉnh Gyeonggi · Phòng Giáo dục Hwaseong–Osan",
       "target": "Học sinh tiểu học (chủ yếu lớp 3–6 tùy lớp), THCS, THPT cư trú hoặc theo học tại tỉnh Gyeonggi và thanh thiếu niên ngoài nhà trường cùng độ tuổi",
       "period": "Tuyển sinh thường xuyên theo từng đợt",
       "cost": "Miễn phí (kiểm tra riêng phí học liệu nếu có ở từng thông báo)",
-      "how": "Truy cập cổng gong-u.goe.go.kr, đăng nhập (bằng Education Digital One-Pass) và chọn khu vực TP. Hwaseong để đăng ký lớp"
+      "how": "Truy cập cổng gong-u.goe.go.kr, đăng nhập (bằng Education Digital One-Pass) và chọn trường chia sẻ theo khu vực (ví dụ: Hwaseong) để đăng ký lớp"
     },
     "wbengghilearning": {
       "title": "Nền tảng học tập AI Hi-Learning (하이러닝) của Sở Giáo dục tỉnh Gyeonggi",
@@ -1356,7 +1347,7 @@
       "title": "Hỗ trợ phổ cập băng vệ sinh cho nữ thanh thiếu niên tỉnh Gyeonggi (bao gồm TP. Hwaseong)",
       "summary": "Nữ sinh từ 11–18 tuổi cư trú tại 27 thành phố/huyện tham gia của tỉnh Gyeonggi (bao gồm TP. Hwaseong, áp dụng cho cả học sinh lớp 5–6 và người nước ngoài) được hỗ trợ phổ cập không xét thu nhập tối đa 142.000 KRW/năm bằng tiền tệ địa phương Gyeonggi. Gia đình thuộc hộ trợ cấp cơ bản, cận nghèo hoặc đơn thân có thể chọn gói voucher chính phủ với mức cao hơn (168.000 KRW/năm tại Bokjiro, không nhận trùng lặp). Đợt 2026 đã hết hạn đăng ký; chương trình mở đăng ký lại vào khoảng tháng 3 hằng năm.",
       "org": "Tỉnh Gyeonggi · TP. Hwaseong (27 thành phố/huyện tham gia)",
-      "target": "Nữ thanh thiếu niên từ 11–18 tuổi cư trú tại TP. Hwaseong và 27 địa phương tỉnh Gyeonggi (bao gồm học sinh lớp 5–6 và người nước ngoài)",
+      "target": "Nữ thanh thiếu niên 11–18 tuổi sống tại 27 địa phương tham gia ở Gyeonggi, trong đó có Hwaseong (kể cả học sinh lớp 5–6, người nước ngoài và người đã khai báo nơi cư trú tại Hàn Quốc).",
       "period": "Đăng ký khoảng tháng 3 hằng năm (sử dụng đến 31/12)",
       "cost": "Miễn phí (hỗ trợ tối đa 142.000 KRW/năm bằng tiền tệ địa phương Gyeonggi)",
       "how": "Đăng ký trực tuyến trên Gyeonggi Minwon 24 (gg24.gg.go.kr) hoặc nộp trực tiếp tại Trung tâm Hành chính Phúc lợi vào đợt đăng ký hằng năm"
@@ -1368,7 +1359,7 @@
       "target": "Trẻ em từ 6–12 tuổi cư trú tại tỉnh Gyeonggi đã đăng ký trước (có thể gửi kèm anh/chị/em 5–6 tuổi chưa vào tiểu học)",
       "period": "Sử dụng quanh năm (07:00–24:00, cần đăng ký trẻ trước)",
       "cost": "Tự chi trả phí trông trẻ theo giờ tùy địa phương (chưa gồm tiền ăn/phụ phí)",
-      "how": "Đăng ký tài khoản và đăng ký thông tin trẻ trên nền tảng Gyeonggi Always Care, sau đó đặt lịch cơ sở gần nhà (hỗ trợ đặt qua điện thoại hoặc trực tiếp)"
+      "how": "Đăng ký tài khoản, xác minh điều kiện trực tuyến và đăng ký thông tin trẻ trên nền tảng Gyeonggi Always Care, sau đó đặt lịch cơ sở gần nhà (hỗ trợ đặt qua điện thoại hoặc trực tiếp)"
     },
     "wbenggmuseumsfree": {
       "title": "Tham quan miễn phí Bảo tàng và Bảo tàng Mỹ thuật tỉnh Gyeonggi",
@@ -1381,18 +1372,18 @@
     },
     "wbenhsfreebus": {
       "title": "Chương trình Giao thông Miễn phí TP. Hwaseong (Hoàn tiền xe buýt cho trẻ em và thanh thiếu niên)",
-      "summary": "Hoàn lại tiền đi xe buýt nội đô và xe buýt làng trong địa bàn TP. Hwaseong vào tài khoản từ ngày 25 tháng sau. Học sinh tiểu học (6–12 tuổi) được hoàn tối đa 525.600 KRW/năm và học sinh THCS–THPT (13–18 tuổi) tối đa 1.090.800 KRW/năm. Nếu học sinh thường đi tàu điện ngầm, xe buýt ngoài TP. Hwaseong hoặc là học sinh người nước ngoài, hãy cân nhắc chọn chương trình hỗ trợ giao thông của tỉnh Gyeonggi (gbuspb.kr, 240.000 KRW/năm, không nhận trùng lặp). ※ Lưu ý: Học sinh sinh từ năm 2014 trở về trước đang dùng thẻ di động 'EZL' sẽ ngừng được hỗ trợ từ 01/01/2027, cần đổi sang thẻ vật lý.",
+      "summary": "Hoàn lại tiền đi xe buýt nội đô và xe buýt làng trong địa bàn TP. Hwaseong vào tài khoản từ ngày 25 tháng sau. Học sinh tiểu học (6–12 tuổi) được hoàn tối đa 525.600 KRW/năm và học sinh THCS–THPT (13–18 tuổi) tối đa 1.090.800 KRW/năm. Nếu học sinh thường đi tàu điện ngầm, xe buýt ngoài TP. Hwaseong hoặc là học sinh người nước ngoài, hãy cân nhắc chọn chương trình hỗ trợ giao thông của tỉnh Gyeonggi (gbuspb.kr, 240.000 KRW/năm, không nhận trùng lặp). ※ Lưu ý: Học sinh sinh từ năm 2014 trở về trước đang dùng thẻ di động 'EZL' sẽ ngừng được hỗ trợ từ 01/01/2027, cần đổi sang thẻ vật lý và đăng ký thẻ.",
       "org": "TP. Hwaseong (Phòng Giao thông Công cộng)",
       "target": "Trẻ em, thanh thiếu niên và thanh niên từ 6–23 tuổi đăng ký thường trú tại TP. Hwaseong (bao gồm học sinh lớp 5–6)",
       "period": "Đăng ký và hoàn tiền quanh năm",
       "cost": "Miễn phí (hoàn tối đa 525.600 KRW/năm cho 6–12 tuổi; 1.090.800 KRW/năm cho 13–18 tuổi)",
-      "how": "Đăng ký tài khoản và cấp thẻ chuyên dụng tại savebus.hscity.go.kr, đăng ký ngày sinh giảm giá học sinh tại cửa hàng tiện lợi khi nạp tiền lần đầu. Học sinh người nước ngoài hoặc hay đi tàu điện có thể chọn gbuspb.kr (không trùng lặp)."
+      "how": "Học sinh hoặc người giám hộ tạo tài khoản và yêu cầu cấp thẻ tại savebus.hscity.go.kr. Sau khi nhận thẻ, hãy đăng ký thẻ. Khi nạp tiền lần đầu tại cửa hàng tiện lợi, đăng ký ngày sinh để hưởng giá ưu đãi. Học sinh đã đăng ký người nước ngoài hoặc thường đi tàu điện ngầm hay xe buýt ngoài thành phố có thể chọn gbuspb.kr (240.000 won/năm, không nhận đồng thời)."
     },
     "wbenhsscholarshiptalent": {
       "title": "Học bổng Năng khiếu Tiểu học–THCS–THPT của Quỹ Phát triển Nhân tài TP. Hwaseong",
       "summary": "Học bổng hỗ trợ sinh hoạt dành cho học sinh TP. Hwaseong từng đạt giải từ hạng 3 trở lên ở các cuộc thi cấp thành phố/quận/huyện trở lên trong năm trước ở các lĩnh vực giáo dục, văn hóa, thể thao, nghệ thuật, CNTT. Học sinh tiểu học được nhận 700.000 KRW và học sinh THCS–THPT nhận 1.000.000 KRW. Thông báo tuyển sinh thường đăng vào khoảng tháng 9 hằng năm, xét duyệt theo thành tích (50%), hoàn cảnh (30%) và thời gian cư trú tại Hwaseong (20%).",
       "org": "Quỹ Phát triển Nhân tài TP. Hwaseong (화성시인재육성재단)",
-      "target": "Học sinh tiểu học, THCS, THPT tại TP. Hwaseong cư trú liên tục từ 1 năm trở lên và có giải thưởng cấp quận/huyện trở lên trong năm trước",
+      "target": "Học sinh tiểu học, THCS, THPT tại TP. Hwaseong cư trú liên tục từ 1 năm trở lên tính đến ngày ra thông báo và có giải thưởng cấp quận/huyện trở lên trong năm trước",
       "period": "Tuyển sinh định kỳ khoảng tháng 9 hằng năm",
       "cost": "Miễn phí (nhận 700.000 KRW cấp tiểu học / 1.000.000 KRW cấp THCS–THPT)",
       "how": "Xem thông báo vào khoảng tháng 9 trên hstree.org, đăng ký thành viên và nộp hồ sơ trực tuyến tại mục My Page"
@@ -1401,7 +1392,7 @@
       "title": "Học bổng The Dream của Quỹ Phát triển Nhân tài TP. Hwaseong (Diện giới thiệu · Gia đình đa văn hóa)",
       "summary": "Học bổng hỗ trợ sinh hoạt dành cho học sinh cần quan tâm xã hội, con em gia đình đa văn hóa và người di cư từ Bắc Triều Tiên. Sau khi được Trung tâm Hành chính Phúc lợi hoặc cơ quan liên quan giới thiệu và tuyển chọn, diện giới thiệu nhận 300.000 KRW (tiểu học; THCS 500.000 / THPT 700.000 KRW), còn diện gia đình đa văn hóa (30 suất) và diện người di cư từ Bắc Triều Tiên (20 suất) nhận 700.000 KRW. Thường mở tuyển vào khoảng tháng 10 hằng năm.",
       "org": "Quỹ Phát triển Nhân tài TP. Hwaseong (화성시인재육성재단)",
-      "target": "Học sinh tiểu học, THCS, THPT tại TP. Hwaseong cư trú liên tục từ 1 năm trở lên thuộc diện cơ quan giới thiệu (hộ khó khăn, gia đình đa văn hóa, v.v.)",
+      "target": "Học sinh tiểu học, THCS, THPT tại Hwaseong đã cư trú liên tục tại thành phố ít nhất 1 năm tính đến ngày ra thông báo và được cơ quan liên quan giới thiệu (diện khó khăn, gia đình đa văn hóa, người rời Bắc Triều Tiên).",
       "period": "Tuyển sinh định kỳ khoảng tháng 10 hằng năm",
       "cost": "Miễn phí (diện giới thiệu tiểu học 300.000 KRW / gia đình đa văn hóa 700.000 KRW)",
       "how": "Nộp hồ sơ qua sự giới thiệu của Trung tâm Hành chính Phúc lợi hoặc cơ quan liên quan; xem lịch chi tiết vào tháng 10 tại hstree.org"
@@ -1419,7 +1410,7 @@
       "title": "Hỗ trợ chi phí hoạt động giáo dục cho con em gia đình đa văn hóa",
       "summary": "Hỗ trợ chi phí phát triển năng lực học tập và định hướng nghề nghiệp như mua sách giáo khoa, tài liệu, sử dụng phòng tự học, học liệu nghệ thuật–thể thao. Học sinh tiểu học được nhận 400.000 KRW/năm (THCS 500.000 KRW, THPT 600.000 KRW) dưới dạng điểm thẻ NH Nonghyup (Chaeum), không áp dụng trùng với Trợ cấp Giáo dục. Năm 2026 chương trình nhận hồ sơ tập trung từ 01–30/06 và sử dụng từ tháng 8 đến cuối tháng 11; phụ huynh hãy lưu ý thời điểm đăng ký năm tới.",
       "org": "Trung tâm Gia đình TP. Hwaseong (Bộ Bình đẳng giới và Gia đình · TP. Hwaseong)",
-      "target": "Con em gia đình đa văn hóa từ 7–18 tuổi có thu nhập hộ dưới 100% trung vị chuẩn và không nhận Trợ cấp Giáo dục",
+      "target": "Trẻ 7–18 tuổi (kể cả học sinh tiểu học và thanh thiếu niên ngoài nhà trường) thuộc gia đình đa văn hóa có thu nhập không vượt quá 100% mức thu nhập trung vị chuẩn và không nhận trợ cấp giáo dục.",
       "period": "Đăng ký tập trung khoảng tháng 6 hằng năm (sử dụng điểm tháng 8–11)",
       "cost": "Miễn phí (tiểu học 400.000 KRW / THCS 500.000 KRW / THPT 600.000 KRW mỗi năm)",
       "how": "Trong đợt tiếp nhận, mang đơn đăng ký, giấy quan hệ gia đình, sổ cư trú và giấy xác nhận đóng bảo hiểm y tế đến Trung tâm Gia đình TP. Hwaseong (16 Pyeong 2-gil, Hyangnam-eup)"
@@ -1428,10 +1419,10 @@
       "title": "Hỗ trợ giáo viên phiếu bài tập đến tận nhà cho con em gia đình đa văn hóa TP. Hwaseong",
       "summary": "Chương trình cử giáo viên phiếu bài tập đến tận nhà mỗi tuần 1 lần giúp con em gia đình đa văn hóa và học sinh tiểu học lớp 1–6 mới nhập cư củng cố nền tảng tiếng Hàn (Hangul/Quốc ngữ). Sau khi kiểm tra phát triển ngôn ngữ, học sinh được hỗ trợ 1 môn tiếng Hàn khoảng 15 phút/buổi (có thể học trực tuyến tùy khu vực) trong suốt 10 tháng (tháng 3–12). Tiếp nhận hồ sơ vào khoảng tháng 1–2 hằng năm tại Trung tâm Hành chính Phúc lợi, đặc biệt hữu ích cho gia đình Việt Nam, Nga và học sinh mới nhập cư.",
       "org": "TP. Hwaseong (Trung tâm Hành chính Phúc lợi cấp xã/phường)",
-      "target": "Con em gia đình đa văn hóa (4–11 tuổi) hoặc học sinh tiểu học lớp 1–6 mới nhập cư cư trú tại TP. Hwaseong",
+      "target": "Con em gia đình đa văn hóa (4–11 tuổi) hoặc học sinh tiểu học lớp 1–6 tại trường chính quy hoặc trường thay thế, mới nhập cư cư trú tại TP. Hwaseong",
       "period": "Đăng ký khoảng tháng 1–2 hằng năm (hỗ trợ 10 tháng từ tháng 3–12)",
       "cost": "Miễn phí (giáo viên dạy tiếng Hàn tại nhà 1 lần/tuần trong 10 tháng)",
-      "how": "Vào đợt tuyển tháng 1–2 hằng năm, mang đơn đăng ký, sổ cư trú, thẻ người nước ngoài/hộ chiếu và giấy quan hệ gia đình đến nộp trực tiếp tại Trung tâm Hành chính Phúc lợi nơi cư trú"
+      "how": "Vào đợt tuyển tháng 1–2 hằng năm, mang đơn đăng ký, giấy đồng ý cung cấp thông tin cá nhân, sổ cư trú, thẻ người nước ngoài/hộ chiếu và giấy quan hệ gia đình đến nộp trực tiếp tại Trung tâm Hành chính Phúc lợi nơi cư trú"
     },
     "wbenhsmcfamilycenter": {
       "title": "Trung tâm Gia đình TP. Hwaseong: Hỗ trợ phát triển ngôn ngữ · Song ngữ · Giáo dục tại nhà · Biên phiên dịch",
@@ -1457,12 +1448,12 @@
       "org": "Thư viện Công lập TP. Hwaseong (화성시립도서관)",
       "target": "Thành viên chính thức của Thư viện Công lập TP. Hwaseong (bao gồm thẻ thiếu nhi)",
       "period": "Sử dụng quanh năm",
-      "cost": "Miễn phí (sách điện tử 10 cuốn/tháng · 14 ngày / sách nói không giới hạn)",
+      "cost": "Miễn phí (sách điện tử 10 cuốn/tháng · 14 ngày / nghe sách nói không giới hạn, bản tải về dùng 5 ngày)",
       "how": "Đăng nhập thành viên chính thức trên trang web Thư viện TP. Hwaseong hoặc ứng dụng Libropia, sau đó cài ứng dụng 'Bookers' (sách điện tử) và 'Audien Library' (sách nói)"
     },
     "wbenhslibdelivery": {
       "title": "Dịch vụ giao sách thư viện nhỏ · Mượn liên thư viện · Đề xuất sách mới của Thư viện TP. Hwaseong",
-      "summary": "Dịch vụ miễn phí giúp nhận sách từ thư viện khác tại thư viện công lập hoặc thư viện nhỏ tư nhân gần nhà khi nơi gần nhất không có sách cần tìm. Mượn liên thư viện (Chaekdure) và giao sách thư viện nhỏ đều cho phép mượn 3 cuốn/người trong 14 ngày. Ngoài ra, nếu thư viện chưa có sách mới muốn đọc, phụ huynh có thể đề xuất mua sách miễn phí tối đa 3 cuốn/tháng (dưới 50.000 KRW/cuốn). Sách mượn liên thư viện cần đến nhận trong 3 ngày sau khi sách về và có thể trả ở thư viện khác; sách giao đến thư viện nhỏ cần nhận trong 5 ngày và trả tại nơi đã nhận.",
+      "summary": "Dịch vụ miễn phí giúp nhận sách từ thư viện khác tại thư viện công lập hoặc thư viện nhỏ tư nhân gần nhà khi nơi gần nhất không có sách cần tìm. Mượn liên thư viện (Chaekdure) và giao sách thư viện nhỏ đều cho phép mượn 3 cuốn/người trong 14 ngày. Ngoài ra, nếu thư viện chưa có sách mới muốn đọc, phụ huynh có thể đề xuất mua sách miễn phí tối đa 3 cuốn/tháng (tối đa 50.000 KRW/cuốn). Sách mượn liên thư viện cần đến nhận trong 3 ngày sau khi sách về và có thể trả ở thư viện khác; sách giao đến thư viện nhỏ cần nhận trong 5 ngày và trả tại nơi đã nhận.",
       "org": "Thư viện Công lập TP. Hwaseong (화성시립도서관)",
       "target": "Thành viên chính thức của Thư viện Công lập TP. Hwaseong (bao gồm thẻ thiếu nhi)",
       "period": "Sử dụng quanh năm",
@@ -1473,7 +1464,7 @@
       "title": "Ưu đãi giảm giá cơ sở công cộng · Biểu diễn · Thể thao cho gia đình đông con TP. Hwaseong",
       "summary": "Gia đình có từ 2 con trở lên (ít nhất 1 con chưa thành niên) xuất trình 'Thẻ Gia đình đông con Hwaseong' hoặc 'Thẻ Gyeonggi I-PLUS' sẽ được giảm 50% vé biểu diễn của Quỹ Văn hóa TP. Hwaseong, học phí học tập suốt đời, khu cắm trại công lập, bãi đỗ xe công cộng; giảm 30% phí cơ sở thanh thiếu niên, hồ bơi Trung tâm Văn hóa Phức hợp Dongtan, rừng nghỉ dưỡng Mubongsan; miễn phí vé vào Vườn thực vật Woori và Bảo tàng Trẻ em tỉnh Gyeonggi. Ngoài ra còn được tích điểm 5,5% tại cửa hàng nông sản địa phương.",
       "org": "TP. Hwaseong",
-      "target": "Gia đình có từ 2 con trở lên (gồm ít nhất 1 con chưa thành niên) cư trú tại TP. Hwaseong",
+      "target": "Gia đình tại TP. Hwaseong có từ 2 con trở lên, gồm ít nhất 1 con chưa thành niên, cùng một hộ trong đăng ký cư trú (ưu đãi dành cho cha mẹ và con chưa thành niên)",
       "period": "Cấp thẻ và sử dụng quanh năm",
       "cost": "Cấp thẻ miễn phí (giảm 50% biểu diễn/cắm trại/đỗ xe, 30% thể thao, miễn phí vườn thực vật...)",
       "how": "Xuất trình thẻ Gyeonggi I-PLUS (làm tại ngân hàng Nonghyup với CMND và sổ cư trú, thẻ ghi nợ miễn phí thường niên) hoặc thẻ điện tử trên ứng dụng Gyeonggi TtokD (đăng ký biển số xe 1 lần để tự động giảm phí đỗ xe)"
@@ -1494,20 +1485,20 @@
       "target": "Trẻ em, thanh thiếu niên từ 9–24 tuổi (bao gồm học sinh lớp 5–6) và phụ huynh tại TP. Hwaseong",
       "period": "Hoạt động quanh năm (Byeongjeom T2–T6 09–21h; Dongtan/Hyangnam T2–T5 09–20h, T6 09–18h)",
       "cost": "Miễn phí",
-      "how": "Đăng ký tiếp nhận tư vấn tại trụ sở chính Byeongjeom, phân hiệu Dongtan (tầng 2 Trung tâm Hành chính Dongtan 9-dong) hoặc Hyangnam; kết nối đường dây nóng 1388 hoạt động 24/24"
+      "how": "Đăng ký tiếp nhận tư vấn tại trụ sở chính Byeongjeom, phân hiệu Dongtan (tầng 2 Trung tâm Hành chính Dongtan 9-dong) hoặc Hyangnam; kết nối đường dây nóng 1388 hoạt động 24/24. Sau khi tiếp nhận, chuyên viên được phân công sẽ trao đổi để hẹn lịch."
     },
     "wbenhschildvoucher": {
       "title": "Chương trình Đầu tư Dịch vụ Cộng đồng TP. Hwaseong (Voucher tâm lý · cảm xúc · âm nhạc cho trẻ em)",
-      "summary": "Chế độ voucher được chính phủ hỗ trợ chi phí giúp trẻ tiếp cận các dịch vụ tâm lý, cảm xúc, nghệ thuật và trải nghiệm phù hợp: 'Phát triển cảm xúc trẻ em' (7–12 tuổi, thu nhập dưới 120% trung vị, cho mượn nhạc cụ miễn phí và học nhạc cổ điển), 'Nâng cao khả năng tập trung' (7–12 tuổi, thu nhập từ 120% trung vị trở xuống), 'Hình thành tầm nhìn trẻ em' (7–15 tuổi, từ 140% trở xuống) và 'Hỗ trợ tâm lý trẻ em' (dưới 18 tuổi, không xét thu nhập). Phụ huynh đồng chi trả một phần tùy mức thu nhập và có thể sử dụng tối đa 12–24 tháng.",
+      "summary": "Chế độ voucher được chính phủ hỗ trợ chi phí giúp trẻ tiếp cận các dịch vụ tâm lý, cảm xúc, nghệ thuật và trải nghiệm phù hợp: 'Phát triển cảm xúc trẻ em' (7–12 tuổi, thu nhập không vượt quá 120% trung vị, cho mượn nhạc cụ miễn phí và học nhạc cổ điển), 'Nâng cao khả năng tập trung' (7–12 tuổi, thu nhập từ 120% trung vị trở xuống), 'Hình thành tầm nhìn trẻ em' (7–15 tuổi, từ 140% trở xuống) và 'Hỗ trợ tâm lý trẻ em' (từ 18 tuổi trở xuống, không xét thu nhập). Phụ huynh đồng chi trả một phần tùy mức thu nhập và có thể sử dụng tối đa 12–24 tháng.",
       "org": "TP. Hwaseong",
-      "target": "Trẻ em, thanh thiếu niên cư trú tại TP. Hwaseong (7–12 tuổi / 7–15 tuổi / dưới 18 tuổi tùy chương trình)",
+      "target": "Trẻ em, thanh thiếu niên cư trú tại TP. Hwaseong (7–12 tuổi / 7–15 tuổi / từ 18 tuổi trở xuống tùy chương trình)",
       "period": "Kiểm tra lịch tuyển hằng năm tại Trung tâm Hành chính Phúc lợi (dùng tối đa 12–24 tháng)",
       "cost": "Có phí đồng chi trả (chính phủ hỗ trợ 36.000–180.000 KRW/tháng; phụ huynh đóng 6.000–214.000 KRW/tháng tùy bậc)",
       "how": "Kiểm tra đợt tuyển, điều kiện thu nhập và hồ sơ tại Trung tâm Hành chính Phúc lợi nơi cư trú để đăng ký, sau khi được duyệt sẽ chọn đơn vị cung cấp dịch vụ"
     },
     "waa5c048e": {
       "title": "Cuộc thi Nhạc kịch Youth Star lần thứ 2 năm 2027",
-      "summary": "Đây là cuộc thi nhạc kịch quy mô toàn quốc do Quỹ Văn hóa Guro và EMK Musical Company bảo trợ. Cuộc thi có bảng riêng dành cho học sinh tiểu học, thí sinh dự thi bằng 1 ca khúc nhạc kịch tiếng Hàn (dưới 4 phút). Đăng ký trực tuyến trên trang web đến ngày 6/1; vòng sơ loại và chung kết diễn ra tại Guro Creative Art Hall (Seoul) và có lệ phí tham gia (từ 140.000 won).",
+      "summary": "Đây là cuộc thi nhạc kịch quy mô toàn quốc do Quỹ Văn hóa Guro và EMK Musical Company bảo trợ. Cuộc thi có bảng riêng dành cho học sinh tiểu học, thí sinh dự thi bằng 1 ca khúc nhạc kịch tiếng Hàn (tối đa 4 phút). Đăng ký trực tuyến trên trang web đến ngày 6/1; vòng sơ loại và chung kết diễn ra tại Guro Creative Art Hall (Seoul) và có lệ phí tham gia (từ 140.000 won).",
       "org": "Hợp tác xã Nghệ thuật Green Narae (예술사회적협동조합그린나래)",
       "target": "Bảng tiểu học (sinh năm 2013~2018 · đang học tiểu học) · THCS · THPT · Đại học · Người lớn",
       "period": "Đăng ký 04/12/2026~06/01/2027 / Sơ loại bảng tiểu học 15~16/01/2027 · Chung kết 30/01",
@@ -1533,15 +1524,6 @@
       "period": "Vòng sơ loại trực tuyến 21/12/2026 ~ 21/02/2027",
       "cost": "Miễn phí (xem bản gốc)",
       "how": "Đăng ký vòng sơ loại trực tuyến trên trang web chính thức của Hyundai Kids Motor Show"
-    },
-    "w7194eea2": {
-      "title": "Cuộc thi viết lại truyện cổ tích (Remake Story) Egg Dinosaur",
-      "summary": "Cuộc thi sáng tác lại các câu chuyện cổ tích theo góc nhìn mới. Không giới hạn độ tuổi, học sinh tiểu học có thể tham gia miễn phí; hạn nộp bài đến ngày 15/01/2027.",
-      "org": "Egg Dinosaur (계란공룡)",
-      "target": "Mọi đối tượng (bao gồm học sinh tiểu học)",
-      "period": "Nhận bài 11/12/2026 ~ 15/01/2027",
-      "cost": "Miễn phí",
-      "how": "Nộp bài trực tuyến theo thông báo của ban tổ chức (xem bản gốc)"
     },
     "wac954be2": {
       "title": "[Chương trình nghỉ đông Thư viện nhỏ Yanggam] Thử thách GraviTrax",
@@ -1680,12 +1662,12 @@
     },
     "w8fd68c7a": {
       "title": "Chương trình học đặc biệt kỳ nghỉ đông 2027 của Bảo tàng Hàng không Quốc gia 「Chuyên đề máy bay cánh quạt」 (trực thăng · khoa học hàng không · taxi bay · hướng nghiệp)",
-      "summary": "Đây là chương trình học miễn phí trong kỳ nghỉ đông, từ trực thăng đến drone và hàng không đô thị. Tổ chức từ ngày 12/01 đến 05/02/2027, đăng ký trực tuyến mở theo từng tuần từ ngày 28/12.",
+      "summary": "Chương trình miễn phí trong kỳ nghỉ đông về trực thăng, drone và taxi bay. Lớp lái drone dành cho học sinh tiểu học khối lớn nhận đăng ký đến 18:00 ngày 28/12 rồi bốc thăm. 4 lớp còn lại mở đăng ký hằng tuần từ ngày 28/12.",
       "org": "Bảo tàng Hàng không Quốc gia (국립항공박물관)",
       "target": "Từ tiểu học trở lên (tùy chương trình: nhóm gia đình, tiểu học khối lớn, tiểu học khối lớn đến THCS, v.v.)",
-      "period": "Học: 12/01–05/02/2027 / Đăng ký trực tuyến theo thứ tự trước sau mở lúc 10:00 thứ Hai, trước buổi học 2 tuần (đợt mở đầu tiên 28/12)",
+      "period": "Lớp lái drone: đăng ký 21/12 đến 18:00 ngày 28/12 / 4 lớp theo thứ tự đăng ký: mở hằng tuần từ 28/12 / Học: 12/01–05/02/2027",
       "cost": "Miễn phí",
-      "how": "Đăng ký trước trên trang web Bảo tàng Hàng không Quốc gia (50%) + đăng ký tại chỗ (50%)",
+      "how": "Đăng ký trên trang web Bảo tàng Hàng không Quốc gia. Lớp lái drone: bốc thăm (mỗi người 1 buổi); 4 lớp còn lại: 50% trực tuyến, 50% tại chỗ",
       "fee": "Miễn phí"
     },
     "w7ee81bab": {
@@ -1778,16 +1760,6 @@
       "how": "Trang web Bảo tàng Nông nghiệp Quốc gia > Giáo dục·Sự kiện > Đặt chỗ lớp học (theo thứ tự trước sau)",
       "fee": "Miễn phí"
     },
-    "wed29ef9b": {
-      "title": "Triển lãm 《Lee Young-il》 tại Bảo tàng Mỹ thuật TP. Suwon",
-      "summary": "Triển lãm 《Lee Young-il》 tại Bảo tàng Mỹ thuật TP. Suwon mở đến ngày 7/3. Vui lòng kiểm tra bảo tàng có đóng cửa thứ Hai không và giá vé.",
-      "org": "Bảo tàng Mỹ thuật TP. Suwon (수원시립미술관)",
-      "target": "Tất cả mọi người",
-      "period": "Từ 26/11/2026 đến 07/03/2027, 10:00–18:00",
-      "cost": "Xem hướng dẫn tham quan",
-      "how": "Xem tại chỗ (kiểm tra ngày đóng cửa)",
-      "fee": "Xem hướng dẫn tham quan"
-    },
     "w2bd450f0": {
       "title": "Bảo tàng Mỹ thuật Hiện đại và Đương đại Quốc gia Gwacheon 《Georgia O'Keeffe và chủ nghĩa hiện đại Mỹ》",
       "summary": "Triển lãm giới thiệu Georgia O'Keeffe, họa sĩ nổi tiếng với tranh hoa, mở tại Gwacheon đến ngày 21/3. Người từ 24 tuổi tròn trở xuống thuộc diện được xem miễn phí.",
@@ -1824,9 +1796,9 @@
       "org": "Trung tâm Nghệ thuật Seoul (예술의전당)",
       "target": "Mọi lứa tuổi",
       "period": "Từ 23/01 đến 30/05/2027 (nghỉ thứ Hai)",
-      "cost": "Người lớn 10.000 won · thanh thiếu niên (13–18 tuổi) 5.000 won · giá trẻ em: xem bản gốc",
+      "cost": "Học sinh tiểu học trở xuống (dưới 13 tuổi) miễn phí · 13–18 tuổi 5.000 won · người lớn 10.000 won",
       "how": "Mua tại chỗ hoặc đặt trước",
-      "fee": "Người lớn 10.000 won · thanh thiếu niên (13–18 tuổi) 5.000 won · giá trẻ em: xem bản gốc"
+      "fee": "Học sinh tiểu học trở xuống (dưới 13 tuổi) miễn phí · 13–18 tuổi 5.000 won · người lớn 10.000 won"
     },
     "we053eee4": {
       "title": "Trải nghiệm chuyên sâu mô phỏng không gian tại Bảo tàng Khoa học Quốc gia Gwacheon (năm 2027)",
@@ -1869,7 +1841,7 @@
       "fee": "Hỗ trợ 9.000 won mỗi bữa"
     },
     "w5211e4b7": {
-      "title": "EBS Tiểu học (bài giảng phát sóng mọi khối lớp · sinh hoạt kỳ nghỉ đông)",
+      "title": "EBS Tiểu học (bài giảng cho mọi khối lớp · hoạt động khám phá sáng tạo cho khối lớp lớn)",
       "summary": "Nếu muốn ôn bài và học trước trong kỳ nghỉ mà không cần học thêm, hãy tận dụng các khóa tiểu học của EBS. Có thể xem video trên trang web và YouTube.",
       "org": "EBS",
       "target": "Lớp 1–6 tiểu học",
@@ -1885,7 +1857,7 @@
       "target": "Mọi học sinh tiểu học",
       "period": "Thường xuyên",
       "cost": "Miễn phí",
-      "how": "Đăng ký thành viên trên trang web hoặc ứng dụng AI Peng Talk",
+      "how": "Bấm liên kết đến trang AI Peng Talk trên trang giới thiệu của EBS hoặc tải ứng dụng rồi đăng ký thành viên",
       "fee": "Miễn phí"
     },
     "w6d7d2036": {
@@ -2402,7 +2374,7 @@
       "title": "Lễ hội leo núi thiếu nhi lần thứ 1 (Bucheon)",
       "summary": "Giải bouldering (leo khối đá) dành cho học sinh lớp 3~6. Nhận 50 người theo thứ tự đăng ký đến ngày 1/2, thi đấu ngày 20/2 tại Bucheon.",
       "org": "Pax Climbing (팍스클라이밍)",
-      "target": "Học sinh lớp 3~6 tiểu học, 50 người",
+      "target": "Học sinh lớp 3~6 tiểu học, 50 người theo thứ tự đăng ký (trừ em đã vào chung kết Cúp Go Mi-young hoặc Cúp Kolon Sport 2024–2026)",
       "period": "Đăng ký 14/12/2026~01/02/2027, thi đấu 20/2",
       "cost": "Xem bản gốc",
       "how": "Đăng ký ưu tiên đến trước theo hướng dẫn trên trang giải đấu của ClimbLife",
@@ -2558,16 +2530,6 @@
       "how": "Hệ thống đặt chỗ tích hợp TP. Hwaseong, ưu tiên đến trước",
       "fee": "Bơi 50.000~60.000 won/tháng, nhảy hiện đại 30.000 won"
     },
-    "w2a71ae8f": {
-      "title": "Bảo hiểm an toàn công dân TP. đặc biệt Hwaseong (tự động tham gia, bảo đảm thương tật)",
-      "summary": "Cư dân Hwaseong được bảo đảm chi phí y tế do thương tật... mà không cần đăng ký riêng. Trường hợp trẻ bị thương khi đi xe đạp..., hãy xem hướng dẫn của thành phố để biết có được yêu cầu bồi thường không. Tiền không tự động chi trả mà phải tự nộp yêu cầu.",
-      "org": "TP. đặc biệt Hwaseong (화성특례시)",
-      "target": "Mọi cư dân đăng ký hộ khẩu tại TP. Hwaseong (gồm người nước ngoài và trẻ em)",
-      "period": "Thường xuyên (hợp đồng theo năm), yêu cầu bồi thường trong 3 năm kể từ ngày xảy ra tai nạn",
-      "cost": "Miễn phí (thành phố chi trả)",
-      "how": "Không cần đăng ký riêng. Sau tai nạn, nộp yêu cầu tại trung tâm tiếp nhận bảo hiểm an toàn công dân (liên hệ xem trên trang web thành phố)",
-      "fee": "Miễn phí (thành phố chi trả)"
-    },
     "w4153bbd2": {
       "title": "Khu trưng bày thường trực Bảo tàng Quốc gia Hàn Quốc (miễn phí)",
       "summary": "Trưng bày thường trực của Bảo tàng Quốc gia Hàn Quốc miễn phí. Triển lãm chuyên đề có thu phí riêng.",
@@ -2592,7 +2554,7 @@
       "title": "EBS Studio Tour (tham quan đài truyền hình)",
       "summary": "Chuyến tham quan phim trường EBS kéo dài hơn 1 giờ một chút. Diễn ra chiều ngày thường nên tiện đăng ký vào kỳ nghỉ.",
       "org": "Đài Phát thanh Truyền hình Giáo dục Hàn Quốc EBS (EBS 한국교육방송공사)",
-      "target": "Từ 6 tuổi trở lên (tối đa 15 người mỗi lượt)",
+      "target": "Từ 6 tuổi trở lên (tối đa 15 người mỗi lượt, trẻ từ 13 tuổi trở xuống phải đi cùng người giám hộ)",
       "period": "Thường xuyên (14:00 thứ Ba hằng tuần, ưu tiên đến trước)",
       "cost": "Xem bản gốc",
       "how": "Đăng ký trên trang Trung tâm khách hàng EBS từ 10:00 ngày làm việc đầu tiên của tháng trước",
@@ -2623,16 +2585,16 @@
       "summary": "Mỗi tháng có chương trình cho gia đình có con học lớp lớn tiểu học, tìm hiểu văn hóa hoàng gia qua làm đồ thủ công · trải nghiệm. Khóa tháng 1/2027 đã đóng đăng ký, hãy xem thông báo đăng ký của tháng sau. Phí tham gia miễn phí hoặc 5.000 won.",
       "org": "Bảo tàng Cung điện Quốc gia Hàn Quốc (국립고궁박물관)",
       "target": "Trẻ lớp 3~6 tiểu học và gia đình có người giám hộ đi cùng (tùy khóa)",
-      "period": "Tuyển theo tháng (khóa tháng 1 mở đăng ký từ 14/12, đã đóng tại thời điểm kiểm tra)",
+      "period": "Tuyển hằng tháng (khóa tháng 1/2027 mở đăng ký ngày 14/12 và đã hết hạn).",
       "cost": "Miễn phí ~ 5.000 won mỗi trẻ",
       "how": "Đăng ký trên trang web Bảo tàng Cung điện Quốc gia",
       "fee": "Miễn phí ~ 5.000 won mỗi trẻ"
     },
     "wb2575d5b": {
       "title": "Chương trình hỗ trợ học sinh cưỡi ngựa (Horsepia - cổng thông tin ngành ngựa)",
-      "summary": "Chương trình hỗ trợ 10 buổi cưỡi ngựa cho học sinh tiểu học · THCS · THPT. Diện thường tự trả 96.000 won; diện công ích xã hội như học sinh đa văn hóa · thu nhập thấp · khuyết tật được miễn phí nếu có giới thiệu. Đăng ký theo đợt tuyển của từng địa phương.",
+      "summary": "Chương trình hỗ trợ 10 buổi cưỡi ngựa cho học sinh tiểu học · THCS · THPT. Cả diện thường và diện công ích xã hội đều cần giấy giới thiệu. Diện thường tự trả 96.000 won; diện công ích xã hội như học sinh đa văn hóa · thu nhập thấp · khuyết tật được miễn phí. Đăng ký theo đợt tuyển của từng địa phương.",
       "org": "Hiệp hội Đua ngựa Hàn Quốc · chính quyền địa phương (한국마사회·지자체)",
-      "target": "Học sinh tiểu học · THCS · THPT (diện thường / công ích xã hội / phục hồi chức năng)",
+      "target": "Học sinh tiểu học · THCS · THPT và thanh thiếu niên ngoài nhà trường được trường, chính quyền địa phương... giới thiệu",
       "period": "Thời gian tuyển khác nhau tùy nơi cư trú",
       "cost": "Cưỡi ngựa diện thường 10 buổi tự trả 96.000 won (gồm bảo hiểm), diện công ích xã hội không phải tự trả",
       "how": "Đăng ký trực tuyến trên Horsepia",
@@ -2645,7 +2607,7 @@
       "target": "Lái máy bay · không lưu: từ lớp 5 tiểu học trở lên",
       "period": "Mở thứ Ba~Chủ nhật, đặt chỗ trên trang web",
       "cost": "Trải nghiệm có thu phí (khoảng 5.000 won, xem bản gốc) / trưng bày miễn phí",
-      "how": "Đặt chỗ giáo dục trải nghiệm trên trang web",
+      "how": "Vào mục trải nghiệm trên trang web, chọn trải nghiệm lái máy bay·không lưu hoặc huấn luyện trên khoang để đặt chỗ",
       "fee": "Trải nghiệm có thu phí (khoảng 5.000 won, xem bản gốc) / trưng bày miễn phí"
     },
     "wcc069085": {
@@ -3050,7 +3012,7 @@
     },
     "wc11ca775": {
       "title": "Giải vô địch leo khối đá thiếu niên toàn quốc CL lần thứ 7 (Dongtan)",
-      "summary": "Giải leo khối đá thiếu niên tổ chức tại Dongtan. Học sinh lớp 5–6 thi ở bảng 2, đăng ký đến ngày 31/12 thì lệ phí là 60.000 won. Giải diễn ra ngày 09/02/2027.",
+      "summary": "Giải leo khối đá thiếu niên tổ chức tại Dongtan. Học sinh lớp 5–6 thi ở bảng 2, đăng ký và chuyển tiền chậm nhất ngày 31/12 thì lệ phí là 60.000 won. Giải diễn ra ngày 09/02/2027.",
       "org": "CL Climbing (CL클라이밍)",
       "target": "Bảng 2: học sinh tiểu học lớp 5–6 (U12, sinh năm 2014~2015) và các đối tượng khác",
       "period": "Tiếp nhận: đến 31/12/2026, thi đấu: 09/02/2027",
@@ -3102,21 +3064,21 @@
       "title": "Cuộc thi video ngắn 60 giây KRISS 2027 「Giới thiệu bằng đo lường」",
       "summary": "Cuộc thi làm video dọc dài không quá 60 giây về chủ đề đo lường. Học sinh tiểu học cũng được tham gia nếu nộp giấy đồng ý của người giám hộ, nhận bài qua email đến ngày 29/01/2027. Không thu phí tham gia.",
       "org": "Viện Nghiên cứu Tiêu chuẩn và Khoa học Hàn Quốc (한국표준과학연구원)",
-      "target": "Mọi công dân Hàn Quốc (cá nhân hoặc nhóm), người dưới 18 tuổi cần giấy đồng ý của người giám hộ",
+      "target": "Mọi công dân Hàn Quốc (cá nhân hoặc nhóm); người chưa thành niên bắt buộc có giấy đồng ý của người đại diện hợp pháp",
       "period": "11/12/2026 ~ 29/01/2027",
       "cost": "Miễn phí",
-      "how": "Nén video dọc 15~60 giây thành tệp ZIP và gửi qua email (địa chỉ xem bản gốc)",
+      "how": "Nén video dọc 15~60 giây cùng đơn đăng ký, bản mô tả tác phẩm và giấy đồng ý thành một tệp ZIP rồi gửi email (địa chỉ xem bản gốc)",
       "fee": "Miễn phí"
     },
     "wcc7cc2b2": {
       "title": "Sân trượt tuyết Ansan mùa đông 2026 (Tổng công ty Đô thị Ansan)",
       "summary": "Sân trượt tuyết Ansan mở cửa ngày 24/12 và hoạt động đến ngày 06/02. Giá: đến 12 tuổi 4.000 won, thanh thiếu niên 5.000 won, người lớn 7.000 won. Lịch có thể thay đổi theo thời tiết.",
       "org": "Tổng công ty Đô thị Ansan (안산도시공사)",
-      "target": "Mọi người",
+      "target": "Mọi người (trẻ từ 12 tuổi trở xuống phải đi cùng người lớn)",
       "period": "24/12/2026 ~ 06/02/2027, ca 1: 10~13 giờ, ca 2: 14~17 giờ (nghỉ thứ Hai)",
-      "cost": "Trẻ em (4~12 tuổi) 4.000 won · Thanh thiếu niên 5.000 won · Người lớn 7.000 won",
+      "cost": "Trẻ em (4~12 tuổi) 4.000 won · Thanh thiếu niên 5.000 won · Người lớn 7.000 won (1 người lớn đi kèm không trượt được giảm nửa giá)",
       "how": "Đến trực tiếp",
-      "fee": "Trẻ em (4~12 tuổi) 4.000 won · Thanh thiếu niên 5.000 won · Người lớn 7.000 won"
+      "fee": "Trẻ em (4~12 tuổi) 4.000 won · Thanh thiếu niên 5.000 won · Người lớn 7.000 won (1 người lớn đi kèm không trượt được giảm nửa giá)"
     },
     "w2bf7a899": {
       "title": "Sân trượt băng và trượt tuyết ngoài trời Seongnam 2026~2027",
@@ -3259,13 +3221,13 @@
       "fee": "Miễn phí (Sở Giáo dục chi trả)"
     },
     "w1b841689": {
-      "title": "Trải nghiệm gia đình 'Ecotalktalk' của Dudream - Trung tâm Trải nghiệm Giáo dục Biến đổi Khí hậu TP. Suwon",
-      "summary": "Tìm hiểu các cơ sở trung hòa carbon của Suwon và cả gia đình cùng trải nghiệm thực hành. Vui lòng xem lịch và cách đăng ký trên trang web.",
+      "title": "Tham quan có thuyết minh cho gia đình tại Dudream - Trung tâm Trải nghiệm Giáo dục Biến đổi Khí hậu TP. Suwon",
+      "summary": "Cả gia đình cùng nghe thuyết minh trưng bày để tìm hiểu về biến đổi khí hậu và trung hòa carbon. Vui lòng xem ngày còn chỗ và đăng ký trên trang web.",
       "org": "Trung tâm Trải nghiệm Giáo dục Biến đổi Khí hậu TP. Suwon (수원시기후변화체험교육관)",
-      "target": "Gia đình·phụ huynh (khoảng 20 người)",
-      "period": "Ngày thường (thỏa thuận giờ bắt đầu)",
+      "target": "Khách tham quan theo gia đình",
+      "period": "Khoảng 50 phút, xem ngày giờ còn chỗ trên trang đặt chỗ",
       "cost": "Xem bản gốc",
-      "how": "Đăng ký chương trình trên trang web Dudream",
+      "how": "Đăng ký cả thuyết minh cá nhân và tham quan tự do trên trang web Dudream",
       "fee": "Xem bản gốc"
     },
     "w2b01ee46": {
@@ -3330,9 +3292,9 @@
     },
     "wa7ec5ed9": {
       "title": "Hỗ trợ trị liệu và hoạt động sau giờ học cho học sinh giáo dục đặc biệt (thẻ Kkumideun 150.000 won/tháng)",
-      "summary": "Học sinh đang học chương trình giáo dục đặc biệt có thể được hỗ trợ 150.000 won mỗi tháng cho chi phí trị liệu hoặc hoạt động sau giờ học. Đăng ký qua trường bất cứ lúc nào.",
+      "summary": "Học sinh đang học chương trình giáo dục đặc biệt có thể được hỗ trợ 150.000 won mỗi tháng cho chi phí trị liệu hoặc hoạt động sau giờ học. Đăng ký qua trường bất cứ lúc nào. Không áp dụng cho em đang tham gia lớp trông trẻ tiểu học.",
       "org": "Sở Giáo dục tỉnh Gyeonggi (경기도교육청)",
-      "target": "Học sinh thuộc diện giáo dục đặc biệt muốn được hỗ trợ trị liệu·sau giờ học",
+      "target": "Học sinh thuộc diện giáo dục đặc biệt muốn được hỗ trợ trị liệu·sau giờ học (trừ học sinh trường đặc biệt quốc lập, khóa chuyên nghiệp sau THPT và em đang tham gia lớp cả ngày của giáo dục đặc biệt, lớp sau giờ học mẫu giáo, lớp trông trẻ tiểu học)",
       "period": "Đăng ký thường xuyên cho giai đoạn tháng 3/2026 ~ tháng 2/2027 (năm học 2027 xem thông báo của trường)",
       "cost": "Hỗ trợ 150.000 won/tháng",
       "how": "Đăng ký tại trường đang theo học",
@@ -3768,25 +3730,15 @@
       "how": "Đăng ký trực tuyến trên trang web Hội Nghiên cứu Ngữ văn Hàn Quốc",
       "fee": "Có lệ phí thi (theo cấp bậc, xem bản gốc)"
     },
-    "w0c926687": {
-      "title": "Cuộc thi vẽ tranh thiếu nhi toàn quốc – Lễ hội Tướng quân Mùa đông thung lũng Baegun, Pocheon lần thứ 1",
-      "summary": "Cuộc thi vẽ tranh thiếu nhi toàn quốc do Lễ hội Tướng quân Mùa đông Pocheon tổ chức. Nhận bài qua email từ 27/12/2026 đến 15/1/2027, không mất phí tham gia. Trước khi đăng ký, hãy xem thông báo của ban tổ chức.",
-      "org": "Hợp tác xã Tiểu thương thung lũng Baegun (백운계곡 상인협동조합)",
-      "target": "Trẻ mẫu giáo · học sinh tiểu học (toàn quốc)",
-      "period": "27/12/2026~15/01/2027",
-      "cost": "Miễn phí",
-      "how": "Nộp qua email (địa chỉ: xem bản gốc)",
-      "fee": "Miễn phí"
-    },
     "w9a5c51bb": {
       "title": "Khóa học gia đình mùa đông Bảo tàng Khoa học Seoul 'Khoa học trong tay em, đón lấy mùa đông'",
-      "summary": "Khóa trải nghiệm khoa học mùa đông để cả gia đình cùng tham gia. Mở đến ngày 22/1. Hãy kiểm tra các ngày còn lại và phí tham gia trên trang web.",
+      "summary": "Khóa trải nghiệm khoa học mùa đông cho cả gia đình. Dành cho trẻ sắp lên lớp 2 trở lên, cần đăng ký từ 2 người. Mở đến ngày 22/1, phí 10.000 won mỗi người.",
       "org": "Bảo tàng Khoa học Seoul (서울시립과학관)",
       "target": "Gia đình từ 2 người trở lên (trẻ sắp lên lớp 2 trở lên)",
       "period": "19/12/2026 ~ 22/01/2027",
-      "cost": "Xem bản gốc",
+      "cost": "10.000 won/người",
       "how": "Đăng ký tại mục Giáo dục khoa học trên trang web Bảo tàng Khoa học Seoul",
-      "fee": "Xem bản gốc"
+      "fee": "10.000 won/người"
     },
     "w763c0ef8": {
       "title": "Tuyển thanh thiếu niên tham gia các tổ chức tự quản 2027 của Trung tâm Thanh thiếu niên TP. Hwaseong (Nhóm hỗ trợ AI, Đội truyền thông, v.v.)",
@@ -3874,9 +3826,9 @@
       "org": "Bảo tàng Khoa học Seoul (서울시립과학관)",
       "target": "Từ lớp 3 tiểu học trở lên ~ người lớn",
       "period": "06/01 ~ 28/02/2027",
-      "cost": "Xem bản gốc",
-      "how": "Xem thông tin và đăng ký trên trang web Bảo tàng Khoa học Seoul",
-      "fee": "Xem bản gốc"
+      "cost": "3.000 won mỗi đội (1–4 người)",
+      "how": "Đặt trước trên trang web Bảo tàng Khoa học Seoul từ 10:00 ngày 29/12 (một số suất đặt tại chỗ trong ngày)",
+      "fee": "3.000 won mỗi đội (1–4 người)"
     },
     "wd8c992ef": {
       "title": "Triển lãm tư liệu đặc biệt kỷ niệm 30 năm Bảo tàng tỉnh Gyeonggi 《Những khoảnh khắc tỏa sáng》",
@@ -4464,11 +4416,11 @@
     },
     "w2f000600": {
       "title": "Lớp trải nghiệm sách pop-up khoa học công nghệ truyền thống 2027 'Đồng hồ và vũ khí quân sự triều đại Joseon'",
-      "summary": "Lớp trải nghiệm làm sách pop-up khoa học công nghệ truyền thống dịp nghỉ đông dành cho học sinh từ lớp 3 trở lên tại Bảo tàng Khoa học Quốc gia (Daejeon). Chương trình diễn ra từ ngày 12/01 đến 18/01/2027, mở đăng ký từ ngày 04/01 trên cổng đặt chỗ tích hợp. Vui lòng xem lịch từng đợt và lệ phí trên trang gốc.",
+      "summary": "Lớp trải nghiệm làm sách pop-up khoa học công nghệ truyền thống dịp nghỉ đông dành cho học sinh từ lớp 3 trở lên tại Bảo tàng Khoa học Quốc gia (Daejeon). Diễn ra trong tháng 1 và tháng 2, đặt chỗ từ 11:00 ngày 04/01 trên cổng đặt chỗ tích hợp. Phí trải nghiệm 5.000 won.",
       "org": "Bảo tàng Khoa học Quốc gia (국립중앙과학관)",
       "target": "Học sinh lớp 3 tiểu học trở lên",
-      "period": "Học 12/01/2027 ~ 18/01/2027 · Đăng ký từ 04/01",
-      "cost": "Xem bản gốc",
+      "period": "Đặt chỗ từ 11:00 ngày 04/01 · Diễn ra 12–15/01, 18–22/01, 16–19/02, 23–26/02/2027",
+      "cost": "5.000 won (người lớn đi kèm miễn phí)",
       "how": "Đăng ký trên cổng đặt chỗ tích hợp của Bảo tàng Khoa học Quốc gia (xem bản gốc)"
     },
     "w41629bbd": {

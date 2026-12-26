@@ -1128,8 +1128,6 @@
   @media (max-width: 679px) {
     .bento-box { padding: 14px; }
     .hero-bento { gap: 13px; }
-    /* 휴대폰: 목록을 칸 안에 가두지 않고 페이지로 내려 봄. 10건씩 '더 보기' */
-    .feed-scroll { max-height: none; overflow: visible; box-shadow: none; }
     /* 휴대폰: 분야명은 아이콘 옆(긴 언어는 두 줄), 건수는 타일 전체 폭 */
     .interest-btn { column-gap: 7px; padding-left: 10px; padding-right: 10px; }
     .interest-ico { grid-row: 1; width: 30px; height: 30px; }
@@ -1154,6 +1152,11 @@
     .filter-row .filter-btn { flex: 0 0 auto; white-space: nowrap; }
     /* 분야를 골랐을 때 건수는 늘 이름 아랫줄: 건수가 짧아져도 버튼 줄이 움직이지 않음 */
     .feed-bar.is-cat .head-text { flex-direction: column; gap: 1px; }
+  }
+
+  /* 휴대폰(가로로 돌린 것도): 목록을 칸 안에 가두지 않고 페이지로 내려 봄. 10건씩 '더 보기' */
+  @media (max-width: 679px), (pointer: coarse) and (max-height: 500px) {
+    .feed-scroll { max-height: none; overflow: visible; box-shadow: none; }
   }
 
   /* 태블릿 (680px~): 관심사 2열, 카드 2열 */
@@ -1298,7 +1301,7 @@
       <div class="finder">
         <div class="search-box">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg>
-          <input type="search" id="searchInput" autocomplete="off" enterkeyhint="search" maxlength="60">
+          <input type="search" id="searchInput" disabled autocomplete="off" enterkeyhint="search" maxlength="60">
           <button type="button" class="clear-btn" id="clearBtn" hidden>지우기</button>
         </div>
         <div class="filter-row" id="filters" role="group"></div>
@@ -1399,7 +1402,7 @@ const I18N = {
     updatedFmt: (y, m, d) => `${y}.${m}.${d} 기준`,
     aiNoticeKey: 'AI가 모은 소식이라 빠지거나 다를 수 있어요. 신청 전에 원문과 e알리미도 꼭 확인해 주세요.',
     aiNoticeBody: '매일 아침 7시 30분경 새 소식이 자동으로 업데이트됩니다. 이 페이지의 소식은 AI가 자동으로 수집·정리한 내용으로 실제 일정·대상·참가비와 다를 수 있으니, 신청 전 반드시 원문과 주최 기관 안내를 확인해 주세요. 또한 e알리미 내용은 수집하지 않아 일부 안내가 누락될 수 있으니 e알리미도 함께 참고해 주세요.',
-    liveSummary: (a, n) => `지금 신청할 수 있는 소식 ${a}건${n ? ` · 새 소식 ${n}건` : ''}`,
+    liveSummary: (a, n) => `진행·예정 소식 ${a}건${n ? ` · 새 소식 ${n}건` : ''}`,
     heroSub: '분야를 누르면 마감 가까운 순으로 보여 드려요.',
     urgentTitle: '7일 안에 마감돼요',
     urgentCount: (n, shown) => n > shown ? `${n}건 중 ${shown}건` : `${n}건`,
@@ -1542,7 +1545,7 @@ const I18N = {
     updatedFmt: (y, m, d) => `Cập nhật ${d}.${m}.${y}`,
     aiNoticeKey: 'Tin do AI thu thập, có thể thiếu hoặc sai. Hãy xem bài gốc và e알리미 (e-Alimi) trước khi đăng ký.',
     aiNoticeBody: 'Tin mới được tự động cập nhật vào khoảng 7:30 sáng hằng ngày. Nội dung trên trang do AI tự động thu thập và tổng hợp, có thể khác với lịch trình, đối tượng hoặc chi phí thực tế. Vui lòng kiểm tra bài gốc và thông báo của đơn vị tổ chức trước khi đăng ký. Ngoài ra, nội dung từ e알리미 (e-Alimi) không được thu thập nên một số thông báo có thể bị thiếu, mong phụ huynh tham khảo thêm trên e알리미.',
-    liveSummary: (a, n) => `Đang mở đăng ký ${a} tin${n ? ` · Mới ${n}` : ''}`,
+    liveSummary: (a, n) => `Tin đang và sắp diễn ra: ${a}${n ? ` · Mới ${n}` : ''}`,
     heroSub: 'Chọn lĩnh vực để xem tin theo hạn chót gần nhất.',
     urgentTitle: 'Hết hạn trong 7 ngày',
     urgentCount: (n, shown) => n > shown ? `${shown} tin gần nhất trong ${n} tin` : `${n} tin`,
@@ -1550,7 +1553,7 @@ const I18N = {
     chipAll: n => `Tất cả đang mở ${n}`,
     feedStats: (a, p) => (a + p) > 0 ? `Đang mở ${a}${p > 0 ? ` · Đã qua ${p}` : ''}` : '0 tin',
     sortNote: ' · Gần hạn chót trước',
-    searchPh: 'Tìm tên, đơn vị',
+    searchPh: 'Tên, đơn vị, đối tượng',
     filtersAria: 'Lọc theo điều kiện',
     fWeek: 'Trong 7 ngày',
     fFree: 'Miễn phí',
@@ -1692,15 +1695,15 @@ const I18N = {
     updatedFmt: (y, m, d) => `На ${d}.${m}.${y}`,
     aiNoticeKey: 'Новости собирает ИИ: возможны пропуски и неточности. До заявки проверьте оригинал и e알리미 (e-Alimi).',
     aiNoticeBody: 'Новые объявления обновляются автоматически каждый день около 7:30 утра. Информация собрана и структурирована ИИ автоматически и может отличаться от фактических дат, условий или стоимости. Перед подачей заявки обязательно проверьте оригинал и объявление организатора. Кроме того, сообщения из e알리미 (e-Alimi) здесь не собираются и могут отсутствовать, поэтому обязательно проверяйте и e알리미.',
-    liveSummary: (a, n) => `Открыт приём: ${a}${n ? ` · Новых: ${n}` : ''}`,
+    liveSummary: (a, n) => `Текущие и предстоящие: ${a}${n ? ` · Новых: ${n}` : ''}`,
     heroSub: 'Выберите направление — покажем новости по ближайшим срокам.',
-    urgentTitle: 'Завершаются за 7 дней',
+    urgentTitle: 'Срок — в ближайшие 7 дней',
     urgentCount: (n, shown) => n > shown ? `ближайшие ${shown} из ${n}` : `${n}`,
     urgentAll: n => `Показать все ${n}`,
     chipAll: n => `Все открытые ${n}`,
     feedStats: (a, p) => (a + p) > 0 ? `Открыто ${a}${p > 0 ? ` · Прошло ${p}` : ''}` : '0',
     sortNote: ' · Сначала срочные',
-    searchPh: 'Поиск по названию',
+    searchPh: 'Название, кто проводит, для кого',
     filtersAria: 'Уточнить условия',
     fWeek: 'До 7 дней',
     fFree: 'Бесплатно',
@@ -1759,12 +1762,12 @@ const I18N = {
       '코딩/SW': 'Кодинг / IT',
       '체육': 'Спорт',
       '공연/전시': 'Спектакли / Выставки',
-      '체험/캠프': 'Опыт / Лагеря',
+      '체험/캠프': 'Занятия / Лагеря',
       '지원/혜택': 'Поддержка / Льготы'
     },
     types: {
       '대회·공모전': 'Конкурс · Олимпиада',
-      '체험·캠프': 'Опыт · Лагерь',
+      '체험·캠프': 'Занятия · Лагеря',
       '공연·전시': 'Спектакль · Выставка',
       '지원·혜택': 'Поддержка · Льготы',
       '강좌·교육': 'Кружок · Обучение',
@@ -2082,7 +2085,7 @@ function isHwaseongItem(item) {
 }
 
 /* '무료' 조건: 유료 표시가 없고, 재료비·자부담 같은 단서가 붙지 않은 것만 */
-const isFreeCost = (paid, cost) => !paid &&
+const isFreeCost = (paid, cost) => !paid && !/무료 ?(여부|인지)/.test(cost) &&
   (/^전액 무료/.test(cost) || (/무료/.test(cost) && !/유료|자부담|재료비|교재비|입장권|입장료|입장객/.test(cost)));
 
 function normalize(raw) {
@@ -2479,18 +2482,19 @@ function trimTall(cards) {
     tall = tall.filter(tooTall);
   }
 }
-const isPhone = () => innerWidth < 680;
+const isPhone = () => matchMedia('(max-width: 679px), (pointer: coarse) and (max-height: 500px)').matches;
 const PHONE_STEP = 10;
-const fitCards = cards => isPhone() ? trimTall(cards) : useSlack(cards);
+const fitCards = cards => innerWidth < 680 ? trimTall(cards) : useSlack(cards);
 
 /* 칸 안에서 지금 보는 소식과 그 위치. 언어나 창 너비가 바뀌어 높이가 달라져도 같은 소식으로 돌아감 */
+const barBottom = () => Math.max(0, $('.topbar').getBoundingClientRect().bottom, document.documentElement.classList.contains('no-stick') ? 0 : $('.topbar').offsetHeight + $('#stickyChipsNav').offsetHeight);
 function listPlace(scroller) {
   if (isPhone()) {   // 펼친 건수와, 화면 위쪽에 보이는 카드
     const ul = scroller.querySelector('.card-grid');
-    const top = Math.max(0, $('.topbar').getBoundingClientRect().bottom, $('#stickyChipsNav').getBoundingClientRect().bottom);
+    const top = barBottom();
     const card = [...ul.querySelectorAll('.opp-card')].find(c => c.getBoundingClientRect().bottom > top + 40);
     const y = card ? card.getBoundingClientRect().top : innerHeight;
-    return { shown: ul.querySelectorAll(':scope > li:not(.list-more)').length, ...(y < innerHeight * 0.6 && { id: card.dataset.id, off: y }) };
+    return { shown: ul.querySelectorAll(':scope > li:not(.list-more)').length, ...(y < innerHeight * 0.6 && { id: card.dataset.id, off: y, part: y / card.offsetHeight }) };
   }
   if (scroller.scrollTop < 4) return null;
   const box = scroller.getBoundingClientRect();
@@ -2502,7 +2506,10 @@ function listPlace(scroller) {
 /* 언어를 바꿀 때는 제목부터 견줘 볼 수 있게 카드 첫 줄이 보이는 곳으로 */
 const toCard = (ul, p) => {
   const card = p && p.id && [...ul.children].find(c => c.dataset.id === p.id);
-  if (card) window.scrollBy({ top: card.getBoundingClientRect().top - p.off, behavior: 'instant' });
+  if (card) {
+    const off = p.off < 0 ? p.part * card.offsetHeight : Math.min(p.off, innerHeight * 0.5);
+    window.scrollBy({ top: card.getBoundingClientRect().top - off, behavior: 'instant' });
+  }
   return Boolean(card);
 };
 const titleFirst = p => p && { ...p, off: Math.max(p.off, 8) };
@@ -2516,8 +2523,10 @@ function fillList(ul, scroller, makers, restoreTo) {
   const phone = isPhone();
   if (phone) scroller.removeAttribute('tabindex'); else scroller.tabIndex = 0;
   const add = () => {
-    const part = makers.slice(i, i + (phone ? PHONE_STEP : 15)).map(f => f());
-    i += part.length;
+    let end = i;
+    for (let n = 0; end < makers.length && n < (phone ? PHONE_STEP : 15); end++) if (makers[end].id || !phone) n++;
+    const part = makers.slice(i, end).map(f => f());
+    i = end;
     more.before(...part);
     fitCards(part);
     if (i >= makers.length) more.remove();
@@ -2529,7 +2538,10 @@ function fillList(ul, scroller, makers, restoreTo) {
           const from = i;
           add();
           const next = [...ul.children].slice(from).find(c => c.dataset.id);
-          if (next) focusQuiet(next.querySelector('.row-title-btn'));
+          if (!next) return;
+          const btn = next.querySelector('.row-title-btn');
+          focusQuiet(btn);
+          requestAnimationFrame(() => reveal(btn));
         },
         text: L().moreBtn(makers.slice(i).filter(f => f.id).length)
       }));
@@ -2700,11 +2712,11 @@ function toggleSaved(id) {
   detailMessage(!ok ? L().saveFailMsg : (want ? L().savedMsg : L().unsavedMsg));
 }
 /* 저장 표시가 바뀐 목록 다시 그리기(보던 위치 유지) */
-function refreshLists() {
+function refreshLists(before) {
   savedDirty = false;
-  const at = isPhone() && pagePlace();
-  keepFocus(() => { renderHwaseong(listPlace($('#hwaseongScroll'))); renderFeed(listPlace($('#feedScroll'))); });
-  if (at) backToPlace(at);
+  const at = before || pagePlace();
+  keepFocus(() => { renderHwaseong(at.hs); renderFeed(at.list); });
+  if (isPhone() || before) backToPlace(at);
 }
 window.addEventListener('storage', e => {
   if (!dataLoaded || (e.key !== SAVED_STORAGE_KEY && e.key !== null)) return;
@@ -2909,7 +2921,7 @@ function makeUrl(itemId, forceLang) {
   const qs = q.toString();
   return location.pathname + (qs ? '?' + qs : '');
 }
-const rememberScroll = () => scrollMemory.set(viewKey(), listPlace($('#feedScroll')));
+const rememberScroll = () => scrollMemory.set(viewKey(), pagePlace());
 
 /* 뒤로·앞으로, 직접 연 주소를 화면에 반영 */
 function syncFromUrl(first) {
@@ -2925,8 +2937,11 @@ function syncFromUrl(first) {
     if (first) { renderAll(place && place.list, place && place.hs); restorePlace(); }
     else {
       const back = scrollMemory.get(viewKey());
-      renderView(back);
-      if (isPhone()) toCard($('#cards'), back);
+      renderView(back && back.list);
+      if (back && isPhone()) {
+        backToPlace(back);
+        requestAnimationFrame(() => backToPlace(back));   // 브라우저가 옛 위치로 옮긴 뒤 한 번 더
+      }
     }
   }
   if (u.item) { if (u.item !== detailItemId) openDetail(u.item, '', true); }
@@ -3045,13 +3060,26 @@ window.addEventListener('popstate', () => syncFromUrl(false));
 /* 창 너비가 바뀌면 카드 높이 맞춤을 새로 함 */
 let fitWidth = innerWidth;
 let fitTimer = 0;
+/* 화면을 돌리면 배치가 먼저 바뀌므로, 바뀌기 전 위치를 스크롤이 멈출 때마다 적어 둠 */
+let lastPlace = null;
+let placeTimer = 0;
+const notePlace = () => {
+  clearTimeout(placeTimer);
+  placeTimer = setTimeout(() => { if (dataLoaded && !fitTimer && innerWidth === fitWidth) lastPlace = pagePlace(); }, 120);
+};
+document.addEventListener('scroll', notePlace, { capture: true, passive: true });
 window.addEventListener('resize', () => {
+  const turned = innerWidth !== fitWidth;
   measureBars();
   fitDetail();
-  if (innerWidth === fitWidth) return;
+  if (!turned) return;
   fitWidth = innerWidth;
   clearTimeout(fitTimer);
-  fitTimer = setTimeout(() => { if (dataLoaded) refreshLists(); }, 180);
+  fitTimer = setTimeout(() => {
+    if (dataLoaded) refreshLists(lastPlace);
+    fitTimer = 0;
+    notePlace();
+  }, 180);
 });
 if (typeof ResizeObserver === 'function') {
   const ro = new ResizeObserver(measureBars);
@@ -3079,10 +3107,19 @@ function showLoadError() {
 /* 지금 화면 가운데에 있는 구역과 두 목록의 위치 */
 const PARTS = ['#urgentSection', '.hero-bento', '#feedSection', '#hwaseongSection', 'footer'];
 function pagePlace() {
+  const phone = isPhone();
   const at = PARTS.find(s => { const r = $(s).getBoundingClientRect(); return r.height && r.bottom > innerHeight * 0.5; });
-  return { y: scrollY, at, top: at ? $(at).getBoundingClientRect().top : 0, list: listPlace($('#feedScroll')), hs: listPlace($('#hwaseongScroll')) };
+  return { phone, y: scrollY, at, top: at ? $(at).getBoundingClientRect().top : 0, list: listPlace($('#feedScroll')), hs: listPlace($('#hwaseongScroll')) };
 }
 function backToPlace(p) {
+  if (p.phone !== undefined && p.phone !== isPhone()) {   // 휴대폰 방식과 PC 방식이 바뀌면 같은 구역, 같은 소식으로
+    const list = p.at === '#feedSection' ? p.list : p.at === '#hwaseongSection' ? p.hs : null;
+    if (list && list.id) {
+      if (isPhone()) toCard($(p.at === '#feedSection' ? '#cards' : '#hwaseongGrid'), { ...list, off: barBottom() + 8 });
+      else $(p.at).scrollIntoView({ behavior: 'instant', block: 'start' });
+      return;
+    }
+  }
   if (isPhone() && (p.at === '#feedSection' ? toCard($('#cards'), p.list) : p.at === '#hwaseongSection' && toCard($('#hwaseongGrid'), p.hs))) return;
   const el = p.y > 4 && PARTS.includes(p.at) ? $(p.at) : null;
   window.scrollTo({ top: el && el.offsetHeight ? scrollY + el.getBoundingClientRect().top - p.top : p.y, behavior: 'instant' });
@@ -3129,8 +3166,10 @@ Promise.all([
     loadSaved();
     updateSeen();
     dataLoaded = true;
-    if (!trOk) showNote(L().trFail, L().trRetry, applyLangData);
+    if (!trOk && !i18nCache[currentLang]) showNote(L().trFail, L().trRetry, applyLangData);
+    $('#searchInput').disabled = false;
     syncFromUrl(true);
+    if (!i18nCache[currentLang]) applyLangData();   // 불러오는 동안 언어를 바꾼 경우
   })
   .catch(err => {
     console.warn('data.json 불러오기 실패:', err);
