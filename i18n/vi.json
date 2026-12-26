@@ -1,6 +1,6 @@
 {
   "lang": "vi",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "items": {
     "w2f8a91a7": {
       "title": "Thể lệ tổ chức Cuộc thi Sáng chế Khoa học Học sinh Toàn quốc lần thứ 47",
@@ -4469,6 +4469,294 @@
       "period": "Thuyết minh rừng: tháng 4~11, trải nghiệm rừng: tháng 1~12 (thứ Ba~Chủ nhật)",
       "cost": "Xem trên trang web",
       "how": "Đặt chỗ trên trang web từ 9 giờ sáng thứ Ba tuần đầu của tháng trước, ai đặt trước được trước. Nhóm từ 4 người đặt qua mạng, 1~3 người đăng ký tại chỗ."
+    },
+    "wc0073431": {
+      "title": "Giải bơi lội thể thao phong trào cơ bản thanh thiếu niên năm 2026",
+      "summary": "Giải năm nay đã hết hạn đăng ký. Sự kiện thường được tổ chức định kỳ vào thời điểm tương tự hằng năm, phụ huynh có thể xem bản gốc để tham khảo lịch năm sau.",
+      "org": "Giải Thể thao Phong trào Thanh thiếu niên Gyeonggi (경기유소년생활체육대회)",
+      "target": "Thanh thiếu niên · Học sinh tiểu học (tỉnh Gyeonggi)",
+      "period": "Hết hạn đăng ký (Đăng ngày 14/10/2026)",
+      "cost": "Xem bản gốc",
+      "how": "Xem thông báo và đăng ký trên trang web Giải Thể thao Phong trào Thanh thiếu niên Gyeonggi"
+    },
+    "w5fa1991c": {
+      "title": "Lễ hội điền kinh thể thao phong trào cơ bản thanh thiếu niên năm 2026",
+      "summary": "Sự kiện năm nay đã hết hạn đăng ký. Chương trình thường tổ chức định kỳ hằng năm vào cùng thời điểm, phụ huynh có thể xem bản gốc để chuẩn bị cho năm sau.",
+      "org": "Giải Thể thao Phong trào Thanh thiếu niên Gyeonggi (경기유소년생활체육대회)",
+      "target": "Thanh thiếu niên · Học sinh tiểu học (tỉnh Gyeonggi)",
+      "period": "Hết hạn đăng ký (Đăng ngày 29/09/2026)",
+      "cost": "Xem bản gốc",
+      "how": "Xem thông báo và đăng ký trên trang web Giải Thể thao Phong trào Thanh thiếu niên Gyeonggi"
+    },
+    "w312b0a1f": {
+      "title": "Giải thể dục dụng cụ thể thao phong trào cơ bản thanh thiếu niên tỉnh Gyeonggi năm 2026",
+      "summary": "Giải năm nay đã hết hạn đăng ký. Cuộc thi thường được tổ chức định kỳ hằng năm, phụ huynh có thể tham khảo trước lịch trình trên trang gốc cho năm sau.",
+      "org": "Giải Thể thao Phong trào Thanh thiếu niên Gyeonggi (경기유소년생활체육대회)",
+      "target": "Thanh thiếu niên · Học sinh tiểu học (tỉnh Gyeonggi)",
+      "period": "Hết hạn đăng ký (Đăng ngày 19/08/2026)",
+      "cost": "Xem bản gốc",
+      "how": "Xem thông báo và đăng ký trên trang web Giải Thể thao Phong trào Thanh thiếu niên Gyeonggi"
+    },
+    "wa42e06f3": {
+      "title": "Triển lãm 'Yêu thương, Lao động, Thực hành Châu Á' (사랑노동아시아하기)",
+      "summary": "Chương trình triển lãm đang diễn ra tại Bảo tàng Mỹ thuật tỉnh Gyeonggi (Ansan). Thời gian từ 29/10/2026 đến 14/02/2027; vui lòng xem bản gốc để biết chi tiết tham quan.",
+      "org": "Bảo tàng Mỹ thuật tỉnh Gyeonggi (경기도미술관)",
+      "target": "Mọi đối tượng (bao gồm gia đình · trẻ em)",
+      "period": "29/10/2026 ~ 14/02/2027",
+      "cost": "Xem bản gốc",
+      "how": "Xem hướng dẫn tham quan trên trang web Bảo tàng Mỹ thuật tỉnh Gyeonggi"
+    },
+    "w943867ef": {
+      "title": "Triển lãm thường trực Bảo tàng Mỹ thuật tỉnh Gyeonggi 《Đứng lại》",
+      "summary": "Triển lãm thường trực tại Bảo tàng Mỹ thuật tỉnh Gyeonggi (Ansan), mở cửa đón khách thường xuyên từ 15/09/2023. Vui lòng xem bản gốc để biết thông tin tham quan chi tiết.",
+      "org": "Bảo tàng Mỹ thuật tỉnh Gyeonggi (경기도미술관)",
+      "target": "Mọi đối tượng (bao gồm gia đình · trẻ em)",
+      "period": "15/09/2023 ~ Thường xuyên",
+      "cost": "Xem bản gốc",
+      "how": "Xem hướng dẫn tham quan trên trang web Bảo tàng Mỹ thuật tỉnh Gyeonggi"
+    },
+    "w93e1ec6f": {
+      "title": "Chương trình giáo dục · triển lãm kết nối 《Chúng ta gặp lại nhau》",
+      "summary": "Chương trình giáo dục kết nối triển lãm tại Bảo tàng Mỹ thuật tỉnh Gyeonggi (Ansan), diễn ra từ 02/12/2026 đến 27/12/2026. Xem chi tiết tham gia trên trang gốc.",
+      "org": "Bảo tàng Mỹ thuật tỉnh Gyeonggi (경기도미술관)",
+      "target": "Mọi đối tượng (bao gồm gia đình · trẻ em)",
+      "period": "02/12/2026 ~ 27/12/2026",
+      "cost": "Xem bản gốc",
+      "how": "Xem hướng dẫn tham gia trên trang web Bảo tàng Mỹ thuật tỉnh Gyeonggi"
+    },
+    "w5f0cb086": {
+      "title": "[Reading ON Gyeonggi] Trại đọc sách 'Dawon' thúc đẩy văn hóa đọc tỉnh Gyeonggi 2026",
+      "summary": "Chương trình năm nay đã kết thúc. Đây là trại đọc sách thường niên tại Thư viện thành phố Hwaseong, phụ huynh có thể tham khảo trước cho lịch trình năm sau.",
+      "org": "Thư viện Thành phố Hwaseong (화성시립도서관)",
+      "target": "Học sinh tiểu học · Công dân (xem bản gốc)",
+      "period": "Ngày đăng: 12/10/2026",
+      "cost": "Miễn phí",
+      "how": "Xem thông báo trên trang web Thư viện Thành phố Hwaseong"
+    },
+    "w3aa62e55": {
+      "title": "Thông báo tổ chức Lễ hội Thư viện Thành phố Hwaseong lần thứ 3",
+      "summary": "Lễ hội năm nay đã kết thúc. Sự kiện văn hóa đọc tiêu biểu của thành phố Hwaseong thường tổ chức vào mùa thu hằng năm; phụ huynh có thể tham khảo cho năm sau.",
+      "org": "Thư viện Thành phố Hwaseong (화성시립도서관)",
+      "target": "Học sinh tiểu học · Công dân (xem bản gốc)",
+      "period": "Ngày đăng: 07/08/2026",
+      "cost": "Miễn phí",
+      "how": "Xem thông báo trên trang web Thư viện Thành phố Hwaseong"
+    },
+    "w673df12c": {
+      "title": "Cuộc thi viết cảm nhận sách 'Cùng đọc sách công dân Đặc khu Hwaseong' năm 2026",
+      "summary": "Cuộc thi năm nay đã hết hạn nộp bài. Đây là cuộc thi viết cảm nhận sách định kỳ hằng năm của thành phố Hwaseong, phụ huynh có thể tham khảo trước cho năm sau.",
+      "org": "Thư viện Thành phố Hwaseong (화성시립도서관)",
+      "target": "Học sinh tiểu học · Công dân (xem bản gốc)",
+      "period": "Ngày đăng: 24/04/2026",
+      "cost": "Miễn phí",
+      "how": "Xem thông báo trên trang web Thư viện Thành phố Hwaseong"
+    },
+    "w94d7678b": {
+      "title": "[Biblio Battle lần thứ 6] Tuyển thí sinh vòng sơ loại giới thiệu sách hay",
+      "summary": "Vòng sơ loại năm nay đã kết thúc. Đây là cuộc thi giới thiệu sách thường niên của Thư viện Thành phố Hwaseong, phụ huynh có thể xem bản gốc để chuẩn bị cho năm sau.",
+      "org": "Thư viện Thành phố Hwaseong (화성시립도서관)",
+      "target": "Học sinh tiểu học · Công dân (xem bản gốc)",
+      "period": "Ngày đăng: 07/05/2026",
+      "cost": "Miễn phí",
+      "how": "Xem thông báo trên trang web Thư viện Thành phố Hwaseong"
+    },
+    "w8d061492": {
+      "title": "Hướng dẫn lớp học thể thao phong trào miễn phí tại Nhà thi đấu đa năng (cơ sở trọng điểm) năm 2027",
+      "summary": "Thông báo lớp học thể thao phong trào miễn phí năm 2027 do Hội Thể thao Thành phố Hwaseong hướng dẫn. Phụ huynh vui lòng xem bản gốc để kiểm tra lịch lớp và cách đăng ký.",
+      "org": "Hội Thể thao Thành phố Hwaseong (화성시체육회)",
+      "target": "Công dân · Học sinh Hwaseong (xem bản gốc)",
+      "period": "Ngày đăng: 02/11/2026",
+      "cost": "Miễn phí",
+      "how": "Xem thông báo trên trang web Hội Thể thao Thành phố Hwaseong"
+    },
+    "w65d9b220": {
+      "title": "Cuộc thi Viết văn · Vẽ truyện tranh Sáng chế dành cho học sinh Tiểu học & THCS toàn quốc lần thứ 50",
+      "summary": "Cuộc thi năm nay đã hết hạn nộp bài (08/10/2026). Đây là cuộc thi sáng chế tiêu biểu tổ chức hằng năm trên toàn quốc, phụ huynh có thể tham khảo trước cho năm sau.",
+      "org": "Cổng Giáo dục Sáng chế · Hiệp hội Xúc tiến Sáng chế Hàn Quốc (발명교육포털)",
+      "target": "Trẻ em · Học sinh tiểu học (toàn quốc)",
+      "period": "Đến 08/10/2026 (Đăng ngày 01/09/2026)",
+      "cost": "Xem bản gốc",
+      "how": "Xem thể lệ và nộp bài trên Cổng Giáo dục Sáng chế (ip-edu.net)"
+    },
+    "w15a7742c": {
+      "title": "Chương trình giáo dục 'Phòng thí nghiệm Sáng chế Trẻ em Dokdo' khóa 2",
+      "summary": "Khóa học năm nay đã kết thúc. Đây là chương trình giáo dục sáng chế dành cho học sinh tiểu học do Cổng Giáo dục Sáng chế tổ chức định kỳ; xem bản gốc để tham khảo năm sau.",
+      "org": "Cổng Giáo dục Sáng chế · Hiệp hội Xúc tiến Sáng chế Hàn Quốc (발명교육포털)",
+      "target": "Trẻ em · Học sinh tiểu học (toàn quốc)",
+      "period": "Ngày đăng: 30/09/2026",
+      "cost": "Xem bản gốc",
+      "how": "Xem thông báo trên Cổng Giáo dục Sáng chế (ip-edu.net)"
+    },
+    "w99e4bc4e": {
+      "title": "Khóa học trực tuyến miễn phí về Sở hữu trí tuệ dành cho thanh thiếu niên IP Academy 2026",
+      "summary": "Đợt đăng ký năm nay đã kết thúc. Đây là khóa học trực tuyến miễn phí về sáng chế và sở hữu trí tuệ cho học sinh toàn quốc; phụ huynh có thể tham khảo cho năm sau.",
+      "org": "Cổng Giáo dục Sáng chế · Hiệp hội Xúc tiến Sáng chế Hàn Quốc (발명교육포털)",
+      "target": "Học sinh tiểu học, THCS, THPT (toàn quốc)",
+      "period": "Ngày đăng: 20/08/2026",
+      "cost": "Miễn phí",
+      "how": "Xem hướng dẫn trên Cổng Giáo dục Sáng chế (ip-edu.net)"
+    },
+    "w8e8cc5b4": {
+      "title": "Thông báo tuyển thí sinh Giải Vô địch Sáng tạo Học sinh Hàn Quốc năm 2026",
+      "summary": "Đợt đăng ký năm nay đã kết thúc (22/04/2026). Đây là cuộc thi sáng tạo quy mô toàn quốc tổ chức hằng năm cho học sinh tiểu học, THCS và THPT; xem bản gốc để chuẩn bị cho năm sau.",
+      "org": "Cổng Giáo dục Sáng chế · Hiệp hội Xúc tiến Sáng chế Hàn Quốc (발명교육포털)",
+      "target": "Học sinh tiểu học, THCS, THPT (toàn quốc)",
+      "period": "Đến 22/04/2026 (Đăng ngày 24/02/2026)",
+      "cost": "Xem bản gốc",
+      "how": "Xem thể lệ trên Cổng Giáo dục Sáng chế (ip-edu.net)"
+    },
+    "wdfb2dcad": {
+      "title": "Hướng dẫn lịch đăng ký Vòng 2 Olympic Tin học Hàn Quốc (KOI) năm 2026",
+      "summary": "Kỳ thi năm nay đã kết thúc. Olympic Tin học Hàn Quốc có bảng Tiểu học và tổ chức hằng năm; phụ huynh có thể xem lịch trình năm nay để chuẩn bị cho năm sau.",
+      "org": "Olympic Tin học Hàn Quốc (한국정보올림피아드)",
+      "target": "Học sinh tiểu học, THCS, THPT (toàn quốc)",
+      "period": "Ngày đăng: 22/06/2026",
+      "cost": "Xem bản gốc",
+      "how": "Xem thông báo trên trang web chính thức Olympic Tin học Hàn Quốc (koi.or.kr)"
+    },
+    "w43f6b348": {
+      "title": "Hướng dẫn sử dụng & trải nghiệm hệ thống thi Vòng 1 Olympic Tin học Hàn Quốc (KOI) 2026",
+      "summary": "Kỳ thi năm nay đã kết thúc. Tài liệu hướng dẫn sử dụng hệ thống thi Vòng 1 rất hữu ích cho học sinh tiểu học muốn làm quen trước kỳ thi năm sau.",
+      "org": "Olympic Tin học Hàn Quốc (한국정보올림피아드)",
+      "target": "Học sinh tiểu học, THCS, THPT (toàn quốc)",
+      "period": "Ngày đăng: 30/04/2026",
+      "cost": "Xem bản gốc",
+      "how": "Xem hướng dẫn trên trang web chính thức Olympic Tin học Hàn Quốc (koi.or.kr)"
+    },
+    "w894fe6ce": {
+      "title": "[Gwacheon] Chuyến du hành khám phá bản thân, Naromarble",
+      "summary": "Chương trình năm nay đã kết thúc. Đây là trải nghiệm mỹ thuật gia đình dành cho học sinh lớp 1–6 tại Bảo tàng Mỹ thuật Trẻ em Quốc gia (Gwacheon); xem bản gốc để tham khảo năm sau.",
+      "org": "Bảo tàng Mỹ thuật Trẻ em · MMCA (국립현대미술관 어린이미술관)",
+      "target": "Gia đình có con học tiểu học (lớp 1–6)",
+      "period": "28/11/2026",
+      "cost": "3.000 won",
+      "how": "Đặt chỗ trực tuyến trên trang web Bảo tàng Mỹ thuật Hiện đại Quốc gia (mmca.go.kr)"
+    },
+    "wcf35836a": {
+      "title": "[Gwacheon] Gặp gỡ bảo tàng mỹ thuật qua lời bài hát",
+      "summary": "Chương trình năm nay đã kết thúc. Đây là lớp trải nghiệm miễn phí dịp nghỉ hè dành cho học sinh lớp 1–6 tại Bảo tàng Mỹ thuật Trẻ em Quốc gia (Gwacheon); tham khảo cho năm sau.",
+      "org": "Bảo tàng Mỹ thuật Trẻ em · MMCA (국립현대미술관 어린이미술관)",
+      "target": "Học sinh tiểu học (lớp 1–6)",
+      "period": "04/08/2026 ~ 06/08/2026",
+      "cost": "Miễn phí",
+      "how": "Đặt chỗ trực tuyến trên trang web Bảo tàng Mỹ thuật Hiện đại Quốc gia (mmca.go.kr)"
+    },
+    "w127f439c": {
+      "title": "[Gwacheon] Bảo tàng mỹ thuật mùa hè vẽ bằng hương thơm",
+      "summary": "Chương trình năm nay đã kết thúc. Đây là lớp trải nghiệm nghệ thuật gia đình dịp nghỉ hè tại Bảo tàng Mỹ thuật Trẻ em Quốc gia (Gwacheon); phụ huynh có thể tham khảo cho năm sau.",
+      "org": "Bảo tàng Mỹ thuật Trẻ em · MMCA (국립현대미술관 어린이미술관)",
+      "target": "Gia đình có trẻ 5–6 tuổi hoặc học sinh tiểu học (lớp 1–6)",
+      "period": "29/07/2026 ~ 31/07/2026",
+      "cost": "3.000 won",
+      "how": "Đặt chỗ trực tuyến trên trang web Bảo tàng Mỹ thuật Hiện đại Quốc gia (mmca.go.kr)"
+    },
+    "w10cb07ba": {
+      "title": "[Gwacheon] Bản đồ xúc giác bảo tàng mỹ thuật",
+      "summary": "Chương trình năm nay đã kết thúc. Đây là trải nghiệm miễn phí dành cho gia đình có học sinh tiểu học tại Bảo tàng Mỹ thuật Trẻ em Quốc gia (Gwacheon); tham khảo cho năm sau.",
+      "org": "Bảo tàng Mỹ thuật Trẻ em · MMCA (국립현대미술관 어린이미술관)",
+      "target": "Gia đình có trẻ 5–6 tuổi hoặc học sinh tiểu học (lớp 1–6)",
+      "period": "22/07/2026 ~ 05/08/2026",
+      "cost": "Miễn phí",
+      "how": "Đặt chỗ trực tuyến trên trang web Bảo tàng Mỹ thuật Hiện đại Quốc gia (mmca.go.kr)"
+    },
+    "wbb88784e": {
+      "title": "Hướng dẫn đăng ký chương trình Digital Sprout đợt 3 (kỳ nghỉ đông) năm 2026 (đến 28/02/2027)",
+      "summary": "Chương trình giáo dục SW · AI hoàn toàn miễn phí do Bộ Giáo dục và Quỹ Khoa học & Sáng tạo Hàn Quốc (Digital Sprout) tổ chức. Đang mở đăng ký đến 28/02/2027; xem tình trạng tuyển theo khu vực ở bản gốc.",
+      "org": "Digital Sprout · Quỹ Khoa học & Sáng tạo Hàn Quốc (디지털새싹)",
+      "target": "Học sinh tiểu học, THCS, THPT (toàn quốc)",
+      "period": "Đến 28/02/2027 (Đăng ngày 02/12/2026)",
+      "cost": "Miễn phí",
+      "how": "Đăng ký trực tuyến trên cổng Digital Sprout (newsac.kosac.re.kr)"
+    },
+    "w95844f3f": {
+      "title": "Cuộc thi viết bài cảm nhận Digital Sprout năm 2026 (02/11 ~ 30/12)",
+      "summary": "Cuộc thi viết bài cảm nhận miễn phí do Digital Sprout (Bộ Giáo dục · Quỹ Khoa học & Sáng tạo Hàn Quốc) tổ chức. Nhận bài đến hết 30/12/2026; học sinh tiểu học đã tham gia chương trình hãy xem cách dự thi ở bản gốc.",
+      "org": "Digital Sprout · Quỹ Khoa học & Sáng tạo Hàn Quốc (디지털새싹)",
+      "target": "Học sinh tiểu học, THCS, THPT (toàn quốc)",
+      "period": "Đến 30/12/2026 (Đăng ngày 30/10/2026)",
+      "cost": "Miễn phí",
+      "how": "Nộp bài dự thi theo hướng dẫn trên cổng Digital Sprout (newsac.kosac.re.kr)"
+    },
+    "wffc1eff5": {
+      "title": "Tuyển đội tham dự Cuộc thi giải quyết vấn đề Digital Sprout 「2026 C.O.D.E.」",
+      "summary": "Cuộc thi năm nay đã kết thúc. Đây là cuộc thi giải quyết vấn đề SW · AI miễn phí toàn quốc cho học sinh tiểu học, THCS và THPT; phụ huynh có thể tham khảo cho năm sau.",
+      "org": "Digital Sprout · Quỹ Khoa học & Sáng tạo Hàn Quốc (디지털새싹)",
+      "target": "Học sinh tiểu học, THCS, THPT (toàn quốc)",
+      "period": "Ngày đăng: 10/08/2026",
+      "cost": "Miễn phí",
+      "how": "Xem thông báo trên cổng Digital Sprout (newsac.kosac.re.kr)"
+    },
+    "w2e2560bd": {
+      "title": "Hướng dẫn đăng ký chương trình kỳ nghỉ hè Digital Sprout năm 2026",
+      "summary": "Đợt nghỉ hè năm nay đã kết thúc. Chương trình trại SW · AI miễn phí được tổ chức định kỳ mỗi kỳ nghỉ; phụ huynh có thể tham khảo cho kỳ nghỉ hè năm sau.",
+      "org": "Digital Sprout · Quỹ Khoa học & Sáng tạo Hàn Quốc (디지털새싹)",
+      "target": "Học sinh tiểu học, THCS, THPT (toàn quốc)",
+      "period": "Ngày đăng: 23/07/2026",
+      "cost": "Miễn phí",
+      "how": "Xem thông báo trên cổng Digital Sprout (newsac.kosac.re.kr)"
+    },
+    "wb1a5e25b": {
+      "title": "[Giáo dục cuối tuần nửa cuối năm 2026] Khám phá văn hóa dân gian!",
+      "summary": "Chương trình năm nay đã kết thúc. Đây là lớp giáo dục cuối tuần định kỳ dành cho gia đình có trẻ em tại Bảo tàng Trẻ em · Bảo tàng Dân gian Quốc gia; tham khảo cho năm sau.",
+      "org": "Bảo tàng Trẻ em · Bảo tàng Dân gian Quốc gia (국립민속박물관 어린이박물관)",
+      "target": "Gia đình đi cùng trẻ em",
+      "period": "01/08/2026 ~ 29/11/2026",
+      "cost": "Xem bản gốc",
+      "how": "Xem thông báo trên trang web Bảo tàng Trẻ em · Bảo tàng Dân gian Quốc gia"
+    },
+    "w08607df9": {
+      "title": "[Giáo dục kết nối triển lãm đặc biệt 2026] Sinh nhật, bữa tiệc của mọi người",
+      "summary": "Chương trình năm nay đã kết thúc. Đây là lớp trải nghiệm kỳ nghỉ đông dành cho gia đình có học sinh tiểu học tại Bảo tàng Dân gian Quốc gia; phụ huynh có thể tham khảo cho năm sau.",
+      "org": "Bảo tàng Trẻ em · Bảo tàng Dân gian Quốc gia (국립민속박물관 어린이박물관)",
+      "target": "Gia đình đi cùng học sinh tiểu học",
+      "period": "12/01/2026 ~ 30/01/2026",
+      "cost": "Xem bản gốc",
+      "how": "Xem thông báo trên trang web Bảo tàng Trẻ em · Bảo tàng Dân gian Quốc gia"
+    },
+    "w2ac8eafd": {
+      "title": "Triển lãm NJP Lounge 3. Ha Ji-min",
+      "summary": "Triển lãm miễn phí đang diễn ra tại Trung tâm Nghệ thuật Nam June Paik (Giheung-gu, Yongin), mở cửa cho mọi đối tượng từ 12/11/2026 đến 19/03/2027.",
+      "org": "Trung tâm Nghệ thuật Nam June Paik (백남준아트센터)",
+      "target": "Mọi đối tượng",
+      "period": "12/11/2026 ~ 19/03/2027",
+      "cost": "Miễn phí",
+      "how": "Tham quan tự do hoặc xem hướng dẫn trên trang web Trung tâm Nghệ thuật Nam June Paik"
+    },
+    "w65eb3833": {
+      "title": "Workshop 'Ngôi sao, lắp ghép Pixel' (Star-Pixel-Modular)",
+      "summary": "Workshop miễn phí dành cho gia đình có học sinh tiểu học tại Trung tâm Nghệ thuật Nam June Paik (Yongin), diễn ra từ 17/01/2027 đến 24/01/2027. Cần đăng ký trước qua GGC Members.",
+      "org": "Trung tâm Nghệ thuật Nam June Paik (백남준아트센터)",
+      "target": "Gia đình có học sinh tiểu học (đăng ký trước qua GGC Members)",
+      "period": "17/01/2027 ~ 24/01/2027",
+      "cost": "Miễn phí",
+      "how": "Đăng ký trước qua GGC Members trên trang web Trung tâm Nghệ thuật Nam June Paik"
+    },
+    "w7b90bcb9": {
+      "title": "Sự kiện trực tuyến 'Click-On AI' (trước đây là Online Coding Party) mùa 1 năm 2026",
+      "summary": "Đợt mùa 1 năm nay đã kết thúc. Đây là sự kiện trải nghiệm lập trình · AI trực tuyến miễn phí hằng năm do Quỹ Khoa học & Sáng tạo Hàn Quốc tổ chức; tham khảo cho mùa tiếp theo.",
+      "org": "SW Trung tâm Xã hội · Quỹ Khoa học & Sáng tạo Hàn Quốc (SW중심사회)",
+      "target": "Học sinh tiểu học, THCS, THPT · Mọi đối tượng (toàn quốc)",
+      "period": "Ngày đăng: 09/06/2026",
+      "cost": "Miễn phí",
+      "how": "Xem thông báo trên cổng SW Trung tâm Xã hội (software.kr)"
+    },
+    "w3a93d59c": {
+      "title": "Hướng dẫn đăng ký đồng loạt toàn quốc Phiếu hỗ trợ lớp học thể thao (Sports Voucher) năm 2027",
+      "summary": "Đợt đăng ký đồng loạt (09/11~27/11/2026) đã kết thúc. Đây là chương trình phiếu hỗ trợ học phí thể thao hằng năm dành cho trẻ em · thanh thiếu niên từ 5–18 tuổi đủ điều kiện; xem bản gốc để theo dõi đợt bổ sung hoặc lịch năm sau.",
+      "org": "Tập đoàn Xúc tiến Thể thao Quốc gia · Sports Voucher (스포츠강좌이용권)",
+      "target": "Học sinh tiểu học · Thanh thiếu niên (5–18 tuổi, xem điều kiện)",
+      "period": "09/11/2026 ~ 27/11/2026",
+      "cost": "Miễn phí",
+      "how": "Xem điều kiện và đăng ký trên trang web Phiếu hỗ trợ lớp học thể thao (svoucher.kspo.or.kr)"
+    },
+    "w0cc8abc1": {
+      "title": "Tuyển thí sinh Giải Định hướng trong nhà toàn quốc Gwangmyeong Speedom năm 2026",
+      "summary": "Giải năm nay đã kết thúc. Đây là giải thể thao định hướng toàn quốc dành cho học sinh và thanh thiếu niên tại Gwangmyeong (Gyeonggi); phụ huynh có thể tham khảo trước cho năm sau.",
+      "org": "Tập đoàn Xúc tiến Thể thao Quốc gia · Sports Voucher (스포츠강좌이용권)",
+      "target": "Học sinh tiểu học, THCS, THPT · Thanh thiếu niên (toàn quốc)",
+      "period": "Ngày đăng: 06/04/2026",
+      "cost": "Xem bản gốc",
+      "how": "Xem thông báo trên trang web Phiếu hỗ trợ lớp học thể thao (svoucher.kspo.or.kr)"
     }
   }
 }
