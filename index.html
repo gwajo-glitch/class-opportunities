@@ -1510,7 +1510,7 @@ const I18N = {
     weekdays: ['일', '월', '화', '수', '목', '금', '토'],
     formatDate: (dl, wd) => `${dl.m}월 ${dl.dd}일 (${wd})`,
     dateDeadline: txt => `${txt} 마감`,
-    datePastNoDl: '작년 기준 마감',
+    datePastNoDl: '지난 소식',
     untitled: '제목 없는 소식',
     srcSchool: '학교 안내',
     srcPublic: '공공기관 소식',
@@ -1662,7 +1662,7 @@ const I18N = {
     weekdays: ['CN', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7'],
     formatDate: (dl, wd) => `${dl.dd}/${dl.m} (${wd})`,
     dateDeadline: txt => `Hạn ${txt}`,
-    datePastNoDl: 'Hết hạn (năm trước)',
+    datePastNoDl: 'Tin cũ',
     untitled: 'Tin chưa có tiêu đề',
     srcSchool: 'Thông báo trường',
     srcPublic: 'Tin cơ quan công',
@@ -1814,7 +1814,7 @@ const I18N = {
     weekdays: ['Вс', 'Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб'],
     formatDate: (dl, wd) => `${dl.dd}.${String(dl.m).padStart(2, '0')} (${wd})`,
     dateDeadline: txt => `До ${txt}`,
-    datePastNoDl: 'Завершено (прошлый год)',
+    datePastNoDl: 'Архив',
     untitled: 'Без названия',
     srcSchool: 'От школы',
     srcPublic: 'Госучреждение',
@@ -2097,7 +2097,7 @@ const isFreeCost = (paid, cost) => !paid && !/무료 ?(여부|인지)/.test(cost
 
 function normalize(raw) {
   const dl = parseDate(raw.deadline);
-  const badDate = !dl && raw.deadline != null && str(raw.deadline) !== '';
+  const badDate = !dl && ((raw.deadline != null && str(raw.deadline) !== '') || /마감일 미확인|회차별 마감 확인/.test(str(raw.period)));
   const d = dl ? Math.round((dl.t - TODAY_UTC) / 86400000) : null;
   const pastFlag = raw.past === true;
   const tags = [...new Set(

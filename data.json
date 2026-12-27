@@ -2,54 +2,6 @@
   "updated": "2026-12-27",
   "items": [
     {
-      "id": "w2f8a91a7",
-      "title": "제47회 전국학생과학발명품경진대회 개최 요강",
-      "type": "대회·공모전",
-      "tags": [
-        "과학/발명"
-      ],
-      "target": "초·중·고 학생(전국)",
-      "period": "공고일 2026.1.8",
-      "deadline": "2026-01-08",
-      "cost": "원문 확인",
-      "paid": false,
-      "vendor": false,
-      "how": "국립중앙과학관 개최 요강에 따라 시·도 예선 및 접수(원문 확인)",
-      "org": "국립중앙과학관",
-      "link": "https://www.science.go.kr/mps/1074/bbs/154/moveBbsNttDetail.do?nttSn=48776",
-      "summary": "이미 마감된 안내예요. 해마다 열리는 전국 규모 초·중·고 과학발명품경진대회이니, 내년 시·도 예선과 출품 요강을 미리 참고해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-20",
-      "source": "web",
-      "source_url": "https://www.science.go.kr/mps/1074/bbs/154/moveBbsNttDetail.do?nttSn=48776",
-      "source_name": "국립중앙과학관",
-      "past": true
-    },
-    {
-      "id": "w8d61b31b",
-      "title": "제72회 전국과학전람회 개최 요강(정정 2026. 1. 9.)",
-      "type": "대회·공모전",
-      "tags": [
-        "과학/발명"
-      ],
-      "target": "초·중·고 학생(전국)",
-      "period": "공고일 2026.1.8",
-      "deadline": "2026-01-08",
-      "cost": "원문 확인",
-      "paid": false,
-      "vendor": false,
-      "how": "국립중앙과학관 개최 요강에 따라 시·도 예선 및 접수(원문 확인)",
-      "org": "국립중앙과학관",
-      "link": "https://www.science.go.kr/mps/1078/bbs/157/moveBbsNttDetail.do?nttSn=48778",
-      "summary": "이미 마감된 안내예요. 해마다 열리는 전국 규모 초·중·고 과학전람회이니, 내년 탐구 주제와 시·도 예선 요강을 미리 참고해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-20",
-      "source": "web",
-      "source_url": "https://www.science.go.kr/mps/1078/bbs/157/moveBbsNttDetail.do?nttSn=48778",
-      "source_name": "국립중앙과학관",
-      "past": true
-    },
-    {
       "id": "w8d627553",
       "title": "2026 경기도 기회기자단 (꿈나무기자단)",
       "type": "체험·캠프",
@@ -120,31 +72,6 @@
       "source": "web",
       "source_url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=104108",
       "source_name": "위비티",
-      "past": true
-    },
-    {
-      "id": "w7821a950",
-      "title": "파주북소리책방 '곤충 찜질방' 워크숍 안내",
-      "type": "체험·캠프",
-      "tags": [
-        "글쓰기/독서",
-        "공연/전시"
-      ],
-      "target": "어린이·초등학생·가족(누구나 참여 가능, 원문 확인)",
-      "period": "등록일 2026.1.26",
-      "deadline": "2026-01-26",
-      "cost": "원문 확인",
-      "paid": false,
-      "vendor": false,
-      "how": "출판도시문화재단 누리집 공지 확인(원문 확인)",
-      "org": "출판도시문화재단",
-      "link": "https://www.pajubookcity.org/notice/view/653",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-27",
-      "source": "web",
-      "source_url": "https://www.pajubookcity.org/notice/view/653",
-      "source_name": "출판도시문화재단",
       "past": true
     },
     {
@@ -243,31 +170,6 @@
       "source": "web",
       "source_url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=104494",
       "source_name": "위비티",
-      "past": true
-    },
-    {
-      "id": "w4290ffc8",
-      "title": "2026년 봄학기 교육프로그램 안내",
-      "type": "체험·캠프",
-      "tags": [
-        "과학/발명",
-        "체험/캠프"
-      ],
-      "target": "어린이·초등(원문 확인)",
-      "period": "등록일 2026.2.24",
-      "deadline": "2026-02-24",
-      "cost": "원문 확인",
-      "paid": false,
-      "vendor": false,
-      "how": "인천어린이과학관 누리집 온라인 예약(원문 확인)",
-      "org": "인천어린이과학관",
-      "link": "https://www.insiseol.or.kr/culture/icsmuseum/bbs/bbsMsgDetail.do?msg_seq=39&bcd=ics_edu",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-27",
-      "source": "web",
-      "source_url": "https://www.insiseol.or.kr/culture/icsmuseum/bbs/bbsMsgDetail.do?msg_seq=39&bcd=ics_edu",
-      "source_name": "인천어린이과학관",
       "past": true
     },
     {
@@ -415,31 +317,6 @@
       "source": "web",
       "source_url": "https://sscampus.ggcf.kr/exhibitions/171",
       "source_name": "경기상상캠퍼스",
-      "past": true
-    },
-    {
-      "id": "w7d7a0dd7",
-      "title": "[행사] DMZ세계문학페스타 2026",
-      "type": "체험·캠프",
-      "tags": [
-        "글쓰기/독서",
-        "공연/전시"
-      ],
-      "target": "어린이·초등학생·가족(누구나 참여 가능, 원문 확인)",
-      "period": "등록일 2026.3.19",
-      "deadline": "2026-03-19",
-      "cost": "원문 확인",
-      "paid": false,
-      "vendor": false,
-      "how": "출판도시문화재단 누리집 공지 확인(원문 확인)",
-      "org": "출판도시문화재단",
-      "link": "https://www.pajubookcity.org/notice/view/662",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-27",
-      "source": "web",
-      "source_url": "https://www.pajubookcity.org/notice/view/662",
-      "source_name": "출판도시문화재단",
       "past": true
     },
     {
@@ -636,30 +513,6 @@
       "past": true
     },
     {
-      "id": "w0cc8abc1",
-      "title": "2026 광명스피돔 인도어 오리엔티어링 전국대회 참가자 모집 안내",
-      "type": "대회·공모전",
-      "tags": [
-        "체육"
-      ],
-      "target": "초·중·고·유·청소년(전국, 원문 확인)",
-      "period": "등록일 2026.4.6",
-      "deadline": "2026-04-06",
-      "cost": "원문 확인",
-      "paid": false,
-      "vendor": false,
-      "how": "스포츠강좌이용권 누리집 온라인 신청 또는 관할 행정복지센터 방문(원문 확인)",
-      "org": "국민체육진흥공단 스포츠강좌이용권",
-      "link": "https://svoucher.kspo.or.kr/svoucher/bbs/B0000051/view.do?nttId=63943&menuNo=20&topMenuNo=5",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-26",
-      "source": "web",
-      "source_url": "https://svoucher.kspo.or.kr/svoucher/bbs/B0000051/view.do?nttId=63943&menuNo=20&topMenuNo=5",
-      "source_name": "스포츠강좌이용권",
-      "past": true
-    },
-    {
       "id": "w728e28fc",
       "title": "제39회 대한민국학생발명전시회 (2026)",
       "type": "대회·공모전",
@@ -804,30 +657,6 @@
       "past": true
     },
     {
-      "id": "w673df12c",
-      "title": "2026년 화성특례시민 함께 읽는 책 독서감상문 공모전 공고",
-      "type": "대회·공모전",
-      "tags": [
-        "글쓰기/독서"
-      ],
-      "target": "초등·시민(원문 확인)",
-      "period": "등록일 2026.4.24",
-      "deadline": "2026-04-24",
-      "cost": "무료",
-      "paid": false,
-      "vendor": false,
-      "how": "화성시립도서관 누리집 공지 확인(원문 확인)",
-      "org": "화성시립도서관(화성)",
-      "link": "https://www.hscitylib.or.kr/intro/bbs/20001/bbsPostDetail.do?postIdx=55446",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-26",
-      "source": "web",
-      "source_url": "https://www.hscitylib.or.kr/intro/bbs/20001/bbsPostDetail.do?postIdx=55446",
-      "source_name": "화성시립도서관",
-      "past": true
-    },
-    {
       "id": "w729ef730",
       "title": "제13회 이응노미술대회 어린이 그림 공모전",
       "type": "대회·공모전",
@@ -873,31 +702,6 @@
       "source": "web",
       "source_url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=105210",
       "source_name": "위비티",
-      "past": true
-    },
-    {
-      "id": "w43f6b348",
-      "title": "2026년도 한국정보올림피아드 1차 대회 시스템 사용 가이드 공개 및 대회 시스템 체험 안내",
-      "type": "대회·공모전",
-      "tags": [
-        "체험/캠프",
-        "코딩/SW"
-      ],
-      "target": "초등·중·고등학생(전국)",
-      "period": "등록일 2026.4.30",
-      "deadline": "2026-04-30",
-      "cost": "원문 확인",
-      "paid": false,
-      "vendor": false,
-      "how": "한국정보올림피아드 누리집 온라인 접수(원문 확인)",
-      "org": "한국정보올림피아드",
-      "link": "https://koi.or.kr/notice/2026/04/30/koi-2026-contest1-contest-system.html",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-26",
-      "source": "web",
-      "source_url": "https://koi.or.kr/notice/2026/04/30/koi-2026-contest1-contest-system.html",
-      "source_name": "한국정보올림피아드",
       "past": true
     },
     {
@@ -1018,30 +822,6 @@
       "source": "web",
       "source_url": "https://koi.or.kr/koi/2026/1/contestant-guide/",
       "source_name": "KOI 공식",
-      "past": true
-    },
-    {
-      "id": "w94d7678b",
-      "title": "[제6회 비블리오 배틀] 예선 참가자 모집_세상을 보는 눈을 키워주는 책을 소개시켜주세요!",
-      "type": "대회·공모전",
-      "tags": [
-        "글쓰기/독서"
-      ],
-      "target": "초등·시민(원문 확인)",
-      "period": "등록일 2026.5.7",
-      "deadline": "2026-05-07",
-      "cost": "무료",
-      "paid": false,
-      "vendor": false,
-      "how": "화성시립도서관 누리집 공지 확인(원문 확인)",
-      "org": "화성시립도서관",
-      "link": "https://www.hscitylib.or.kr/intro/bbs/20001/bbsPostDetail.do?postIdx=56004",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-26",
-      "source": "web",
-      "source_url": "https://www.hscitylib.or.kr/intro/bbs/20001/bbsPostDetail.do?postIdx=56004",
-      "source_name": "화성시립도서관",
       "past": true
     },
     {
@@ -1287,30 +1067,6 @@
       "past": true
     },
     {
-      "id": "wae9cc626",
-      "title": "2026년 경기도청소년과학탐구대회 예선 문항(초등학교, 중학교, 고등학교 문항이 각각 다릅니다.)",
-      "type": "대회·공모전",
-      "tags": [
-        "과학/발명"
-      ],
-      "target": "초등학생(경기도)",
-      "period": "등록일 2026.5.28",
-      "deadline": "2026-05-28",
-      "cost": "무료",
-      "paid": false,
-      "vendor": false,
-      "how": "경기도교육청미래과학교육원 공지 및 소속 학교 안내 확인(원문 확인)",
-      "org": "경기도교육청미래과학교육원(융합과학교육부)",
-      "link": "https://www.gise.kr/gise/na/ntt/selectNttInfo.do?mi=10738&bbsId=6142&nttSn=1200388",
-      "summary": "이미 마감된 안내예요. 2026년 경기도청소년과학탐구대회 초등 예선 문항 자료가 올라와 있어 내년 대회를 준비하는 학생에게 유용한 참고 자료예요.",
-      "pdfs": [],
-      "added": "2026-12-20",
-      "source": "web",
-      "source_url": "https://www.gise.kr/gise/na/ntt/selectNttInfo.do?mi=10738&bbsId=6142&nttSn=1200388",
-      "source_name": "경기도교육청미래과학교육원",
-      "past": true
-    },
-    {
       "id": "w3b96be1d",
       "title": "제12회 대한민국민화대전 학생부",
       "type": "대회·공모전",
@@ -1452,31 +1208,6 @@
       "source": "web",
       "source_url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=107500",
       "source_name": "위비티",
-      "past": true
-    },
-    {
-      "id": "w7b90bcb9",
-      "title": "한국과학창의재단, 2026 클릭온 AI(구 온라인 코딩파티) 시즌1 개최",
-      "type": "체험·캠프",
-      "tags": [
-        "과학/발명",
-        "코딩/SW"
-      ],
-      "target": "초·중·고등학생·누구나(전국)",
-      "period": "등록일 2026.6.9",
-      "deadline": "2026-06-09",
-      "cost": "무료",
-      "paid": false,
-      "vendor": false,
-      "how": "SW중심사회 포털 온라인 참여(원문 확인)",
-      "org": "SW중심사회(한국과학창의재단)",
-      "link": "https://www.software.kr/home/kor/board.do?menuPos=1&act=detail&idx=145244",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-26",
-      "source": "web",
-      "source_url": "https://www.software.kr/home/kor/board.do?menuPos=1&act=detail&idx=145244",
-      "source_name": "SW중심사회",
       "past": true
     },
     {
@@ -1626,78 +1357,6 @@
       "past": true
     },
     {
-      "id": "wdfb2dcad",
-      "title": "2026년도 한국정보올림피아드 2차 대회 접수 일정 안내",
-      "type": "대회·공모전",
-      "tags": [
-        "코딩/SW"
-      ],
-      "target": "초등·중·고등학생(전국)",
-      "period": "등록일 2026.6.22",
-      "deadline": "2026-06-22",
-      "cost": "원문 확인",
-      "paid": false,
-      "vendor": false,
-      "how": "한국정보올림피아드 누리집 온라인 접수(원문 확인)",
-      "org": "한국정보올림피아드",
-      "link": "https://koi.or.kr/notice/2026/06/22/koi-2026-contest2-reception.html",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-26",
-      "source": "web",
-      "source_url": "https://koi.or.kr/notice/2026/06/22/koi-2026-contest2-reception.html",
-      "source_name": "한국정보올림피아드",
-      "past": true
-    },
-    {
-      "id": "wddaa603f",
-      "title": "※ 한국코드페어 전체 일정 공지",
-      "type": "대회·공모전",
-      "tags": [
-        "코딩/SW"
-      ],
-      "target": "초·중·고(전국, 원문 확인)",
-      "period": "등록일 2026.6.24",
-      "deadline": "2026-06-24",
-      "cost": "원문 확인",
-      "paid": false,
-      "vendor": false,
-      "how": "한국코드페어 누리집 온라인 신청(원문 확인)",
-      "org": "한국코드페어",
-      "link": "https://kcf.or.kr/84/?idx=171991931&bmode=view",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-27",
-      "source": "web",
-      "source_url": "https://kcf.or.kr/84/?idx=171991931&bmode=view",
-      "source_name": "한국코드페어",
-      "past": true
-    },
-    {
-      "id": "w574e378c",
-      "title": "[SW공부방] 프로그램 및 접수 및 운영 안내",
-      "type": "체험·캠프",
-      "tags": [
-        "코딩/SW"
-      ],
-      "target": "초·중·고(전국, 원문 확인)",
-      "period": "등록일 2026.6.25",
-      "deadline": "2026-06-25",
-      "cost": "원문 확인",
-      "paid": false,
-      "vendor": false,
-      "how": "한국코드페어 누리집 온라인 신청(원문 확인)",
-      "org": "한국코드페어",
-      "link": "https://kcf.or.kr/84/?idx=172000848&bmode=view",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-27",
-      "source": "web",
-      "source_url": "https://kcf.or.kr/84/?idx=172000848&bmode=view",
-      "source_name": "한국코드페어",
-      "past": true
-    },
-    {
       "id": "wcf7ce9b0",
       "title": "2026년 그린(Green)나래 캠프 (국립평창청소년수련원)",
       "type": "체험·캠프",
@@ -1719,31 +1378,6 @@
       "source": "web",
       "source_url": "https://booking.kywa.or.kr/reservation/campReservationList.do?center=all",
       "source_name": "KYWA 통합예약",
-      "past": true
-    },
-    {
-      "id": "w54ed8e33",
-      "title": "2026년 여름방학 교육프로그램 안내",
-      "type": "체험·캠프",
-      "tags": [
-        "과학/발명",
-        "체험/캠프"
-      ],
-      "target": "어린이·초등(원문 확인)",
-      "period": "등록일 2026.6.26",
-      "deadline": "2026-06-26",
-      "cost": "원문 확인",
-      "paid": false,
-      "vendor": false,
-      "how": "인천어린이과학관 누리집 온라인 예약(원문 확인)",
-      "org": "인천어린이과학관",
-      "link": "https://www.insiseol.or.kr/culture/icsmuseum/bbs/bbsMsgDetail.do?msg_seq=40&bcd=ics_edu",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-27",
-      "source": "web",
-      "source_url": "https://www.insiseol.or.kr/culture/icsmuseum/bbs/bbsMsgDetail.do?msg_seq=40&bcd=ics_edu",
-      "source_name": "인천어린이과학관",
       "past": true
     },
     {
@@ -1869,31 +1503,6 @@
       "past": true
     },
     {
-      "id": "w32051d97",
-      "title": "2026년 여름방학 가족생태교실 (일일체험 프로그램) 안내",
-      "type": "체험·캠프",
-      "tags": [
-        "체험/캠프",
-        "과학/발명"
-      ],
-      "target": "어린이·초등(원문 확인)",
-      "period": "등록일 2026.7.10",
-      "deadline": "2026-07-10",
-      "cost": "원문 확인",
-      "paid": false,
-      "vendor": false,
-      "how": "인천어린이과학관 누리집 온라인 예약(원문 확인)",
-      "org": "인천어린이과학관",
-      "link": "https://www.insiseol.or.kr/culture/icsmuseum/bbs/bbsMsgDetail.do?msg_seq=41&bcd=ics_edu",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-27",
-      "source": "web",
-      "source_url": "https://www.insiseol.or.kr/culture/icsmuseum/bbs/bbsMsgDetail.do?msg_seq=41&bcd=ics_edu",
-      "source_name": "인천어린이과학관",
-      "past": true
-    },
-    {
       "id": "w4c56c041",
       "title": "2026 토양·지하수 어린이 여름캠프 (온라인·현장)",
       "type": "체험·캠프",
@@ -1916,30 +1525,6 @@
       "source": "web",
       "source_url": "https://biz.heraldcorp.com/article/10790819",
       "source_name": "헤럴드경제",
-      "past": true
-    },
-    {
-      "id": "w4cf0b711",
-      "title": "[SW공모전] 2차 온라인 예선심사 참가접수 및 유의사항 안내",
-      "type": "대회·공모전",
-      "tags": [
-        "코딩/SW"
-      ],
-      "target": "초·중·고(전국, 원문 확인)",
-      "period": "등록일 2026.7.10",
-      "deadline": "2026-07-10",
-      "cost": "원문 확인",
-      "paid": false,
-      "vendor": false,
-      "how": "한국코드페어 누리집 온라인 신청(원문 확인)",
-      "org": "한국코드페어",
-      "link": "https://kcf.or.kr/84/?idx=172341483&bmode=view",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-27",
-      "source": "web",
-      "source_url": "https://kcf.or.kr/84/?idx=172341483&bmode=view",
-      "source_name": "한국코드페어",
       "past": true
     },
     {
@@ -2015,6 +1600,30 @@
       "past": true
     },
     {
+      "id": "wdfb2dcad",
+      "title": "2026년도 한국정보올림피아드 2차 대회 접수 일정 안내",
+      "type": "대회·공모전",
+      "tags": [
+        "코딩/SW"
+      ],
+      "target": "초등·중·고등학생(전국)",
+      "period": "게시일 2026-06-22 · 접수 마감 2026-07-12 23:59",
+      "deadline": "2026-07-12",
+      "cost": "원문 확인",
+      "paid": false,
+      "vendor": false,
+      "how": "한국정보올림피아드 누리집 온라인 접수(원문 확인)",
+      "org": "한국정보올림피아드",
+      "link": "https://koi.or.kr/notice/2026/06/22/koi-2026-contest2-reception.html",
+      "summary": "지난 안내입니다. 당시 일정과 참여 조건은 원문에서 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-26",
+      "source": "web",
+      "source_url": "https://koi.or.kr/notice/2026/06/22/koi-2026-contest2-reception.html",
+      "source_name": "한국정보올림피아드",
+      "past": true
+    },
+    {
       "id": "wfa30d0e8",
       "title": "2026년 국가통계포털(KOSIS) 활용 영상 공모전",
       "type": "대회·공모전",
@@ -2037,6 +1646,30 @@
       "source": "web",
       "source_url": "https://kosis.kr/contest/index.do",
       "source_name": "KOSIS 공모전",
+      "past": true
+    },
+    {
+      "id": "w94d7678b",
+      "title": "[제6회 비블리오 배틀] 예선 참가자 모집_세상을 보는 눈을 키워주는 책을 소개시켜주세요!",
+      "type": "대회·공모전",
+      "tags": [
+        "글쓰기/독서"
+      ],
+      "target": "초등·시민(원문 확인)",
+      "period": "게시일 2026-05-07 · 접수 마감 2026-07-13",
+      "deadline": "2026-07-13",
+      "cost": "무료",
+      "paid": false,
+      "vendor": false,
+      "how": "화성시립도서관 누리집 공지 확인(원문 확인)",
+      "org": "화성시립도서관",
+      "link": "https://www.hscitylib.or.kr/intro/bbs/20001/bbsPostDetail.do?postIdx=56004",
+      "summary": "지난 안내입니다. 당시 일정과 참여 조건은 원문에서 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-26",
+      "source": "web",
+      "source_url": "https://www.hscitylib.or.kr/intro/bbs/20001/bbsPostDetail.do?postIdx=56004",
+      "source_name": "화성시립도서관",
       "past": true
     },
     {
@@ -2233,31 +1866,6 @@
       "past": true
     },
     {
-      "id": "w2e2560bd",
-      "title": "2026년 디지털새싹 여름방학 프로그램 신청 안내(신규)",
-      "type": "체험·캠프",
-      "tags": [
-        "코딩/SW",
-        "체험/캠프"
-      ],
-      "target": "초·중·고등학생(전국)",
-      "period": "등록일 2026.7.23",
-      "deadline": "2026-07-23",
-      "cost": "무료",
-      "paid": false,
-      "vendor": false,
-      "how": "디지털새싹 누리집 온라인 신청(원문 확인)",
-      "org": "디지털새싹(한국과학창의재단)",
-      "link": "https://newsac.kosac.re.kr/public/boards/1089/posts/61979",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-26",
-      "source": "web",
-      "source_url": "https://newsac.kosac.re.kr/public/boards/1089/posts/61979",
-      "source_name": "디지털새싹",
-      "past": true
-    },
-    {
       "id": "w178b7d6a",
       "title": "[국가기술표준원] 2026 어린이 제품안전 그림 공모전",
       "type": "대회·공모전",
@@ -2403,30 +2011,6 @@
       "past": true
     },
     {
-      "id": "wcc38988c",
-      "title": "[SW공부방] VOD 학습 과정 안내",
-      "type": "체험·캠프",
-      "tags": [
-        "코딩/SW"
-      ],
-      "target": "초·중·고(전국, 원문 확인)",
-      "period": "등록일 2026.8.3",
-      "deadline": "2026-08-03",
-      "cost": "원문 확인",
-      "paid": false,
-      "vendor": false,
-      "how": "한국코드페어 누리집 온라인 신청(원문 확인)",
-      "org": "한국코드페어",
-      "link": "https://kcf.or.kr/84/?idx=172848814&bmode=view",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-27",
-      "source": "web",
-      "source_url": "https://kcf.or.kr/84/?idx=172848814&bmode=view",
-      "source_name": "한국코드페어",
-      "past": true
-    },
-    {
       "id": "w10cb07ba",
       "title": "[과천] 촉촉! 미술관 촉감 지도",
       "type": "체험·캠프",
@@ -2499,31 +2083,6 @@
       "source": "web",
       "source_url": "https://www.mmca.go.kr/educations/educationsDetail.do?eduId=202606300001017",
       "source_name": "국립현대미술관 어린이미술관",
-      "past": true
-    },
-    {
-      "id": "w3aa62e55",
-      "title": "★★★ 제3회 화성시 도서관 축제 개최 알림 ★★★",
-      "type": "체험·캠프",
-      "tags": [
-        "글쓰기/독서",
-        "공연/전시"
-      ],
-      "target": "초등·시민(원문 확인)",
-      "period": "등록일 2026.8.7",
-      "deadline": "2026-08-07",
-      "cost": "무료",
-      "paid": false,
-      "vendor": false,
-      "how": "화성시립도서관 누리집 공지 확인(원문 확인)",
-      "org": "화성시립도서관",
-      "link": "https://www.hscitylib.or.kr/intro/bbs/20001/bbsPostDetail.do?postIdx=58941",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-26",
-      "source": "web",
-      "source_url": "https://www.hscitylib.or.kr/intro/bbs/20001/bbsPostDetail.do?postIdx=58941",
-      "source_name": "화성시립도서관",
       "past": true
     },
     {
@@ -2671,30 +2230,6 @@
       "past": true
     },
     {
-      "id": "wffc1eff5",
-      "title": "2026 디지털새싹 문제해결 경진대회 「2026 C.O.D.E.」 참가팀 모집",
-      "type": "대회·공모전",
-      "tags": [
-        "코딩/SW"
-      ],
-      "target": "초·중·고등학생(전국)",
-      "period": "등록일 2026.8.10",
-      "deadline": "2026-08-10",
-      "cost": "무료",
-      "paid": false,
-      "vendor": false,
-      "how": "디지털새싹 누리집 온라인 신청(원문 확인)",
-      "org": "디지털새싹(한국과학창의재단)",
-      "link": "https://newsac.kosac.re.kr/public/boards/1089/posts/62023",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-26",
-      "source": "web",
-      "source_url": "https://newsac.kosac.re.kr/public/boards/1089/posts/62023",
-      "source_name": "디지털새싹",
-      "past": true
-    },
-    {
       "id": "w8ecbb0ed",
       "title": "2026 화성 퓨처캠프 (AI·로봇 2박3일)",
       "type": "체험·캠프",
@@ -2716,30 +2251,6 @@
       "source": "web",
       "source_url": "https://goldentimes.kr/1184993",
       "source_name": "골든타임즈",
-      "past": true
-    },
-    {
-      "id": "w109ad1f3",
-      "title": "2026년 경기도청소년과학탐구대회 본선 운영 안내",
-      "type": "대회·공모전",
-      "tags": [
-        "과학/발명"
-      ],
-      "target": "초·중·고 학생(경기도)",
-      "period": "등록일 2026.8.14",
-      "deadline": "2026-08-14",
-      "cost": "무료",
-      "paid": false,
-      "vendor": false,
-      "how": "경기도교육청미래과학교육원 공지 및 소속 학교 안내 확인(원문 확인)",
-      "org": "경기도교육청미래과학교육원(융합과학교육부)",
-      "link": "https://www.gise.kr/gise/na/ntt/selectNttInfo.do?mi=10738&bbsId=6142&nttSn=1200478",
-      "summary": "이미 마감된 안내예요. 경기도교육청미래과학교육원에서 해마다 여는 대표 과학탐구대회이니, 내년 대회를 미리 준비할 때 올해 본선 운영 방식을 원문에서 참고해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-20",
-      "source": "web",
-      "source_url": "https://www.gise.kr/gise/na/ntt/selectNttInfo.do?mi=10738&bbsId=6142&nttSn=1200478",
-      "source_name": "경기도교육청미래과학교육원",
       "past": true
     },
     {
@@ -2765,31 +2276,6 @@
       "source": "web",
       "source_url": "https://www.science.go.kr/mps/1093/bbs/163/moveBbsNttDetail.do?nttSn=49116",
       "source_name": "국립중앙과학관",
-      "past": true
-    },
-    {
-      "id": "w42097151",
-      "title": "2026 한국만화박물관 기획전시 연계 투어 프로그램 참여자 모집",
-      "type": "체험·캠프",
-      "tags": [
-        "공연/전시",
-        "체험/캠프"
-      ],
-      "target": "초등학생·청소년·가족(원문 확인)",
-      "period": "등록일 2026.8.14",
-      "deadline": "2026-08-14",
-      "cost": "원문 확인",
-      "paid": false,
-      "vendor": false,
-      "how": "한국만화영상진흥원 누리집 공지 확인 후 온라인 접수(원문 확인)",
-      "org": "한국만화영상진흥원",
-      "link": "https://www.komacon.kr/b_sys/index.asp?b_mode=view&b_code=4&b_sq=30633&s_cate=1",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-27",
-      "source": "web",
-      "source_url": "https://www.komacon.kr/b_sys/index.asp?b_mode=view&b_code=4&b_sq=30633&s_cate=1",
-      "source_name": "한국만화영상진흥원",
       "past": true
     },
     {
@@ -2962,54 +2448,6 @@
       "past": true
     },
     {
-      "id": "w0d10225e",
-      "title": "AI혁신학교 기초교육 - 우리가족 AI 첫걸음 교육생 모집",
-      "type": "체험·캠프",
-      "tags": [
-        "코딩/SW"
-      ],
-      "target": "화성시 초등학생·어린이·청소년·가족(원문 확인)",
-      "period": "등록일 2026.8.19",
-      "deadline": "2026-08-19",
-      "cost": "원문 확인",
-      "paid": false,
-      "vendor": false,
-      "how": "화성아이사랑키움 공지 원문 안내에 따라 신청",
-      "org": "화성특례시 화성아이사랑키움",
-      "link": "https://hsikium.hscity.go.kr/board/board_view.jsp?private_code=N260819195557b1e73ac4-6d1e-4339-8cfc-4bdfcf55fca5",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-27",
-      "source": "web",
-      "source_url": "https://hsikium.hscity.go.kr/board/board_view.jsp?private_code=N260819195557b1e73ac4-6d1e-4339-8cfc-4bdfcf55fca5",
-      "source_name": "화성아이사랑키움",
-      "past": true
-    },
-    {
-      "id": "w312b0a1f",
-      "title": "2026 경기도 유소년 기초종목 생활체육 체조 대회",
-      "type": "대회·공모전",
-      "tags": [
-        "체육"
-      ],
-      "target": "유소년·초등학생(경기도)",
-      "period": "접수마감 (등록 2026.8.19)",
-      "deadline": "2026-08-19",
-      "cost": "원문 확인",
-      "paid": false,
-      "vendor": false,
-      "how": "경기유소년생활체육대회 누리집 참가 신청(원문 확인)",
-      "org": "경기유소년생활체육대회",
-      "link": "https://www.ggyouthsports.or.kr/bbs/board.php?bo_table=cp_list&wr_id=11",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-26",
-      "source": "web",
-      "source_url": "https://www.ggyouthsports.or.kr/bbs/board.php?bo_table=cp_list&wr_id=11",
-      "source_name": "경기유소년생활체육대회",
-      "past": true
-    },
-    {
       "id": "w15b5bb42",
       "title": "2026 본도시락 어린이 그림 공모전",
       "type": "대회·공모전",
@@ -3031,30 +2469,6 @@
       "source": "web",
       "source_url": "https://www.wevity.com/?c=find&s=1&gub=2&cidx=31&gbn=view&ix=109854",
       "source_name": "위비티",
-      "past": true
-    },
-    {
-      "id": "w99e4bc4e",
-      "title": "2026년 IP아카데미 청소년 대상 무료 지식재산 온라인 교육 과정 안내",
-      "type": "체험·캠프",
-      "tags": [
-        "과학/발명"
-      ],
-      "target": "초·중·고등학생(전국)",
-      "period": "등록일 2026.8.20",
-      "deadline": "2026-08-20",
-      "cost": "무료",
-      "paid": false,
-      "vendor": false,
-      "how": "발명교육포털 누리집 안내 확인(원문 확인)",
-      "org": "발명교육포털(한국발명진흥회)",
-      "link": "https://www.ip-edu.net/home/kor/board.do?menuPos=135&act=detail&idx=61140",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-26",
-      "source": "web",
-      "source_url": "https://www.ip-edu.net/home/kor/board.do?menuPos=135&act=detail&idx=61140",
-      "source_name": "발명교육포털",
       "past": true
     },
     {
@@ -3275,30 +2689,6 @@
       "source": "web",
       "source_url": "https://www.wevity.com/?c=find&s=1&gub=2&cidx=31&gbn=view&ix=110338",
       "source_name": "위비티",
-      "past": true
-    },
-    {
-      "id": "wda0196d1",
-      "title": "제10대 화성시 어린이,청소년 의회 의원 모집",
-      "type": "체험·캠프",
-      "tags": [
-        "체험/캠프"
-      ],
-      "target": "화성시 초등학생·어린이·청소년·가족(원문 확인)",
-      "period": "등록일 2026.8.28",
-      "deadline": "2026-08-28",
-      "cost": "원문 확인",
-      "paid": false,
-      "vendor": false,
-      "how": "화성아이사랑키움 공지 원문 안내에 따라 신청",
-      "org": "화성특례시 화성아이사랑키움",
-      "link": "https://hsikium.hscity.go.kr/board/board_view.jsp?private_code=N2608281744433900b190-7ea8-42fe-8242-6a25294e786a",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-27",
-      "source": "web",
-      "source_url": "https://hsikium.hscity.go.kr/board/board_view.jsp?private_code=N2608281744433900b190-7ea8-42fe-8242-6a25294e786a",
-      "source_name": "화성아이사랑키움",
       "past": true
     },
     {
@@ -3593,29 +2983,27 @@
       "past": true
     },
     {
-      "id": "w0f313fe9",
-      "title": "[특별기획전] 2026년서울시립과학관 전시 '지구의 맥박 : EARTH'S PULSE' 연장 운영 안내",
-      "type": "체험·캠프",
+      "id": "wffc1eff5",
+      "title": "2026 디지털새싹 문제해결 경진대회 「2026 C.O.D.E.」 참가팀 모집",
+      "type": "대회·공모전",
       "tags": [
-        "과학/발명",
-        "공연/전시",
-        "체험/캠프"
+        "코딩/SW"
       ],
-      "target": "어린이·청소년·가족(원문 확인)",
-      "period": "등록일 2026.9.6",
-      "deadline": "2026-09-06",
-      "cost": "원문 확인",
+      "target": "초·중·고등학생(전국)",
+      "period": "게시일 2026-08-10 · 접수 마감 2026-09-07 23:59",
+      "deadline": "2026-09-07",
+      "cost": "무료",
       "paid": false,
       "vendor": false,
-      "how": "서울시립과학관 누리집 안내 참고 및 예약(원문 확인)",
-      "org": "서울시립과학관",
-      "link": "https://science.seoul.go.kr/board/normal/read?menuId=21&bbsId=1&searchSeq=3289&searchBbsCd=normal",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
+      "how": "디지털새싹 누리집 온라인 신청(원문 확인)",
+      "org": "디지털새싹(한국과학창의재단)",
+      "link": "https://newsac.kosac.re.kr/public/boards/1089/posts/62023",
+      "summary": "지난 안내입니다. 당시 일정과 참여 조건은 원문에서 확인해 주세요.",
       "pdfs": [],
-      "added": "2026-12-27",
+      "added": "2026-12-26",
       "source": "web",
-      "source_url": "https://science.seoul.go.kr/board/normal/read?menuId=21&bbsId=1&searchSeq=3289&searchBbsCd=normal",
-      "source_name": "서울시립과학관",
+      "source_url": "https://newsac.kosac.re.kr/public/boards/1089/posts/62023",
+      "source_name": "디지털새싹",
       "past": true
     },
     {
@@ -3789,32 +3177,6 @@
       "past": true
     },
     {
-      "id": "wc9d77c88",
-      "title": "화성시어린이문화센터 어린이 시그림 이벤트",
-      "type": "대회·공모전",
-      "tags": [
-        "예술",
-        "글쓰기/독서",
-        "체험/캠프"
-      ],
-      "target": "화성시 초등학생·어린이·청소년·가족(원문 확인)",
-      "period": "등록일 2026.9.16",
-      "deadline": "2026-09-16",
-      "cost": "원문 확인",
-      "paid": false,
-      "vendor": false,
-      "how": "화성아이사랑키움 공지 원문 안내에 따라 신청",
-      "org": "화성특례시 화성아이사랑키움",
-      "link": "https://hsikium.hscity.go.kr/board/board_view.jsp?private_code=N2609161602426b81d314-af55-43e9-a228-b5c84c6a2fc9",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-27",
-      "source": "web",
-      "source_url": "https://hsikium.hscity.go.kr/board/board_view.jsp?private_code=N2609161602426b81d314-af55-43e9-a228-b5c84c6a2fc9",
-      "source_name": "화성아이사랑키움",
-      "past": true
-    },
-    {
       "id": "wbbc337f6",
       "title": "2026 AAF 제8회 2026 알파아트페스티벌",
       "type": "대회·공모전",
@@ -3984,31 +3346,6 @@
       "past": true
     },
     {
-      "id": "wf0f66e74",
-      "title": "2026 한국만화박물관 기획전시 연계 체험 교육 프로그램 참여자 모집",
-      "type": "체험·캠프",
-      "tags": [
-        "공연/전시",
-        "체험/캠프"
-      ],
-      "target": "초등학생·청소년·가족(원문 확인)",
-      "period": "등록일 2026.9.23",
-      "deadline": "2026-09-23",
-      "cost": "원문 확인",
-      "paid": false,
-      "vendor": false,
-      "how": "한국만화영상진흥원 누리집 공지 확인 후 온라인 접수(원문 확인)",
-      "org": "한국만화영상진흥원",
-      "link": "https://www.komacon.kr/b_sys/index.asp?b_mode=view&b_code=4&b_sq=30753&s_cate=1",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-27",
-      "source": "web",
-      "source_url": "https://www.komacon.kr/b_sys/index.asp?b_mode=view&b_code=4&b_sq=30753&s_cate=1",
-      "source_name": "한국만화영상진흥원",
-      "past": true
-    },
-    {
       "id": "w994ce25e",
       "title": "제23회 사상강변축제 강변 주니어 트롯 참가자 모집",
       "type": "대회·공모전",
@@ -4054,6 +3391,32 @@
       "source": "web",
       "source_url": "https://ngcm.ggcf.kr/edus/248",
       "source_name": "경기북부어린이박물관",
+      "past": true
+    },
+    {
+      "id": "w0f313fe9",
+      "title": "[특별기획전] 2026년서울시립과학관 전시 '지구의 맥박 : EARTH'S PULSE' 연장 운영 안내",
+      "type": "체험·캠프",
+      "tags": [
+        "과학/발명",
+        "공연/전시",
+        "체험/캠프"
+      ],
+      "target": "어린이·청소년·가족(원문 확인)",
+      "period": "게시일 2026-09-06 · 전시 종료 2026-09-27",
+      "deadline": "2026-09-27",
+      "cost": "원문 확인",
+      "paid": false,
+      "vendor": false,
+      "how": "서울시립과학관 누리집 안내 참고 및 예약(원문 확인)",
+      "org": "서울시립과학관",
+      "link": "https://science.seoul.go.kr/board/normal/read?menuId=21&bbsId=1&searchSeq=3289&searchBbsCd=normal",
+      "summary": "전시 마지막 날은 2026-09-27입니다. 관람 시간과 휴관일은 원문에서 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-27",
+      "source": "web",
+      "source_url": "https://science.seoul.go.kr/board/normal/read?menuId=21&bbsId=1&searchSeq=3289&searchBbsCd=normal",
+      "source_name": "서울시립과학관",
       "past": true
     },
     {
@@ -4226,30 +3589,6 @@
       "past": true
     },
     {
-      "id": "w5fa1991c",
-      "title": "2026 유소년 기초종목 생활체육 육상 페스티벌",
-      "type": "대회·공모전",
-      "tags": [
-        "체육"
-      ],
-      "target": "유소년·초등학생(경기도)",
-      "period": "접수마감 (등록 2026.9.29)",
-      "deadline": "2026-09-29",
-      "cost": "원문 확인",
-      "paid": false,
-      "vendor": false,
-      "how": "경기유소년생활체육대회 누리집 참가 신청(원문 확인)",
-      "org": "경기유소년생활체육대회",
-      "link": "https://www.ggyouthsports.or.kr/bbs/board.php?bo_table=cp_list&wr_id=12",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-26",
-      "source": "web",
-      "source_url": "https://www.ggyouthsports.or.kr/bbs/board.php?bo_table=cp_list&wr_id=12",
-      "source_name": "경기유소년생활체육대회",
-      "past": true
-    },
-    {
       "id": "w711d4d99",
       "title": "화성시인재육성재단 영재교육원 2027학년도 교육대상자 선발",
       "type": "체험·캠프",
@@ -4296,31 +3635,6 @@
       "source": "web",
       "source_url": "https://www.wevity.com/?c=find&s=1&gub=2&cidx=31&gbn=view&ix=110331",
       "source_name": "위비티",
-      "past": true
-    },
-    {
-      "id": "w15a7742c",
-      "title": "독도체험관 연계「독도 어린이 발명연구소」 2기 교육 안내",
-      "type": "체험·캠프",
-      "tags": [
-        "과학/발명",
-        "체험/캠프"
-      ],
-      "target": "어린이·초등학생(전국)",
-      "period": "등록일 2026.9.30",
-      "deadline": "2026-09-30",
-      "cost": "원문 확인",
-      "paid": false,
-      "vendor": false,
-      "how": "발명교육포털 누리집 안내 확인(원문 확인)",
-      "org": "발명교육포털(한국발명진흥회)",
-      "link": "https://www.ip-edu.net/home/kor/board.do?menuPos=135&act=detail&idx=61300",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-26",
-      "source": "web",
-      "source_url": "https://www.ip-edu.net/home/kor/board.do?menuPos=135&act=detail&idx=61300",
-      "source_name": "발명교육포털",
       "past": true
     },
     {
@@ -4469,32 +3783,6 @@
       "past": true
     },
     {
-      "id": "wcd0aa136",
-      "title": "2026년 신체활동을 통한 아동 심리정서 발달 촉진 프로그램 : 마음이 반짝! 몸이 활짝! 심리운동 놀이터 6차시 신청 안내",
-      "type": "체험·캠프",
-      "tags": [
-        "체육",
-        "지원/혜택",
-        "체험/캠프"
-      ],
-      "target": "화성시 아동·초등학생(원문 확인)",
-      "period": "등록일 2026.10.1",
-      "deadline": "2026-10-01",
-      "cost": "무료",
-      "paid": false,
-      "vendor": false,
-      "how": "화성시아동청소년정신건강복지센터 홈페이지 공지 원문 확인 후 신청",
-      "org": "화성시아동청소년정신건강복지센터",
-      "link": "https://www.hsmindstep.or.kr/page/notice.php?s_table=notice&aq_id=6229",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-27",
-      "source": "web",
-      "source_url": "https://www.hsmindstep.or.kr/page/notice.php?s_table=notice&aq_id=6229",
-      "source_name": "화성시아동청소년정신건강복지센터",
-      "past": true
-    },
-    {
       "id": "w2a1ac3f5",
       "title": "2026 디지털윤리 창작콘텐츠 공모전",
       "type": "대회·공모전",
@@ -4638,6 +3926,31 @@
       "source": "web",
       "source_url": "https://www.wevity.com/?c=find&s=1&gub=2&cidx=31&gbn=view&ix=111321",
       "source_name": "위비티",
+      "past": true
+    },
+    {
+      "id": "w42097151",
+      "title": "2026 한국만화박물관 기획전시 연계 투어 프로그램 참여자 모집",
+      "type": "체험·캠프",
+      "tags": [
+        "공연/전시",
+        "체험/캠프"
+      ],
+      "target": "초등학생·청소년·가족(원문 확인)",
+      "period": "게시일 2026-08-14 · 접수 마감 2026-10-07 23:59",
+      "deadline": "2026-10-07",
+      "cost": "원문 확인",
+      "paid": false,
+      "vendor": false,
+      "how": "한국만화영상진흥원 누리집 공지 확인 후 온라인 접수(원문 확인)",
+      "org": "한국만화영상진흥원",
+      "link": "https://www.komacon.kr/b_sys/index.asp?b_mode=view&b_code=4&b_sq=30633&s_cate=1",
+      "summary": "지난 안내입니다. 당시 일정과 참여 조건은 원문에서 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-27",
+      "source": "web",
+      "source_url": "https://www.komacon.kr/b_sys/index.asp?b_mode=view&b_code=4&b_sq=30633&s_cate=1",
+      "source_name": "한국만화영상진흥원",
       "past": true
     },
     {
@@ -4789,31 +4102,6 @@
       "past": true
     },
     {
-      "id": "w5f0cb086",
-      "title": "[리딩ON경기] 2026 경기 독서문화진흥 「다원 독서캠프」",
-      "type": "체험·캠프",
-      "tags": [
-        "글쓰기/독서",
-        "체험/캠프"
-      ],
-      "target": "초등·시민(원문 확인)",
-      "period": "등록일 2026.10.12",
-      "deadline": "2026-10-12",
-      "cost": "무료",
-      "paid": false,
-      "vendor": false,
-      "how": "화성시립도서관 누리집 공지 확인(원문 확인)",
-      "org": "화성시립도서관(화성)",
-      "link": "https://www.hscitylib.or.kr/intro/bbs/20001/bbsPostDetail.do?postIdx=60682",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-26",
-      "source": "web",
-      "source_url": "https://www.hscitylib.or.kr/intro/bbs/20001/bbsPostDetail.do?postIdx=60682",
-      "source_name": "화성시립도서관",
-      "past": true
-    },
-    {
       "id": "w16df27ed",
       "title": "제39회 빙그레 어린이 그림 잔치",
       "type": "대회·공모전",
@@ -4860,30 +4148,6 @@
       "source": "web",
       "source_url": "https://www.wevity.com/?c=find&s=1&gub=2&cidx=31&gbn=view&ix=111159",
       "source_name": "위비티",
-      "past": true
-    },
-    {
-      "id": "wc0073431",
-      "title": "2026 유소년 기초종목 생활체육 수영대회",
-      "type": "대회·공모전",
-      "tags": [
-        "체육"
-      ],
-      "target": "유소년·초등학생(경기도)",
-      "period": "접수마감 (등록 2026.10.14)",
-      "deadline": "2026-10-14",
-      "cost": "원문 확인",
-      "paid": false,
-      "vendor": false,
-      "how": "경기유소년생활체육대회 누리집 참가 신청(원문 확인)",
-      "org": "경기유소년생활체육대회",
-      "link": "https://www.ggyouthsports.or.kr/bbs/board.php?bo_table=cp_list&wr_id=13",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-26",
-      "source": "web",
-      "source_url": "https://www.ggyouthsports.or.kr/bbs/board.php?bo_table=cp_list&wr_id=13",
-      "source_name": "경기유소년생활체육대회",
       "past": true
     },
     {
@@ -5079,32 +4343,6 @@
       "source": "web",
       "source_url": "https://lgaiyouthcamp.or.kr/introduction/detail",
       "source_name": "LG AI 청소년 캠프",
-      "past": true
-    },
-    {
-      "id": "w350790cd",
-      "title": "2026년 별빛축제(10.24~25) 전시연계프로그램 운영안내",
-      "type": "체험·캠프",
-      "tags": [
-        "공연/전시",
-        "과학/발명",
-        "체험/캠프"
-      ],
-      "target": "어린이·청소년·가족(원문 확인)",
-      "period": "등록일 2026.10.22",
-      "deadline": "2026-10-22",
-      "cost": "원문 확인",
-      "paid": false,
-      "vendor": false,
-      "how": "서울시립과학관 누리집 안내 참고 및 예약(원문 확인)",
-      "org": "서울시립과학관",
-      "link": "https://science.seoul.go.kr/board/normal/read?menuId=21&bbsId=1&searchSeq=3411&searchBbsCd=normal",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-27",
-      "source": "web",
-      "source_url": "https://science.seoul.go.kr/board/normal/read?menuId=21&bbsId=1&searchSeq=3411&searchBbsCd=normal",
-      "source_name": "서울시립과학관",
       "past": true
     },
     {
@@ -5446,32 +4684,6 @@
       "past": true
     },
     {
-      "id": "wb6b01018",
-      "title": "[전시] 기획전시 <끌리는 과학, 자석의 모든 것> 개최",
-      "type": "체험·캠프",
-      "tags": [
-        "과학/발명",
-        "공연/전시",
-        "체험/캠프"
-      ],
-      "target": "어린이·초등(원문 확인)",
-      "period": "등록일 2026.10.29",
-      "deadline": "2026-10-29",
-      "cost": "원문 확인",
-      "paid": false,
-      "vendor": false,
-      "how": "인천어린이과학관 누리집 온라인 예약(원문 확인)",
-      "org": "인천어린이과학관",
-      "link": "https://www.insiseol.or.kr/culture/icsmuseum/bbs/bbsMsgDetail.do?msg_seq=37106&bcd=notice",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-27",
-      "source": "web",
-      "source_url": "https://www.insiseol.or.kr/culture/icsmuseum/bbs/bbsMsgDetail.do?msg_seq=37106&bcd=notice",
-      "source_name": "인천어린이과학관",
-      "past": true
-    },
-    {
       "id": "w36fb7915",
       "title": "제 4회 청소년과학오디션",
       "type": "대회·공모전",
@@ -5664,54 +4876,6 @@
       "past": true
     },
     {
-      "id": "w8d061492",
-      "title": "2027 생활체육지도 다목적체육관(거점형) 무료 수업 안내",
-      "type": "체험·캠프",
-      "tags": [
-        "체육"
-      ],
-      "target": "화성시민·학생(원문 확인)",
-      "period": "등록일 2026.11.2",
-      "deadline": "2026-11-02",
-      "cost": "무료",
-      "paid": false,
-      "vendor": false,
-      "how": "화성시체육회 공지사항 확인(원문 확인)",
-      "org": "화성시체육회",
-      "link": "https://hssports.hscity.go.kr/notice/notice_board/?mod=document&uid=5259",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-26",
-      "source": "web",
-      "source_url": "https://hssports.hscity.go.kr/notice/notice_board/?mod=document&uid=5259",
-      "source_name": "화성시체육회",
-      "past": true
-    },
-    {
-      "id": "w3ed45b49",
-      "title": "다함께돌봄(봉담6)센터 이용 아동 모집",
-      "type": "지원·혜택",
-      "tags": [
-        "지원/혜택"
-      ],
-      "target": "화성시 초등학생·어린이·청소년·가족(원문 확인)",
-      "period": "등록일 2026.11.3",
-      "deadline": "2026-11-03",
-      "cost": "무료",
-      "paid": false,
-      "vendor": false,
-      "how": "화성아이사랑키움 공지 원문 안내에 따라 신청",
-      "org": "화성특례시 화성아이사랑키움",
-      "link": "https://hsikium.hscity.go.kr/board/board_view.jsp?private_code=N2611031134390e5e64d6-6b5e-41b8-adb0-ce253da882ef",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-27",
-      "source": "web",
-      "source_url": "https://hsikium.hscity.go.kr/board/board_view.jsp?private_code=N2611031134390e5e64d6-6b5e-41b8-adb0-ce253da882ef",
-      "source_name": "화성아이사랑키움",
-      "past": true
-    },
-    {
       "id": "w3b0e4ee8",
       "title": "광안리 M 드론라이트쇼 너의 꿈을 그려봐 그림 공모전",
       "type": "대회·공모전",
@@ -5733,31 +4897,6 @@
       "source": "web",
       "source_url": "https://www.wevity.com/?c=find&s=1&gub=2&cidx=31&gbn=view&ix=111803",
       "source_name": "위비티",
-      "past": true
-    },
-    {
-      "id": "w1ff1d274",
-      "title": "[2026년 기관협력 특별전] 가장 긴, 시작 The Longest Beginning 개최 안내",
-      "type": "체험·캠프",
-      "tags": [
-        "과학/발명",
-        "체험/캠프"
-      ],
-      "target": "어린이·청소년·가족(원문 확인)",
-      "period": "등록일 2026.11.9",
-      "deadline": "2026-11-09",
-      "cost": "원문 확인",
-      "paid": false,
-      "vendor": false,
-      "how": "서울시립과학관 누리집 안내 참고 및 예약(원문 확인)",
-      "org": "서울시립과학관",
-      "link": "https://science.seoul.go.kr/board/normal/read?menuId=21&bbsId=1&searchSeq=3430&searchBbsCd=normal",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-27",
-      "source": "web",
-      "source_url": "https://science.seoul.go.kr/board/normal/read?menuId=21&bbsId=1&searchSeq=3430&searchBbsCd=normal",
-      "source_name": "서울시립과학관",
       "past": true
     },
     {
@@ -6002,57 +5141,6 @@
       "source": "web",
       "source_url": "https://www.wevity.com/?c=find&s=1&gub=2&cidx=31&gbn=view&ix=110620",
       "source_name": "위비티",
-      "past": true
-    },
-    {
-      "id": "wcf3d323f",
-      "title": "[특별기획전] 2026년 서울시립과학관 전시 '겉은 바삭하게, 속은 과학으로'",
-      "type": "체험·캠프",
-      "tags": [
-        "과학/발명",
-        "공연/전시",
-        "체험/캠프"
-      ],
-      "target": "어린이·청소년·가족(원문 확인)",
-      "period": "등록일 2026.11.24",
-      "deadline": "2026-11-24",
-      "cost": "원문 확인",
-      "paid": false,
-      "vendor": false,
-      "how": "서울시립과학관 누리집 안내 참고 및 예약(원문 확인)",
-      "org": "서울시립과학관",
-      "link": "https://science.seoul.go.kr/board/normal/read?menuId=21&bbsId=1&searchSeq=3469&searchBbsCd=normal",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-27",
-      "source": "web",
-      "source_url": "https://science.seoul.go.kr/board/normal/read?menuId=21&bbsId=1&searchSeq=3469&searchBbsCd=normal",
-      "source_name": "서울시립과학관",
-      "past": true
-    },
-    {
-      "id": "w196703f1",
-      "title": "[무료교육] 2026년 12월 주말 일일 교육프로그램 안내",
-      "type": "체험·캠프",
-      "tags": [
-        "과학/발명",
-        "체험/캠프"
-      ],
-      "target": "어린이·초등(원문 확인)",
-      "period": "등록일 2026.11.26",
-      "deadline": "2026-11-26",
-      "cost": "무료",
-      "paid": false,
-      "vendor": false,
-      "how": "인천어린이과학관 누리집 온라인 예약(원문 확인)",
-      "org": "인천어린이과학관",
-      "link": "https://www.insiseol.or.kr/culture/icsmuseum/bbs/bbsMsgDetail.do?msg_seq=37158&bcd=notice",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-27",
-      "source": "web",
-      "source_url": "https://www.insiseol.or.kr/culture/icsmuseum/bbs/bbsMsgDetail.do?msg_seq=37158&bcd=notice",
-      "source_name": "인천어린이과학관",
       "past": true
     },
     {
@@ -6321,32 +5409,6 @@
       "source": "web",
       "source_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202611170010",
       "source_name": "콘테스트코리아",
-      "past": true
-    },
-    {
-      "id": "w9adcf6c9",
-      "title": "일일체험 프로그램 안내 (4D프레임, 3D펜, 유아미술)",
-      "type": "체험·캠프",
-      "tags": [
-        "예술",
-        "체험/캠프",
-        "과학/발명"
-      ],
-      "target": "어린이·초등(원문 확인)",
-      "period": "등록일 2026.12.2",
-      "deadline": "2026-12-02",
-      "cost": "원문 확인",
-      "paid": false,
-      "vendor": false,
-      "how": "인천어린이과학관 누리집 온라인 예약(원문 확인)",
-      "org": "인천어린이과학관",
-      "link": "https://www.insiseol.or.kr/culture/icsmuseum/bbs/bbsMsgDetail.do?msg_seq=42&bcd=ics_edu",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-27",
-      "source": "web",
-      "source_url": "https://www.insiseol.or.kr/culture/icsmuseum/bbs/bbsMsgDetail.do?msg_seq=42&bcd=ics_edu",
-      "source_name": "인천어린이과학관",
       "past": true
     },
     {
@@ -6957,32 +6019,6 @@
       "source": "web",
       "source_url": "https://yeyak.hscity.go.kr/1002/3001/lectureDetail.do?lectureIdx=24877",
       "source_name": "화성시통합예약"
-    },
-    {
-      "id": "wae871926",
-      "title": "2026년 공휴일(12월 25일) 전시연계프로그램 운영안내",
-      "type": "체험·캠프",
-      "tags": [
-        "공연/전시",
-        "과학/발명",
-        "체험/캠프"
-      ],
-      "target": "어린이·청소년·가족(원문 확인)",
-      "period": "등록일 2026.12.24",
-      "deadline": "2026-12-24",
-      "cost": "원문 확인",
-      "paid": false,
-      "vendor": false,
-      "how": "서울시립과학관 누리집 안내 참고 및 예약(원문 확인)",
-      "org": "서울시립과학관",
-      "link": "https://science.seoul.go.kr/board/normal/read?menuId=21&bbsId=1&searchSeq=3552&searchBbsCd=normal",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-27",
-      "source": "web",
-      "source_url": "https://science.seoul.go.kr/board/normal/read?menuId=21&bbsId=1&searchSeq=3552&searchBbsCd=normal",
-      "source_name": "서울시립과학관",
-      "past": true
     },
     {
       "id": "wafb07b50",
@@ -8892,6 +7928,30 @@
       "source_name": "콘테스트코리아"
     },
     {
+      "id": "w1ff1d274",
+      "title": "[2026년 기관협력 특별전] 가장 긴, 시작 The Longest Beginning 개최 안내",
+      "type": "체험·캠프",
+      "tags": [
+        "과학/발명",
+        "체험/캠프"
+      ],
+      "target": "어린이·청소년·가족(원문 확인)",
+      "period": "게시일 2026-11-09 · 전시 종료 2027-01-29",
+      "deadline": "2027-01-29",
+      "cost": "원문 확인",
+      "paid": false,
+      "vendor": false,
+      "how": "서울시립과학관 누리집 안내 참고 및 예약(원문 확인)",
+      "org": "서울시립과학관",
+      "link": "https://science.seoul.go.kr/board/normal/read?menuId=21&bbsId=1&searchSeq=3430&searchBbsCd=normal",
+      "summary": "전시 마지막 날은 2027-01-29입니다. 관람 시간과 휴관일은 원문에서 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-27",
+      "source": "web",
+      "source_url": "https://science.seoul.go.kr/board/normal/read?menuId=21&bbsId=1&searchSeq=3430&searchBbsCd=normal",
+      "source_name": "서울시립과학관"
+    },
+    {
       "id": "w291f9c1c",
       "title": "[2027년 1월] 방바닥극장 관람",
       "type": "공연·전시",
@@ -9077,30 +8137,6 @@
       "source": "web",
       "source_url": "https://hs815.hscity.go.kr/board/InfoView.jsp?private_code=iw261201104235e11ab429-c469-4079-91ea-99b2e2877bce&board_gubun=INFO",
       "source_name": "화성시독립운동기념관"
-    },
-    {
-      "id": "w2eae50e3",
-      "title": "인천어린이과학관 2027년 겨울방학 교육프로그램",
-      "type": "체험·캠프",
-      "tags": [
-        "과학/발명",
-        "코딩/SW"
-      ],
-      "target": "만 5세~초등 6학년 (강좌별 상이)",
-      "period": "2026-12-22 10:00 선착순 접수 · 교육 2027-01-09 ~ 01-31",
-      "deadline": "2027-01-31",
-      "cost": "원문 확인",
-      "paid": true,
-      "vendor": false,
-      "how": "인천어린이과학관 누리집 선착순 접수",
-      "org": "인천시설공단 인천어린이과학관",
-      "link": null,
-      "summary": "인천어린이과학관이 1월에 인공지능·게임제작·현미경 탐구 수업을 열어요. 12월 22일 오전 10시부터 선착순 접수예요. 초6이 들을 수 있는 강좌인지 확인해 주세요.",
-      "pdfs": [],
-      "added": "2026-12-22",
-      "source": "web",
-      "source_url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2419786",
-      "source_name": "웹이코노미 외"
     },
     {
       "id": "w42dc09af",
@@ -9662,52 +8698,6 @@
       "source_name": "국립중앙과학관"
     },
     {
-      "id": "w77d529cd",
-      "title": "2027 동계방학캠프 (경기미래교육양평캠퍼스, 4박5일 영어캠프)",
-      "type": "체험·캠프",
-      "tags": [
-        "체험/캠프"
-      ],
-      "target": "초4~중3 (590명)",
-      "period": "모집 2026.11.30 10시부터 / 캠프 2027.1.11~2.26 중 6기",
-      "deadline": "2027-02-26",
-      "cost": "일반 60만원, 경기도민 40만원",
-      "paid": true,
-      "vendor": false,
-      "how": "경기도평생교육진흥원 누리집(gill.or.kr) 신청",
-      "org": "경기도평생교육진흥원",
-      "link": "https://www.gill.or.kr/gill/index.do",
-      "summary": "초4~중3이 원어민 강사와 영어로 생활하는 4박 5일 숙박 캠프예요. 2027년 1~2월에 6기로 열리고 경기도민은 40만 원이에요. 남은 자리는 누리집에서 확인해 주세요.",
-      "pdfs": [],
-      "added": "2026-12-22",
-      "source": "web",
-      "source_url": "https://www.gill.or.kr/gill/bbs/i-79/detail.do?ntt_sn=539",
-      "source_name": "경기도평생교육진흥원 보도자료"
-    },
-    {
-      "id": "w933cbe2d",
-      "title": "2026년 다놀자! 동계방학캠프 (경기미래교육파주캠퍼스, 2박3일·4박5일)",
-      "type": "체험·캠프",
-      "tags": [
-        "체험/캠프"
-      ],
-      "target": "초등 4~6학년 (2026년 기준 2014~2016년생), 선착순 700명",
-      "period": "모집 2026.11.30 14시~선착순 마감 / 캠프 2027.1.4~2.26",
-      "deadline": "2027-02-26",
-      "cost": "유료(금액은 공고 첨부 확인, 경기도민·배려대상 할인)",
-      "paid": true,
-      "vendor": false,
-      "how": "경기도평생교육진흥원 누리집(gill.or.kr) 신청, 증빙서류 제출",
-      "org": "경기도평생교육진흥원 경기미래교육파주캠퍼스",
-      "link": "https://www.gill.or.kr/gill/pgm/i-81/evnt/front/detail.do?evnt_sn=1027",
-      "summary": "2015년생이 참여할 수 있는 파주 영어마을의 겨울방학 숙박 캠프예요. 2027년 1~2월에 열리고 선착순 마감 뒤에는 대기로 접수돼요. 경기도민은 할인돼요.",
-      "pdfs": [],
-      "added": "2026-12-22",
-      "source": "web",
-      "source_url": "https://www.gill.or.kr/gill/pgm/i-81/evnt/front/detail.do?evnt_sn=1027",
-      "source_name": "경기도평생교육진흥원 경기미래교육파주캠퍼스"
-    },
-    {
       "id": "wd315a1ef",
       "title": "2027 국제청소년환경미디어콘테스트",
       "type": "대회·공모전",
@@ -9730,29 +8720,6 @@
       "source": "web",
       "source_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202612170021",
       "source_name": "콘테스트코리아"
-    },
-    {
-      "id": "w12c2740c",
-      "title": "광화문 역사탐험대 (2026.12~2027.2 토요일)",
-      "type": "체험·캠프",
-      "tags": [
-        "체험/캠프"
-      ],
-      "target": "초등학생 연령 어린이",
-      "period": "신청 2026.12.18 14시부터 선착순 / 2026.12.26~2027.2.27 매주 토요일",
-      "deadline": "2027-02-27",
-      "cost": "원문 확인",
-      "paid": false,
-      "vendor": false,
-      "how": "서울시 공공서비스예약",
-      "org": "서울특별시",
-      "link": "https://mediahub.seoul.go.kr/archives/2020395",
-      "summary": "광화문광장을 걸으며 역사 퀴즈를 푸는 미션 게임이에요. 2027년 2월 27일까지 토요일마다 하루 6회 열리고, 서울시 공공서비스예약에서 선착순 신청해요.",
-      "pdfs": [],
-      "added": "2026-12-22",
-      "source": "web",
-      "source_url": "https://mediahub.seoul.go.kr/archives/2020395",
-      "source_name": "서울시 내 손안에 서울"
     },
     {
       "id": "w9137e88d",
@@ -9848,77 +8815,6 @@
       "source": "web",
       "source_url": "https://eiec.kdi.re.kr/policy/materialView.do?num=291025",
       "source_name": "KDI 경제정책정보(보건복지부 보도자료)"
-    },
-    {
-      "id": "w1e06e3a1",
-      "title": "서울 산악문화체험센터 2027 겨울방학 클라이밍 특강",
-      "type": "체험·캠프",
-      "tags": [
-        "체육"
-      ],
-      "target": "초·중학생 초보자, 수업별 16명",
-      "period": "1차 접수 12/15부터, 2차 1/15 0시부터 선착순, 운영 1/3~2/28",
-      "deadline": "2027-02-28",
-      "cost": "초등학생 72,000원 (감면 있음)",
-      "paid": true,
-      "vendor": false,
-      "how": "센터 홈페이지 선착순 접수",
-      "org": "서울특별시 산악문화체험센터",
-      "link": "https://news.seoul.go.kr/culture/archives/535767",
-      "summary": "초·중학생 초보자를 위한 겨울방학 클라이밍 특강이에요. 2차 접수는 1월 15일 0시부터 센터 누리집에서 선착순으로 받아요. 초등학생은 7만 2천 원이에요.",
-      "pdfs": [],
-      "added": "2026-12-22",
-      "source": "web",
-      "source_url": "https://news.seoul.go.kr/culture/archives/535767",
-      "source_name": "서울특별시"
-    },
-    {
-      "id": "w22abee76",
-      "title": "예술의전당 2027 겨울특강 어린이 아트벤처(ArtVenture)",
-      "type": "체험·캠프",
-      "tags": [
-        "예술",
-        "체험/캠프"
-      ],
-      "target": "5세~초등학생(초1~6 대상 강좌 다수)",
-      "period": "2026-12-12부터 선착순 접수(개강 1주 전 마감), 2027-01-09~02-28 수업",
-      "deadline": "2027-02-28",
-      "cost": "원데이 62,000원, 2주 강좌 120,000원 등",
-      "paid": true,
-      "vendor": false,
-      "how": "예술의전당 누리집 온라인 접수(전화·방문 불가)",
-      "org": "예술의전당",
-      "link": "https://www.sac.or.kr/site/main/board/academy_stats/319792",
-      "summary": "초등학생이 참여하는 예술의전당 겨울 미술·음악 특강이에요. 2027년 1월 9일~2월 28일에 열리고 누리집에서 선착순 접수해요. 수강료는 원데이 62,000원부터예요.",
-      "pdfs": [],
-      "added": "2026-12-22",
-      "source": "web",
-      "source_url": "https://www.sac.or.kr/site/main/board/academy_stats/319792",
-      "source_name": "예술의전당"
-    },
-    {
-      "id": "w36d9d5ed",
-      "title": "[교육] 2027년 겨울방학 교육프로그램 안내",
-      "type": "체험·캠프",
-      "tags": [
-        "과학/발명",
-        "체험/캠프"
-      ],
-      "target": "어린이·초등(원문 확인)",
-      "period": "등록일 2026.12.9",
-      "deadline": "2027-02-28",
-      "cost": "원문 확인",
-      "paid": false,
-      "vendor": false,
-      "how": "인천어린이과학관 누리집 온라인 예약(원문 확인)",
-      "org": "인천어린이과학관",
-      "link": "https://www.insiseol.or.kr/culture/icsmuseum/bbs/bbsMsgDetail.do?msg_seq=37172&bcd=notice",
-      "summary": "인천어린이과학관에 올라온 어린이·초등 대상 과학 교육·전시 안내예요. 운영 일정과 예약 방법은 원문에서 확인해 주세요.",
-      "pdfs": [],
-      "added": "2026-12-27",
-      "source": "web",
-      "source_url": "https://www.insiseol.or.kr/culture/icsmuseum/bbs/bbsMsgDetail.do?msg_seq=37172&bcd=notice",
-      "source_name": "인천어린이과학관"
     },
     {
       "id": "w97e64e04",
@@ -10757,6 +9653,31 @@
       "source_name": "예술의전당"
     },
     {
+      "id": "wcf3d323f",
+      "title": "[특별기획전] 2026년 서울시립과학관 전시 '겉은 바삭하게, 속은 과학으로'",
+      "type": "체험·캠프",
+      "tags": [
+        "과학/발명",
+        "공연/전시",
+        "체험/캠프"
+      ],
+      "target": "어린이·청소년·가족(원문 확인)",
+      "period": "게시일 2026-11-24 · 전시 종료 2027-05-30",
+      "deadline": "2027-05-30",
+      "cost": "원문 확인",
+      "paid": false,
+      "vendor": false,
+      "how": "서울시립과학관 누리집 안내 참고 및 예약(원문 확인)",
+      "org": "서울시립과학관",
+      "link": "https://science.seoul.go.kr/board/normal/read?menuId=21&bbsId=1&searchSeq=3469&searchBbsCd=normal",
+      "summary": "전시 마지막 날은 2027-05-30입니다. 관람 시간과 휴관일은 원문에서 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-27",
+      "source": "web",
+      "source_url": "https://science.seoul.go.kr/board/normal/read?menuId=21&bbsId=1&searchSeq=3469&searchBbsCd=normal",
+      "source_name": "서울시립과학관"
+    },
+    {
       "id": "wfdc6f5a5",
       "title": "우피치미술관 특별전: 보티첼리, 르네상스의 서막을 열다",
       "type": "공연·전시",
@@ -10919,6 +9840,78 @@
       "source_name": "화성시청 육아지원 안내"
     },
     {
+      "id": "w0cc8abc1",
+      "title": "2026 광명스피돔 인도어 오리엔티어링 전국대회 참가자 모집 안내",
+      "type": "대회·공모전",
+      "tags": [
+        "체육"
+      ],
+      "target": "초·중·고·유·청소년(전국, 원문 확인)",
+      "period": "게시일 2026-04-06 · 마감일 미확인",
+      "deadline": null,
+      "cost": "원문 확인",
+      "paid": false,
+      "vendor": false,
+      "how": "스포츠강좌이용권 누리집 온라인 신청 또는 관할 행정복지센터 방문(원문 확인)",
+      "org": "국민체육진흥공단 스포츠강좌이용권",
+      "link": "https://svoucher.kspo.or.kr/svoucher/bbs/B0000051/view.do?nttId=63943&menuNo=20&topMenuNo=5",
+      "summary": "지난 안내입니다. 당시 일정과 참여 조건은 원문에서 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-26",
+      "source": "web",
+      "source_url": "https://svoucher.kspo.or.kr/svoucher/bbs/B0000051/view.do?nttId=63943&menuNo=20&topMenuNo=5",
+      "source_name": "스포츠강좌이용권",
+      "past": true
+    },
+    {
+      "id": "w0d10225e",
+      "title": "AI혁신학교 기초교육 - 우리가족 AI 첫걸음 교육생 모집",
+      "type": "체험·캠프",
+      "tags": [
+        "코딩/SW"
+      ],
+      "target": "화성시 초등학생·어린이·청소년·가족(원문 확인)",
+      "period": "게시일 2026-08-19 · 마감일 미확인",
+      "deadline": null,
+      "cost": "원문 확인",
+      "paid": false,
+      "vendor": false,
+      "how": "화성아이사랑키움 공지 원문 안내에 따라 신청",
+      "org": "화성특례시 화성아이사랑키움",
+      "link": "https://hsikium.hscity.go.kr/board/board_view.jsp?private_code=N260819195557b1e73ac4-6d1e-4339-8cfc-4bdfcf55fca5",
+      "summary": "지난 안내입니다. 당시 일정과 참여 조건은 원문에서 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-27",
+      "source": "web",
+      "source_url": "https://hsikium.hscity.go.kr/board/board_view.jsp?private_code=N260819195557b1e73ac4-6d1e-4339-8cfc-4bdfcf55fca5",
+      "source_name": "화성아이사랑키움",
+      "past": true
+    },
+    {
+      "id": "w109ad1f3",
+      "title": "2026년 경기도청소년과학탐구대회 본선 운영 안내",
+      "type": "대회·공모전",
+      "tags": [
+        "과학/발명"
+      ],
+      "target": "초·중·고 학생(경기도)",
+      "period": "게시일 2026-08-14 · 마감일 미확인",
+      "deadline": null,
+      "cost": "무료",
+      "paid": false,
+      "vendor": false,
+      "how": "경기도교육청미래과학교육원 공지 및 소속 학교 안내 확인(원문 확인)",
+      "org": "경기도교육청미래과학교육원(융합과학교육부)",
+      "link": "https://www.gise.kr/gise/na/ntt/selectNttInfo.do?mi=10738&bbsId=6142&nttSn=1200478",
+      "summary": "이미 마감된 안내예요. 경기도교육청미래과학교육원에서 해마다 여는 대표 과학탐구대회이니, 내년 대회를 미리 준비할 때 올해 본선 운영 방식을 원문에서 참고해 보세요.",
+      "pdfs": [],
+      "added": "2026-12-20",
+      "source": "web",
+      "source_url": "https://www.gise.kr/gise/na/ntt/selectNttInfo.do?mi=10738&bbsId=6142&nttSn=1200478",
+      "source_name": "경기도교육청미래과학교육원",
+      "past": true
+    },
+    {
       "id": "w1286e5f2",
       "title": "경기도 어린이·청소년 교통비 지원 (6~18세 지역화폐 환급)",
       "type": "지원·혜택",
@@ -10940,6 +9933,54 @@
       "source": "web",
       "source_url": "https://www.gbuspb.kr/",
       "source_name": "경기도 교통비 지원 플랫폼"
+    },
+    {
+      "id": "w12c2740c",
+      "title": "광화문 역사탐험대 (2026.12~2027.2 토요일)",
+      "type": "체험·캠프",
+      "tags": [
+        "체험/캠프"
+      ],
+      "target": "초등학생 연령 어린이",
+      "period": "신청 2026.12.18 14시부터 선착순 / 2026.12.26~2027.2.27 매주 토요일 · 회차별 마감 확인",
+      "deadline": null,
+      "cost": "원문 확인",
+      "paid": false,
+      "vendor": false,
+      "how": "서울시 공공서비스예약",
+      "org": "서울특별시",
+      "link": "https://mediahub.seoul.go.kr/archives/2020395",
+      "summary": "광화문광장을 걸으며 역사 퀴즈를 푸는 미션 게임이에요. 2027년 2월 27일까지 토요일마다 하루 6회 열리고, 서울시 공공서비스예약에서 선착순 신청해요.",
+      "pdfs": [],
+      "added": "2026-12-22",
+      "source": "web",
+      "source_url": "https://mediahub.seoul.go.kr/archives/2020395",
+      "source_name": "서울시 내 손안에 서울"
+    },
+    {
+      "id": "w15a7742c",
+      "title": "독도체험관 연계「독도 어린이 발명연구소」 2기 교육 안내",
+      "type": "체험·캠프",
+      "tags": [
+        "과학/발명",
+        "체험/캠프"
+      ],
+      "target": "어린이·초등학생(전국)",
+      "period": "게시일 2026-09-30 · 마감일 미확인",
+      "deadline": null,
+      "cost": "원문 확인",
+      "paid": false,
+      "vendor": false,
+      "how": "발명교육포털 누리집 안내 확인(원문 확인)",
+      "org": "발명교육포털(한국발명진흥회)",
+      "link": "https://www.ip-edu.net/home/kor/board.do?menuPos=135&act=detail&idx=61300",
+      "summary": "지난 안내입니다. 당시 일정과 참여 조건은 원문에서 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-26",
+      "source": "web",
+      "source_url": "https://www.ip-edu.net/home/kor/board.do?menuPos=135&act=detail&idx=61300",
+      "source_name": "발명교육포털",
+      "past": true
     },
     {
       "id": "w18947e19",
@@ -10986,6 +10027,31 @@
       "source": "web",
       "source_url": "https://yeyak.hscity.go.kr/1002/3001/lectureList.do",
       "source_name": "화성시 통합예약시스템"
+    },
+    {
+      "id": "w196703f1",
+      "title": "[무료교육] 2026년 12월 주말 일일 교육프로그램 안내",
+      "type": "체험·캠프",
+      "tags": [
+        "과학/발명",
+        "체험/캠프"
+      ],
+      "target": "어린이·초등(원문 확인)",
+      "period": "게시일 2026-11-26 · 마감일 미확인",
+      "deadline": null,
+      "cost": "무료",
+      "paid": false,
+      "vendor": false,
+      "how": "인천어린이과학관 누리집 온라인 예약(원문 확인)",
+      "org": "인천어린이과학관",
+      "link": "https://www.insiseol.or.kr/culture/icsmuseum/bbs/bbsMsgDetail.do?msg_seq=37158&bcd=notice",
+      "summary": "지난 안내입니다. 당시 일정과 참여 조건은 원문에서 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-27",
+      "source": "web",
+      "source_url": "https://www.insiseol.or.kr/culture/icsmuseum/bbs/bbsMsgDetail.do?msg_seq=37158&bcd=notice",
+      "source_name": "인천어린이과학관",
+      "past": true
     },
     {
       "id": "w1b841689",
@@ -11035,6 +10101,29 @@
       "source_name": "화성아이사랑키움"
     },
     {
+      "id": "w1e06e3a1",
+      "title": "서울 산악문화체험센터 2027 겨울방학 클라이밍 특강",
+      "type": "체험·캠프",
+      "tags": [
+        "체육"
+      ],
+      "target": "초·중학생 초보자, 수업별 16명",
+      "period": "1차 접수 12/15부터, 2차 1/15 0시부터 선착순, 운영 1/3~2/28 · 회차별 마감 확인",
+      "deadline": null,
+      "cost": "초등학생 72,000원 (감면 있음)",
+      "paid": true,
+      "vendor": false,
+      "how": "센터 홈페이지 선착순 접수",
+      "org": "서울특별시 산악문화체험센터",
+      "link": "https://news.seoul.go.kr/culture/archives/535767",
+      "summary": "초·중학생 초보자를 위한 겨울방학 클라이밍 특강이에요. 2차 접수는 1월 15일 0시부터 센터 누리집에서 선착순으로 받아요. 초등학생은 7만 2천 원이에요.",
+      "pdfs": [],
+      "added": "2026-12-22",
+      "source": "web",
+      "source_url": "https://news.seoul.go.kr/culture/archives/535767",
+      "source_name": "서울특별시"
+    },
+    {
       "id": "w1edc6073",
       "title": "2026년 모바일 미션게임 '타임슬립1919' 현장 상시 운영",
       "type": "체험·캠프",
@@ -11056,6 +10145,30 @@
       "source": "web",
       "source_url": "https://hs815.hscity.go.kr/board/InfoView.jsp?private_code=iw2601121522357cfe377a-b11a-48c1-a7e1-a7d1ebb1c698&board_gubun=INFO",
       "source_name": "화성시독립운동기념관"
+    },
+    {
+      "id": "w22abee76",
+      "title": "예술의전당 2027 겨울특강 어린이 아트벤처(ArtVenture)",
+      "type": "체험·캠프",
+      "tags": [
+        "예술",
+        "체험/캠프"
+      ],
+      "target": "5세~초등학생(초1~6 대상 강좌 다수)",
+      "period": "2026-12-12부터 선착순 접수(개강 1주 전 마감), 2027-01-09~02-28 수업 · 회차별 마감 확인",
+      "deadline": null,
+      "cost": "원데이 62,000원, 2주 강좌 120,000원 등",
+      "paid": true,
+      "vendor": false,
+      "how": "예술의전당 누리집 온라인 접수(전화·방문 불가)",
+      "org": "예술의전당",
+      "link": "https://www.sac.or.kr/site/main/board/academy_stats/319792",
+      "summary": "초등학생이 참여하는 예술의전당 겨울 미술·음악 특강이에요. 2027년 1월 9일~2월 28일에 열리고 누리집에서 선착순 접수해요. 수강료는 원데이 62,000원부터예요.",
+      "pdfs": [],
+      "added": "2026-12-22",
+      "source": "web",
+      "source_url": "https://www.sac.or.kr/site/main/board/academy_stats/319792",
+      "source_name": "예술의전당"
     },
     {
       "id": "w27aa156b",
@@ -11128,6 +10241,103 @@
       "source_name": "경기북부어린이박물관"
     },
     {
+      "id": "w2e2560bd",
+      "title": "2026년 디지털새싹 여름방학 프로그램 신청 안내(신규)",
+      "type": "체험·캠프",
+      "tags": [
+        "코딩/SW",
+        "체험/캠프"
+      ],
+      "target": "초·중·고등학생(전국)",
+      "period": "게시일 2026-07-23 · 마감일 미확인",
+      "deadline": null,
+      "cost": "무료",
+      "paid": false,
+      "vendor": false,
+      "how": "디지털새싹 누리집 온라인 신청(원문 확인)",
+      "org": "디지털새싹(한국과학창의재단)",
+      "link": "https://newsac.kosac.re.kr/public/boards/1089/posts/61979",
+      "summary": "지난 안내입니다. 당시 일정과 참여 조건은 원문에서 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-26",
+      "source": "web",
+      "source_url": "https://newsac.kosac.re.kr/public/boards/1089/posts/61979",
+      "source_name": "디지털새싹",
+      "past": true
+    },
+    {
+      "id": "w2eae50e3",
+      "title": "인천어린이과학관 2027년 겨울방학 교육프로그램",
+      "type": "체험·캠프",
+      "tags": [
+        "과학/발명",
+        "코딩/SW"
+      ],
+      "target": "만 5세~초등 6학년 (강좌별 상이)",
+      "period": "2026-12-22 10:00 선착순 접수 · 교육 2027-01-09 ~ 01-31 · 회차별 마감 확인",
+      "deadline": null,
+      "cost": "원문 확인",
+      "paid": true,
+      "vendor": false,
+      "how": "인천어린이과학관 누리집 선착순 접수",
+      "org": "인천시설공단 인천어린이과학관",
+      "link": null,
+      "summary": "인천어린이과학관이 1월에 인공지능·게임제작·현미경 탐구 수업을 열어요. 12월 22일 오전 10시부터 선착순 접수예요. 초6이 들을 수 있는 강좌인지 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-22",
+      "source": "web",
+      "source_url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2419786",
+      "source_name": "웹이코노미 외"
+    },
+    {
+      "id": "w2f8a91a7",
+      "title": "제47회 전국학생과학발명품경진대회 개최 요강",
+      "type": "대회·공모전",
+      "tags": [
+        "과학/발명"
+      ],
+      "target": "초·중·고 학생(전국)",
+      "period": "게시일 2026-01-08 · 마감일 미확인",
+      "deadline": null,
+      "cost": "원문 확인",
+      "paid": false,
+      "vendor": false,
+      "how": "국립중앙과학관 개최 요강에 따라 시·도 예선 및 접수(원문 확인)",
+      "org": "국립중앙과학관",
+      "link": "https://www.science.go.kr/mps/1074/bbs/154/moveBbsNttDetail.do?nttSn=48776",
+      "summary": "이미 마감된 안내예요. 해마다 열리는 전국 규모 초·중·고 과학발명품경진대회이니, 내년 시·도 예선과 출품 요강을 미리 참고해 보세요.",
+      "pdfs": [],
+      "added": "2026-12-20",
+      "source": "web",
+      "source_url": "https://www.science.go.kr/mps/1074/bbs/154/moveBbsNttDetail.do?nttSn=48776",
+      "source_name": "국립중앙과학관",
+      "past": true
+    },
+    {
+      "id": "w312b0a1f",
+      "title": "2026 경기도 유소년 기초종목 생활체육 체조 대회",
+      "type": "대회·공모전",
+      "tags": [
+        "체육"
+      ],
+      "target": "유소년·초등학생(경기도)",
+      "period": "게시일 2026-08-19 · 접수 종료 · 마감일 미확인",
+      "deadline": null,
+      "cost": "원문 확인",
+      "paid": false,
+      "vendor": false,
+      "how": "경기유소년생활체육대회 누리집 참가 신청(원문 확인)",
+      "org": "경기유소년생활체육대회",
+      "link": "https://www.ggyouthsports.or.kr/bbs/board.php?bo_table=cp_list&wr_id=11",
+      "summary": "지난 안내입니다. 당시 일정과 참여 조건은 원문에서 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-26",
+      "source": "web",
+      "source_url": "https://www.ggyouthsports.or.kr/bbs/board.php?bo_table=cp_list&wr_id=11",
+      "source_name": "경기유소년생활체육대회",
+      "past": true
+    },
+    {
       "id": "w31c934de",
       "title": "국립국악원 e-국악아카데미 무료 온라인 국악 강좌·어린이 국악 애니메이션",
       "type": "지원·혜택",
@@ -11150,6 +10360,81 @@
       "source": "web",
       "source_url": "https://www.mcst.go.kr/site/s_policy/comm/studentNews/studentNewsView.jsp?pSeq=5204",
       "source_name": "문화체육관광부"
+    },
+    {
+      "id": "w32051d97",
+      "title": "2026년 여름방학 가족생태교실 (일일체험 프로그램) 안내",
+      "type": "체험·캠프",
+      "tags": [
+        "체험/캠프",
+        "과학/발명"
+      ],
+      "target": "어린이·초등(원문 확인)",
+      "period": "게시일 2026-07-10 · 마감일 미확인",
+      "deadline": null,
+      "cost": "원문 확인",
+      "paid": false,
+      "vendor": false,
+      "how": "인천어린이과학관 누리집 온라인 예약(원문 확인)",
+      "org": "인천어린이과학관",
+      "link": "https://www.insiseol.or.kr/culture/icsmuseum/bbs/bbsMsgDetail.do?msg_seq=41&bcd=ics_edu",
+      "summary": "지난 안내입니다. 당시 일정과 참여 조건은 원문에서 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-27",
+      "source": "web",
+      "source_url": "https://www.insiseol.or.kr/culture/icsmuseum/bbs/bbsMsgDetail.do?msg_seq=41&bcd=ics_edu",
+      "source_name": "인천어린이과학관",
+      "past": true
+    },
+    {
+      "id": "w350790cd",
+      "title": "2026년 별빛축제(10.24~25) 전시연계프로그램 운영안내",
+      "type": "체험·캠프",
+      "tags": [
+        "공연/전시",
+        "과학/발명",
+        "체험/캠프"
+      ],
+      "target": "어린이·청소년·가족(원문 확인)",
+      "period": "게시일 2026-10-22 · 마감일 미확인",
+      "deadline": null,
+      "cost": "원문 확인",
+      "paid": false,
+      "vendor": false,
+      "how": "서울시립과학관 누리집 안내 참고 및 예약(원문 확인)",
+      "org": "서울시립과학관",
+      "link": "https://science.seoul.go.kr/board/normal/read?menuId=21&bbsId=1&searchSeq=3411&searchBbsCd=normal",
+      "summary": "지난 안내입니다. 당시 일정과 참여 조건은 원문에서 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-27",
+      "source": "web",
+      "source_url": "https://science.seoul.go.kr/board/normal/read?menuId=21&bbsId=1&searchSeq=3411&searchBbsCd=normal",
+      "source_name": "서울시립과학관",
+      "past": true
+    },
+    {
+      "id": "w36d9d5ed",
+      "title": "[교육] 2027년 겨울방학 교육프로그램 안내",
+      "type": "체험·캠프",
+      "tags": [
+        "과학/발명",
+        "체험/캠프"
+      ],
+      "target": "어린이·초등(원문 확인)",
+      "period": "게시일 2026-12-09 · 마감일 미확인",
+      "deadline": null,
+      "cost": "원문 확인",
+      "paid": false,
+      "vendor": false,
+      "how": "인천어린이과학관 누리집 온라인 예약(원문 확인)",
+      "org": "인천어린이과학관",
+      "link": "https://www.insiseol.or.kr/culture/icsmuseum/bbs/bbsMsgDetail.do?msg_seq=37172&bcd=notice",
+      "summary": "인천어린이과학관에 올라온 어린이·초등 대상 과학 교육·전시 안내예요. 운영 일정과 예약 방법은 원문에서 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-27",
+      "source": "web",
+      "source_url": "https://www.insiseol.or.kr/culture/icsmuseum/bbs/bbsMsgDetail.do?msg_seq=37172&bcd=notice",
+      "source_name": "인천어린이과학관"
     },
     {
       "id": "w38b7586b",
@@ -11175,6 +10460,54 @@
       "source_name": "화성시청 육아지원 안내"
     },
     {
+      "id": "w3aa62e55",
+      "title": "★★★ 제3회 화성시 도서관 축제 개최 알림 ★★★",
+      "type": "체험·캠프",
+      "tags": [
+        "글쓰기/독서",
+        "공연/전시"
+      ],
+      "target": "초등·시민(원문 확인)",
+      "period": "게시일 2026-08-07 · 마감일 미확인",
+      "deadline": null,
+      "cost": "무료",
+      "paid": false,
+      "vendor": false,
+      "how": "화성시립도서관 누리집 공지 확인(원문 확인)",
+      "org": "화성시립도서관",
+      "link": "https://www.hscitylib.or.kr/intro/bbs/20001/bbsPostDetail.do?postIdx=58941",
+      "summary": "지난 안내입니다. 당시 일정과 참여 조건은 원문에서 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-26",
+      "source": "web",
+      "source_url": "https://www.hscitylib.or.kr/intro/bbs/20001/bbsPostDetail.do?postIdx=58941",
+      "source_name": "화성시립도서관",
+      "past": true
+    },
+    {
+      "id": "w3ed45b49",
+      "title": "다함께돌봄(봉담6)센터 이용 아동 모집",
+      "type": "지원·혜택",
+      "tags": [
+        "지원/혜택"
+      ],
+      "target": "화성시 초등학생·어린이·청소년·가족(원문 확인)",
+      "period": "게시일 2026-11-03 · 마감일 미확인",
+      "deadline": null,
+      "cost": "무료",
+      "paid": false,
+      "vendor": false,
+      "how": "화성아이사랑키움 공지 원문 안내에 따라 신청",
+      "org": "화성특례시 화성아이사랑키움",
+      "link": "https://hsikium.hscity.go.kr/board/board_view.jsp?private_code=N2611031134390e5e64d6-6b5e-41b8-adb0-ce253da882ef",
+      "summary": "신청 기간과 현재 모집 여부는 원문에서 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-27",
+      "source": "web",
+      "source_url": "https://hsikium.hscity.go.kr/board/board_view.jsp?private_code=N2611031134390e5e64d6-6b5e-41b8-adb0-ce253da882ef",
+      "source_name": "화성아이사랑키움"
+    },
+    {
       "id": "w4153bbd2",
       "title": "국립중앙박물관 상설전시관 (무료)",
       "type": "공연·전시",
@@ -11198,6 +10531,56 @@
       "source_name": "국립중앙박물관"
     },
     {
+      "id": "w4290ffc8",
+      "title": "2026년 봄학기 교육프로그램 안내",
+      "type": "체험·캠프",
+      "tags": [
+        "과학/발명",
+        "체험/캠프"
+      ],
+      "target": "어린이·초등(원문 확인)",
+      "period": "게시일 2026-02-24 · 마감일 미확인",
+      "deadline": null,
+      "cost": "원문 확인",
+      "paid": false,
+      "vendor": false,
+      "how": "인천어린이과학관 누리집 온라인 예약(원문 확인)",
+      "org": "인천어린이과학관",
+      "link": "https://www.insiseol.or.kr/culture/icsmuseum/bbs/bbsMsgDetail.do?msg_seq=39&bcd=ics_edu",
+      "summary": "지난 안내입니다. 당시 일정과 참여 조건은 원문에서 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-27",
+      "source": "web",
+      "source_url": "https://www.insiseol.or.kr/culture/icsmuseum/bbs/bbsMsgDetail.do?msg_seq=39&bcd=ics_edu",
+      "source_name": "인천어린이과학관",
+      "past": true
+    },
+    {
+      "id": "w43f6b348",
+      "title": "2026년도 한국정보올림피아드 1차 대회 시스템 사용 가이드 공개 및 대회 시스템 체험 안내",
+      "type": "대회·공모전",
+      "tags": [
+        "체험/캠프",
+        "코딩/SW"
+      ],
+      "target": "초등·중·고등학생(전국)",
+      "period": "게시일 2026-04-30 · 마감일 미확인",
+      "deadline": null,
+      "cost": "원문 확인",
+      "paid": false,
+      "vendor": false,
+      "how": "한국정보올림피아드 누리집 온라인 접수(원문 확인)",
+      "org": "한국정보올림피아드",
+      "link": "https://koi.or.kr/notice/2026/04/30/koi-2026-contest1-contest-system.html",
+      "summary": "지난 안내입니다. 당시 일정과 참여 조건은 원문에서 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-26",
+      "source": "web",
+      "source_url": "https://koi.or.kr/notice/2026/04/30/koi-2026-contest1-contest-system.html",
+      "source_name": "한국정보올림피아드",
+      "past": true
+    },
+    {
       "id": "w4757967e",
       "title": "청소년상담1388 (전화·문자·웹채팅 24시간 무료 상담)",
       "type": "지원·혜택",
@@ -11219,6 +10602,30 @@
       "source": "web",
       "source_url": "https://www.bokjiro.go.kr/ssis-tbu/cms/pc/news/promotion/1307645_1118.html",
       "source_name": "복지로 안내"
+    },
+    {
+      "id": "w4cf0b711",
+      "title": "[SW공모전] 2차 온라인 예선심사 참가접수 및 유의사항 안내",
+      "type": "대회·공모전",
+      "tags": [
+        "코딩/SW"
+      ],
+      "target": "초·중·고(전국, 원문 확인)",
+      "period": "게시일 2026-07-10 · 마감일 미확인",
+      "deadline": null,
+      "cost": "원문 확인",
+      "paid": false,
+      "vendor": false,
+      "how": "한국코드페어 누리집 온라인 신청(원문 확인)",
+      "org": "한국코드페어",
+      "link": "https://kcf.or.kr/84/?idx=172341483&bmode=view",
+      "summary": "지난 안내입니다. 당시 일정과 참여 조건은 원문에서 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-27",
+      "source": "web",
+      "source_url": "https://kcf.or.kr/84/?idx=172341483&bmode=view",
+      "source_name": "한국코드페어",
+      "past": true
     },
     {
       "id": "w4da81373",
@@ -11289,6 +10696,55 @@
       "source": "web",
       "source_url": "https://hsmuseum.hscity.go.kr/hsMuseum/index.jsp",
       "source_name": "화성시역사박물관 누리집"
+    },
+    {
+      "id": "w54ed8e33",
+      "title": "2026년 여름방학 교육프로그램 안내",
+      "type": "체험·캠프",
+      "tags": [
+        "과학/발명",
+        "체험/캠프"
+      ],
+      "target": "어린이·초등(원문 확인)",
+      "period": "게시일 2026-06-26 · 마감일 미확인",
+      "deadline": null,
+      "cost": "원문 확인",
+      "paid": false,
+      "vendor": false,
+      "how": "인천어린이과학관 누리집 온라인 예약(원문 확인)",
+      "org": "인천어린이과학관",
+      "link": "https://www.insiseol.or.kr/culture/icsmuseum/bbs/bbsMsgDetail.do?msg_seq=40&bcd=ics_edu",
+      "summary": "지난 안내입니다. 당시 일정과 참여 조건은 원문에서 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-27",
+      "source": "web",
+      "source_url": "https://www.insiseol.or.kr/culture/icsmuseum/bbs/bbsMsgDetail.do?msg_seq=40&bcd=ics_edu",
+      "source_name": "인천어린이과학관",
+      "past": true
+    },
+    {
+      "id": "w574e378c",
+      "title": "[SW공부방] 프로그램 및 접수 및 운영 안내",
+      "type": "체험·캠프",
+      "tags": [
+        "코딩/SW"
+      ],
+      "target": "초·중·고(전국, 원문 확인)",
+      "period": "게시일 2026-06-25 · 마감일 미확인",
+      "deadline": null,
+      "cost": "원문 확인",
+      "paid": false,
+      "vendor": false,
+      "how": "한국코드페어 누리집 온라인 신청(원문 확인)",
+      "org": "한국코드페어",
+      "link": "https://kcf.or.kr/84/?idx=172000848&bmode=view",
+      "summary": "지난 안내입니다. 당시 일정과 참여 조건은 원문에서 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-27",
+      "source": "web",
+      "source_url": "https://kcf.or.kr/84/?idx=172000848&bmode=view",
+      "source_name": "한국코드페어",
+      "past": true
     },
     {
       "id": "w576f0f25",
@@ -11384,6 +10840,55 @@
       "source_name": "EBS"
     },
     {
+      "id": "w5f0cb086",
+      "title": "[리딩ON경기] 2026 경기 독서문화진흥 「다원 독서캠프」",
+      "type": "체험·캠프",
+      "tags": [
+        "글쓰기/독서",
+        "체험/캠프"
+      ],
+      "target": "초등·시민(원문 확인)",
+      "period": "게시일 2026-10-12 · 마감일 미확인",
+      "deadline": null,
+      "cost": "무료",
+      "paid": false,
+      "vendor": false,
+      "how": "화성시립도서관 누리집 공지 확인(원문 확인)",
+      "org": "화성시립도서관(화성)",
+      "link": "https://www.hscitylib.or.kr/intro/bbs/20001/bbsPostDetail.do?postIdx=60682",
+      "summary": "지난 안내입니다. 당시 일정과 참여 조건은 원문에서 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-26",
+      "source": "web",
+      "source_url": "https://www.hscitylib.or.kr/intro/bbs/20001/bbsPostDetail.do?postIdx=60682",
+      "source_name": "화성시립도서관",
+      "past": true
+    },
+    {
+      "id": "w5fa1991c",
+      "title": "2026 유소년 기초종목 생활체육 육상 페스티벌",
+      "type": "대회·공모전",
+      "tags": [
+        "체육"
+      ],
+      "target": "유소년·초등학생(경기도)",
+      "period": "게시일 2026-09-29 · 접수 종료 · 마감일 미확인",
+      "deadline": null,
+      "cost": "원문 확인",
+      "paid": false,
+      "vendor": false,
+      "how": "경기유소년생활체육대회 누리집 참가 신청(원문 확인)",
+      "org": "경기유소년생활체육대회",
+      "link": "https://www.ggyouthsports.or.kr/bbs/board.php?bo_table=cp_list&wr_id=12",
+      "summary": "지난 안내입니다. 당시 일정과 참여 조건은 원문에서 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-26",
+      "source": "web",
+      "source_url": "https://www.ggyouthsports.or.kr/bbs/board.php?bo_table=cp_list&wr_id=12",
+      "source_name": "경기유소년생활체육대회",
+      "past": true
+    },
+    {
       "id": "w634d8080",
       "title": "화성시 악기은행 (바이올린·첼로·기타·우쿨렐레 저렴 대여)",
       "type": "지원·혜택",
@@ -11406,6 +10911,30 @@
       "source": "web",
       "source_url": "https://www.hstree.org/foundation/mokdongInstrument.do",
       "source_name": "화성시인재육성재단 악기은행"
+    },
+    {
+      "id": "w673df12c",
+      "title": "2026년 화성특례시민 함께 읽는 책 독서감상문 공모전 공고",
+      "type": "대회·공모전",
+      "tags": [
+        "글쓰기/독서"
+      ],
+      "target": "초등·시민(원문 확인)",
+      "period": "게시일 2026-04-24 · 마감일 미확인",
+      "deadline": null,
+      "cost": "무료",
+      "paid": false,
+      "vendor": false,
+      "how": "화성시립도서관 누리집 공지 확인(원문 확인)",
+      "org": "화성시립도서관(화성)",
+      "link": "https://www.hscitylib.or.kr/intro/bbs/20001/bbsPostDetail.do?postIdx=55446",
+      "summary": "지난 안내입니다. 당시 일정과 참여 조건은 원문에서 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-26",
+      "source": "web",
+      "source_url": "https://www.hscitylib.or.kr/intro/bbs/20001/bbsPostDetail.do?postIdx=55446",
+      "source_name": "화성시립도서관",
+      "past": true
     },
     {
       "id": "w6c19b028",
@@ -11502,6 +11031,104 @@
       "source_name": "엔트리"
     },
     {
+      "id": "w77d529cd",
+      "title": "2027 동계방학캠프 (경기미래교육양평캠퍼스, 4박5일 영어캠프)",
+      "type": "체험·캠프",
+      "tags": [
+        "체험/캠프"
+      ],
+      "target": "초4~중3 (590명)",
+      "period": "모집 2026.11.30 10시부터 / 캠프 2027.1.11~2.26 중 6기 · 회차별 마감 확인",
+      "deadline": null,
+      "cost": "일반 60만원, 경기도민 40만원",
+      "paid": true,
+      "vendor": false,
+      "how": "경기도평생교육진흥원 누리집(gill.or.kr) 신청",
+      "org": "경기도평생교육진흥원",
+      "link": "https://www.gill.or.kr/gill/index.do",
+      "summary": "초4~중3이 원어민 강사와 영어로 생활하는 4박 5일 숙박 캠프예요. 2027년 1~2월에 6기로 열리고 경기도민은 40만 원이에요. 남은 자리는 누리집에서 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-22",
+      "source": "web",
+      "source_url": "https://www.gill.or.kr/gill/bbs/i-79/detail.do?ntt_sn=539",
+      "source_name": "경기도평생교육진흥원 보도자료"
+    },
+    {
+      "id": "w7821a950",
+      "title": "파주북소리책방 '곤충 찜질방' 워크숍 안내",
+      "type": "체험·캠프",
+      "tags": [
+        "글쓰기/독서",
+        "공연/전시"
+      ],
+      "target": "어린이·초등학생·가족(누구나 참여 가능, 원문 확인)",
+      "period": "게시일 2026-01-26 · 마감일 미확인",
+      "deadline": null,
+      "cost": "원문 확인",
+      "paid": false,
+      "vendor": false,
+      "how": "출판도시문화재단 누리집 공지 확인(원문 확인)",
+      "org": "출판도시문화재단",
+      "link": "https://www.pajubookcity.org/notice/view/653",
+      "summary": "지난 안내입니다. 당시 일정과 참여 조건은 원문에서 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-27",
+      "source": "web",
+      "source_url": "https://www.pajubookcity.org/notice/view/653",
+      "source_name": "출판도시문화재단",
+      "past": true
+    },
+    {
+      "id": "w7b90bcb9",
+      "title": "한국과학창의재단, 2026 클릭온 AI(구 온라인 코딩파티) 시즌1 개최",
+      "type": "체험·캠프",
+      "tags": [
+        "과학/발명",
+        "코딩/SW"
+      ],
+      "target": "초·중·고등학생·누구나(전국)",
+      "period": "게시일 2026-06-09 · 행사 종료 2026-07-07",
+      "deadline": null,
+      "cost": "무료",
+      "paid": false,
+      "vendor": false,
+      "how": "SW중심사회 포털 온라인 참여(원문 확인)",
+      "org": "SW중심사회(한국과학창의재단)",
+      "link": "https://www.software.kr/home/kor/board.do?menuPos=1&act=detail&idx=145244",
+      "summary": "지난 안내입니다. 당시 일정과 참여 조건은 원문에서 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-26",
+      "source": "web",
+      "source_url": "https://www.software.kr/home/kor/board.do?menuPos=1&act=detail&idx=145244",
+      "source_name": "SW중심사회",
+      "past": true
+    },
+    {
+      "id": "w7d7a0dd7",
+      "title": "[행사] DMZ세계문학페스타 2026",
+      "type": "체험·캠프",
+      "tags": [
+        "글쓰기/독서",
+        "공연/전시"
+      ],
+      "target": "어린이·초등학생·가족(누구나 참여 가능, 원문 확인)",
+      "period": "게시일 2026-03-19 · 마감일 미확인",
+      "deadline": null,
+      "cost": "원문 확인",
+      "paid": false,
+      "vendor": false,
+      "how": "출판도시문화재단 누리집 공지 확인(원문 확인)",
+      "org": "출판도시문화재단",
+      "link": "https://www.pajubookcity.org/notice/view/662",
+      "summary": "지난 안내입니다. 당시 일정과 참여 조건은 원문에서 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-27",
+      "source": "web",
+      "source_url": "https://www.pajubookcity.org/notice/view/662",
+      "source_name": "출판도시문화재단",
+      "past": true
+    },
+    {
       "id": "w850fb082",
       "title": "국회 어린이박물관 '우리가 만드는 국회 놀이터'",
       "type": "체험·캠프",
@@ -11546,6 +11173,53 @@
       "source": "web",
       "source_url": "https://www.bok.or.kr/museum/main/contents.do?menuNo=700783",
       "source_name": "한국은행"
+    },
+    {
+      "id": "w8d061492",
+      "title": "2027 생활체육지도 다목적체육관(거점형) 무료 수업 안내",
+      "type": "체험·캠프",
+      "tags": [
+        "체육"
+      ],
+      "target": "화성시민·학생(원문 확인)",
+      "period": "게시일 2026-11-02 · 마감일 미확인",
+      "deadline": null,
+      "cost": "무료",
+      "paid": false,
+      "vendor": false,
+      "how": "화성시체육회 공지사항 확인(원문 확인)",
+      "org": "화성시체육회",
+      "link": "https://hssports.hscity.go.kr/notice/notice_board/?mod=document&uid=5259",
+      "summary": "신청 기간과 현재 모집 여부는 원문에서 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-26",
+      "source": "web",
+      "source_url": "https://hssports.hscity.go.kr/notice/notice_board/?mod=document&uid=5259",
+      "source_name": "화성시체육회"
+    },
+    {
+      "id": "w8d61b31b",
+      "title": "제72회 전국과학전람회 개최 요강(정정 2026. 1. 9.)",
+      "type": "대회·공모전",
+      "tags": [
+        "과학/발명"
+      ],
+      "target": "초·중·고 학생(전국)",
+      "period": "게시일 2026-01-08 · 마감일 미확인",
+      "deadline": null,
+      "cost": "원문 확인",
+      "paid": false,
+      "vendor": false,
+      "how": "국립중앙과학관 개최 요강에 따라 시·도 예선 및 접수(원문 확인)",
+      "org": "국립중앙과학관",
+      "link": "https://www.science.go.kr/mps/1078/bbs/157/moveBbsNttDetail.do?nttSn=48778",
+      "summary": "이미 마감된 안내예요. 해마다 열리는 전국 규모 초·중·고 과학전람회이니, 내년 탐구 주제와 시·도 예선 요강을 미리 참고해 보세요.",
+      "pdfs": [],
+      "added": "2026-12-20",
+      "source": "web",
+      "source_url": "https://www.science.go.kr/mps/1078/bbs/157/moveBbsNttDetail.do?nttSn=48778",
+      "source_name": "국립중앙과학관",
+      "past": true
     },
     {
       "id": "w8eedaf65",
@@ -11617,6 +11291,29 @@
       "source_name": "화성시 통합예약시스템"
     },
     {
+      "id": "w933cbe2d",
+      "title": "2026년 다놀자! 동계방학캠프 (경기미래교육파주캠퍼스, 2박3일·4박5일)",
+      "type": "체험·캠프",
+      "tags": [
+        "체험/캠프"
+      ],
+      "target": "초등 4~6학년 (2026년 기준 2014~2016년생), 선착순 700명",
+      "period": "모집 2026.11.30 14시~선착순 마감 / 캠프 2027.1.4~2.26 · 회차별 마감 확인",
+      "deadline": null,
+      "cost": "유료(금액은 공고 첨부 확인, 경기도민·배려대상 할인)",
+      "paid": true,
+      "vendor": false,
+      "how": "경기도평생교육진흥원 누리집(gill.or.kr) 신청, 증빙서류 제출",
+      "org": "경기도평생교육진흥원 경기미래교육파주캠퍼스",
+      "link": "https://www.gill.or.kr/gill/pgm/i-81/evnt/front/detail.do?evnt_sn=1027",
+      "summary": "2015년생이 참여할 수 있는 파주 영어마을의 겨울방학 숙박 캠프예요. 2027년 1~2월에 열리고 선착순 마감 뒤에는 대기로 접수돼요. 경기도민은 할인돼요.",
+      "pdfs": [],
+      "added": "2026-12-22",
+      "source": "web",
+      "source_url": "https://www.gill.or.kr/gill/pgm/i-81/evnt/front/detail.do?evnt_sn=1027",
+      "source_name": "경기도평생교육진흥원 경기미래교육파주캠퍼스"
+    },
+    {
       "id": "w943867ef",
       "title": "경기도미술관 상설전시 《멈춰서서》",
       "type": "체험·캠프",
@@ -11638,6 +11335,54 @@
       "source": "web",
       "source_url": "https://gmoma.ggcf.kr/exhibitions/49",
       "source_name": "경기도미술관"
+    },
+    {
+      "id": "w99e4bc4e",
+      "title": "2026년 IP아카데미 청소년 대상 무료 지식재산 온라인 교육 과정 안내",
+      "type": "체험·캠프",
+      "tags": [
+        "과학/발명"
+      ],
+      "target": "초·중·고등학생(전국)",
+      "period": "게시일 2026-08-20 · 연중 상시 신청",
+      "deadline": null,
+      "cost": "무료",
+      "paid": false,
+      "vendor": false,
+      "how": "발명교육포털 누리집 안내 확인(원문 확인)",
+      "org": "발명교육포털(한국발명진흥회)",
+      "link": "https://www.ip-edu.net/home/kor/board.do?menuPos=135&act=detail&idx=61140",
+      "summary": "신청 기간과 현재 모집 여부는 원문에서 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-26",
+      "source": "web",
+      "source_url": "https://www.ip-edu.net/home/kor/board.do?menuPos=135&act=detail&idx=61140",
+      "source_name": "발명교육포털"
+    },
+    {
+      "id": "w9adcf6c9",
+      "title": "일일체험 프로그램 안내 (4D프레임, 3D펜, 유아미술)",
+      "type": "체험·캠프",
+      "tags": [
+        "예술",
+        "체험/캠프",
+        "과학/발명"
+      ],
+      "target": "어린이·초등(원문 확인)",
+      "period": "게시일 2026-12-02 · 마감일 미확인",
+      "deadline": null,
+      "cost": "원문 확인",
+      "paid": false,
+      "vendor": false,
+      "how": "인천어린이과학관 누리집 온라인 예약(원문 확인)",
+      "org": "인천어린이과학관",
+      "link": "https://www.insiseol.or.kr/culture/icsmuseum/bbs/bbsMsgDetail.do?msg_seq=42&bcd=ics_edu",
+      "summary": "신청 기간과 현재 모집 여부는 원문에서 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-27",
+      "source": "web",
+      "source_url": "https://www.insiseol.or.kr/culture/icsmuseum/bbs/bbsMsgDetail.do?msg_seq=42&bcd=ics_edu",
+      "source_name": "인천어린이과학관"
     },
     {
       "id": "w9ca3d0ce",
@@ -11802,6 +11547,56 @@
       "source_name": "경기도국민안전체험관"
     },
     {
+      "id": "wae871926",
+      "title": "2026년 공휴일(12월 25일) 전시연계프로그램 운영안내",
+      "type": "체험·캠프",
+      "tags": [
+        "공연/전시",
+        "과학/발명",
+        "체험/캠프"
+      ],
+      "target": "어린이·청소년·가족(원문 확인)",
+      "period": "게시일 2026-12-24 · 마감일 미확인",
+      "deadline": null,
+      "cost": "원문 확인",
+      "paid": false,
+      "vendor": false,
+      "how": "서울시립과학관 누리집 안내 참고 및 예약(원문 확인)",
+      "org": "서울시립과학관",
+      "link": "https://science.seoul.go.kr/board/normal/read?menuId=21&bbsId=1&searchSeq=3552&searchBbsCd=normal",
+      "summary": "지난 안내입니다. 당시 일정과 참여 조건은 원문에서 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-27",
+      "source": "web",
+      "source_url": "https://science.seoul.go.kr/board/normal/read?menuId=21&bbsId=1&searchSeq=3552&searchBbsCd=normal",
+      "source_name": "서울시립과학관",
+      "past": true
+    },
+    {
+      "id": "wae9cc626",
+      "title": "2026년 경기도청소년과학탐구대회 예선 문항(초등학교, 중학교, 고등학교 문항이 각각 다릅니다.)",
+      "type": "대회·공모전",
+      "tags": [
+        "과학/발명"
+      ],
+      "target": "초등학생(경기도)",
+      "period": "게시일 2026-05-28 · 마감일 미확인",
+      "deadline": null,
+      "cost": "무료",
+      "paid": false,
+      "vendor": false,
+      "how": "경기도교육청미래과학교육원 공지 및 소속 학교 안내 확인(원문 확인)",
+      "org": "경기도교육청미래과학교육원(융합과학교육부)",
+      "link": "https://www.gise.kr/gise/na/ntt/selectNttInfo.do?mi=10738&bbsId=6142&nttSn=1200388",
+      "summary": "이미 마감된 안내예요. 2026년 경기도청소년과학탐구대회 초등 예선 문항 자료가 올라와 있어 내년 대회를 준비하는 학생에게 유용한 참고 자료예요.",
+      "pdfs": [],
+      "added": "2026-12-20",
+      "source": "web",
+      "source_url": "https://www.gise.kr/gise/na/ntt/selectNttInfo.do?mi=10738&bbsId=6142&nttSn=1200388",
+      "source_name": "경기도교육청미래과학교육원",
+      "past": true
+    },
+    {
       "id": "wailearn4all",
       "title": "모두의 AI 배움터 챌린지형 콘텐츠",
       "type": "체험·캠프",
@@ -11941,6 +11736,31 @@
       "source": "web",
       "source_url": "https://aviation.or.kr/kor/contents/18",
       "source_name": "국립항공박물관"
+    },
+    {
+      "id": "wb6b01018",
+      "title": "[전시] 기획전시 <끌리는 과학, 자석의 모든 것> 개최",
+      "type": "체험·캠프",
+      "tags": [
+        "과학/발명",
+        "공연/전시",
+        "체험/캠프"
+      ],
+      "target": "어린이·초등(원문 확인)",
+      "period": "게시일 2026-10-29 · 마감일 미확인",
+      "deadline": null,
+      "cost": "원문 확인",
+      "paid": false,
+      "vendor": false,
+      "how": "인천어린이과학관 누리집 온라인 예약(원문 확인)",
+      "org": "인천어린이과학관",
+      "link": "https://www.insiseol.or.kr/culture/icsmuseum/bbs/bbsMsgDetail.do?msg_seq=37106&bcd=notice",
+      "summary": "신청 기간과 현재 모집 여부는 원문에서 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-27",
+      "source": "web",
+      "source_url": "https://www.insiseol.or.kr/culture/icsmuseum/bbs/bbsMsgDetail.do?msg_seq=37106&bcd=notice",
+      "source_name": "인천어린이과학관"
     },
     {
       "id": "wb88b036f",
@@ -12769,6 +12589,30 @@
       "past": false
     },
     {
+      "id": "wc0073431",
+      "title": "2026 유소년 기초종목 생활체육 수영대회",
+      "type": "대회·공모전",
+      "tags": [
+        "체육"
+      ],
+      "target": "유소년·초등학생(경기도)",
+      "period": "게시일 2026-10-14 · 접수 종료 · 마감일 미확인",
+      "deadline": null,
+      "cost": "원문 확인",
+      "paid": false,
+      "vendor": false,
+      "how": "경기유소년생활체육대회 누리집 참가 신청(원문 확인)",
+      "org": "경기유소년생활체육대회",
+      "link": "https://www.ggyouthsports.or.kr/bbs/board.php?bo_table=cp_list&wr_id=13",
+      "summary": "지난 안내입니다. 당시 일정과 참여 조건은 원문에서 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-26",
+      "source": "web",
+      "source_url": "https://www.ggyouthsports.or.kr/bbs/board.php?bo_table=cp_list&wr_id=13",
+      "source_name": "경기유소년생활체육대회",
+      "past": true
+    },
+    {
       "id": "wc8eeb921",
       "title": "국립과천과학관 천문대 별바라기(야간 관측)·태양 관측 및 천체투영관 연계 체험",
       "type": "체험·캠프",
@@ -12793,6 +12637,32 @@
       "source_name": "국립과천과학관 통합예약"
     },
     {
+      "id": "wc9d77c88",
+      "title": "화성시어린이문화센터 어린이 시그림 이벤트",
+      "type": "대회·공모전",
+      "tags": [
+        "예술",
+        "글쓰기/독서",
+        "체험/캠프"
+      ],
+      "target": "화성시 초등학생·어린이·청소년·가족(원문 확인)",
+      "period": "게시일 2026-09-16 · 마감일 미확인",
+      "deadline": null,
+      "cost": "원문 확인",
+      "paid": false,
+      "vendor": false,
+      "how": "화성아이사랑키움 공지 원문 안내에 따라 신청",
+      "org": "화성특례시 화성아이사랑키움",
+      "link": "https://hsikium.hscity.go.kr/board/board_view.jsp?private_code=N2609161602426b81d314-af55-43e9-a228-b5c84c6a2fc9",
+      "summary": "지난 안내입니다. 당시 일정과 참여 조건은 원문에서 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-27",
+      "source": "web",
+      "source_url": "https://hsikium.hscity.go.kr/board/board_view.jsp?private_code=N2609161602426b81d314-af55-43e9-a228-b5c84c6a2fc9",
+      "source_name": "화성아이사랑키움",
+      "past": true
+    },
+    {
       "id": "wcc069085",
       "title": "한국잡월드 청소년체험관 직업체험 (초5 이상 직업 체험)",
       "type": "체험·캠프",
@@ -12814,6 +12684,56 @@
       "source": "web",
       "source_url": "https://www.koreajobworld.or.kr/portal.do",
       "source_name": "한국잡월드"
+    },
+    {
+      "id": "wcc38988c",
+      "title": "[SW공부방] VOD 학습 과정 안내",
+      "type": "체험·캠프",
+      "tags": [
+        "코딩/SW"
+      ],
+      "target": "초·중·고(전국, 원문 확인)",
+      "period": "게시일 2026-08-03 · 마감일 미확인",
+      "deadline": null,
+      "cost": "원문 확인",
+      "paid": false,
+      "vendor": false,
+      "how": "한국코드페어 누리집 온라인 신청(원문 확인)",
+      "org": "한국코드페어",
+      "link": "https://kcf.or.kr/84/?idx=172848814&bmode=view",
+      "summary": "지난 안내입니다. 당시 일정과 참여 조건은 원문에서 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-27",
+      "source": "web",
+      "source_url": "https://kcf.or.kr/84/?idx=172848814&bmode=view",
+      "source_name": "한국코드페어",
+      "past": true
+    },
+    {
+      "id": "wcd0aa136",
+      "title": "2026년 신체활동을 통한 아동 심리정서 발달 촉진 프로그램 : 마음이 반짝! 몸이 활짝! 심리운동 놀이터 6차시 신청 안내",
+      "type": "체험·캠프",
+      "tags": [
+        "체육",
+        "지원/혜택",
+        "체험/캠프"
+      ],
+      "target": "화성시 아동·초등학생(원문 확인)",
+      "period": "게시일 2026-10-01 · 마감일 미확인",
+      "deadline": null,
+      "cost": "무료",
+      "paid": false,
+      "vendor": false,
+      "how": "화성시아동청소년정신건강복지센터 홈페이지 공지 원문 확인 후 신청",
+      "org": "화성시아동청소년정신건강복지센터",
+      "link": "https://www.hsmindstep.or.kr/page/notice.php?s_table=notice&aq_id=6229",
+      "summary": "지난 안내입니다. 당시 일정과 참여 조건은 원문에서 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-27",
+      "source": "web",
+      "source_url": "https://www.hsmindstep.or.kr/page/notice.php?s_table=notice&aq_id=6229",
+      "source_name": "화성시아동청소년정신건강복지센터",
+      "past": true
     },
     {
       "id": "wd641eb9c",
@@ -12886,6 +12806,30 @@
       "source_name": "스마트쉼센터"
     },
     {
+      "id": "wda0196d1",
+      "title": "제10대 화성시 어린이,청소년 의회 의원 모집",
+      "type": "체험·캠프",
+      "tags": [
+        "체험/캠프"
+      ],
+      "target": "화성시 초등학생·어린이·청소년·가족(원문 확인)",
+      "period": "게시일 2026-08-28 · 마감일 미확인",
+      "deadline": null,
+      "cost": "원문 확인",
+      "paid": false,
+      "vendor": false,
+      "how": "화성아이사랑키움 공지 원문 안내에 따라 신청",
+      "org": "화성특례시 화성아이사랑키움",
+      "link": "https://hsikium.hscity.go.kr/board/board_view.jsp?private_code=N2608281744433900b190-7ea8-42fe-8242-6a25294e786a",
+      "summary": "지난 안내입니다. 당시 일정과 참여 조건은 원문에서 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-27",
+      "source": "web",
+      "source_url": "https://hsikium.hscity.go.kr/board/board_view.jsp?private_code=N2608281744433900b190-7ea8-42fe-8242-6a25294e786a",
+      "source_name": "화성아이사랑키움",
+      "past": true
+    },
+    {
       "id": "wdd2ae299",
       "title": "화성특례시 대회·행사일정 (종목별 시장배·협회장배)",
       "type": "지원·혜택",
@@ -12907,6 +12851,30 @@
       "source": "web",
       "source_url": "https://hssports.hscity.go.kr/notice/schedule/",
       "source_name": "화성시체육회"
+    },
+    {
+      "id": "wddaa603f",
+      "title": "※ 한국코드페어 전체 일정 공지",
+      "type": "대회·공모전",
+      "tags": [
+        "코딩/SW"
+      ],
+      "target": "초·중·고(전국, 원문 확인)",
+      "period": "게시일 2026-06-24 · 마감일 미확인",
+      "deadline": null,
+      "cost": "원문 확인",
+      "paid": false,
+      "vendor": false,
+      "how": "한국코드페어 누리집 온라인 신청(원문 확인)",
+      "org": "한국코드페어",
+      "link": "https://kcf.or.kr/84/?idx=171991931&bmode=view",
+      "summary": "지난 안내입니다. 당시 일정과 참여 조건은 원문에서 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-27",
+      "source": "web",
+      "source_url": "https://kcf.or.kr/84/?idx=171991931&bmode=view",
+      "source_name": "한국코드페어",
+      "past": true
     },
     {
       "id": "we5966391",
@@ -12954,6 +12922,31 @@
       "source": "web",
       "source_url": "https://booking.kywa.or.kr/reservation/campReservationList.do?center=all",
       "source_name": "KYWA 통합예약"
+    },
+    {
+      "id": "wf0f66e74",
+      "title": "2026 한국만화박물관 기획전시 연계 체험 교육 프로그램 참여자 모집",
+      "type": "체험·캠프",
+      "tags": [
+        "공연/전시",
+        "체험/캠프"
+      ],
+      "target": "초등학생·청소년·가족(원문 확인)",
+      "period": "게시일 2026-09-23 · 마감일 미확인",
+      "deadline": null,
+      "cost": "원문 확인",
+      "paid": false,
+      "vendor": false,
+      "how": "한국만화영상진흥원 누리집 공지 확인 후 온라인 접수(원문 확인)",
+      "org": "한국만화영상진흥원",
+      "link": "https://www.komacon.kr/b_sys/index.asp?b_mode=view&b_code=4&b_sq=30753&s_cate=1",
+      "summary": "지난 안내입니다. 당시 일정과 참여 조건은 원문에서 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-27",
+      "source": "web",
+      "source_url": "https://www.komacon.kr/b_sys/index.asp?b_mode=view&b_code=4&b_sq=30753&s_cate=1",
+      "source_name": "한국만화영상진흥원",
+      "past": true
     },
     {
       "id": "wf88f07c6",
