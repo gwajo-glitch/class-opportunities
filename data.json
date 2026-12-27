@@ -27,6 +27,31 @@
       "past": true
     },
     {
+      "id": "w08607df9",
+      "title": "[2026년 특별전 연계 교육] 생일, 모두의 잔치",
+      "type": "체험·캠프",
+      "tags": [
+        "공연/전시",
+        "체험/캠프"
+      ],
+      "target": "초등학생 어린이 동반 가족",
+      "period": "접수 2025.12.3~2026.1.11(회차별 마감) / 교육 2026.1.12~1.30",
+      "deadline": "2026-01-11",
+      "cost": "무료",
+      "paid": false,
+      "vendor": false,
+      "how": "국립민속박물관 어린이박물관 누리집 사전 접수 후 추첨",
+      "org": "국립민속박물관 어린이박물관",
+      "link": "https://www.nfm.go.kr/kids/nfmkid/education/selectEducation.do?e_seq=13908",
+      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
+      "pdfs": [],
+      "added": "2026-12-26",
+      "source": "web",
+      "source_url": "https://www.nfm.go.kr/kids/nfmkid/education/selectEducation.do?e_seq=13908",
+      "source_name": "국립민속박물관 어린이박물관",
+      "past": true
+    },
+    {
       "id": "w4e7a7aa5",
       "title": "YTN·한국외국어대학교 청소년 영어토론대회 (제12회 초등학생 대회)",
       "type": "대회·공모전",
@@ -65,38 +90,13 @@
       "vendor": false,
       "how": "산림청 누리집 안내 참고",
       "org": "산림청",
-      "link": "https://www.forest.go.kr/kfsweb/cop/bbs/selectBoardArticle.do;jsessionid=2F6zxVJWyMDHi15yO8zcX7f9m0QYH9XRQPRoUJ1FaVtXW1STtj4MngzTuaW9UiBM.frswas02_servlet_engine5?nttId=3214945&bbsId=BBSMSTR_1032&mn=NKFS_04_01_02",
+      "link": "https://www.forest.go.kr/kfsweb/cop/bbs/selectBoardArticle.do?nttId=3214945&bbsId=BBSMSTR_1032&mn=NKFS_04_01_02",
       "summary": "산림청에서 연 공모전·대회예요. 2026년 1월 16일에 접수가 끝났고, 대상은 초등학생 및 12세 이하였어요. 내년 준비용으로 참고해 주세요.",
       "pdfs": [],
       "added": "2026-12-22",
       "source": "web",
       "source_url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=104108",
       "source_name": "위비티",
-      "past": true
-    },
-    {
-      "id": "w08607df9",
-      "title": "[2026년 특별전 연계 교육] 생일, 모두의 잔치",
-      "type": "체험·캠프",
-      "tags": [
-        "공연/전시",
-        "체험/캠프"
-      ],
-      "target": "초등학생 어린이 동반 가족",
-      "period": "2026.1.12~2026.1.30",
-      "deadline": "2026-01-30",
-      "cost": "원문 확인",
-      "paid": false,
-      "vendor": false,
-      "how": "국립민속박물관 어린이박물관 누리집 온라인 신청(원문 확인)",
-      "org": "국립민속박물관 어린이박물관",
-      "link": "https://www.nfm.go.kr/kids/nfmkid/education/selectEducation.do?e_seq=13908",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-26",
-      "source": "web",
-      "source_url": "https://www.nfm.go.kr/kids/nfmkid/education/selectEducation.do?e_seq=13908",
-      "source_name": "국립민속박물관 어린이박물관",
       "past": true
     },
     {
@@ -344,30 +344,6 @@
       "past": true
     },
     {
-      "id": "w3a0a3375",
-      "title": "제4회 나를 닮은 책 속의 얼굴 그림 공모전",
-      "type": "대회·공모전",
-      "tags": [
-        "예술"
-      ],
-      "target": "미취학~초등학생(고학년부 4~6학년)",
-      "period": "2026-02-26 ~ 2026-03-20 접수(지난 일정)",
-      "deadline": "2026-03-20",
-      "cost": "원문 확인",
-      "paid": false,
-      "vendor": false,
-      "how": "도서관 누리집 안내 참고",
-      "org": "국립어린이청소년도서관",
-      "link": "https://www.nlcy.go.kr/NLCY/contents/C40401000000.do?schM=view&page=1&viewCount=10&id=1121356&schBdcode&schGroupCode",
-      "summary": "국립어린이청소년도서관에서 연 공모전·대회예요. 2026년 3월 20일에 접수가 끝났고, 대상은 미취학~초등학생이었어요. 내년 준비용으로 참고해 주세요.",
-      "pdfs": [],
-      "added": "2026-12-22",
-      "source": "web",
-      "source_url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=105462",
-      "source_name": "위비티",
-      "past": true
-    },
-    {
       "id": "w47d932cc",
       "title": "현대리바트 제3회 꿈작소 ART 챌린지",
       "type": "대회·공모전",
@@ -388,6 +364,30 @@
       "added": "2026-12-22",
       "source": "web",
       "source_url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=104779",
+      "source_name": "위비티",
+      "past": true
+    },
+    {
+      "id": "w3a0a3375",
+      "title": "제4회 나를 닮은 책 속의 얼굴 그림 공모전",
+      "type": "대회·공모전",
+      "tags": [
+        "예술"
+      ],
+      "target": "미취학~초등학생(고학년부 4~6학년)",
+      "period": "2026-02-26 ~ 2026-03-25 접수(지난 일정)",
+      "deadline": "2026-03-25",
+      "cost": "무료",
+      "paid": false,
+      "vendor": false,
+      "how": "도서관 누리집 안내 참고",
+      "org": "국립어린이청소년도서관",
+      "link": "https://www.nlcy.go.kr/NLCY/contents/C40401000000.do?schM=view&page=1&viewCount=10&id=1121356&schBdcode&schGroupCode",
+      "summary": "국립어린이청소년도서관에서 연 공모전·대회예요. 2026년 3월 25일에 접수가 끝났고, 대상은 미취학~초등학생이었어요. 내년 준비용으로 참고해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-22",
+      "source": "web",
+      "source_url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=105462",
       "source_name": "위비티",
       "past": true
     },
@@ -430,7 +430,7 @@
       "vendor": false,
       "how": "대회 누리집 접수",
       "org": "대한의사협회",
-      "link": "https://www.ourbodykma.org/",
+      "link": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=105812",
       "summary": "대한의사협회에서 연 공모전·대회예요. 2026년 3월 31일에 접수가 끝났고, 대상은 초등 4~6학년·중학생이었어요. 내년 준비용으로 참고해 주세요.",
       "pdfs": [],
       "added": "2026-12-22",
@@ -609,6 +609,30 @@
       "past": true
     },
     {
+      "id": "w0cc8abc1",
+      "title": "2026 광명스피돔 인도어 오리엔티어링 전국대회 참가자 모집 안내",
+      "type": "대회·공모전",
+      "tags": [
+        "체육"
+      ],
+      "target": "초·중·고·유·청소년(전국, 원문 확인)",
+      "period": "신청 ~2026.4.19 · 대회 2026.4.25(토)",
+      "deadline": "2026-04-19",
+      "cost": "무료",
+      "paid": false,
+      "vendor": false,
+      "how": "스포츠강좌이용권 누리집 온라인 신청 또는 관할 행정복지센터 방문(원문 확인)",
+      "org": "국민체육진흥공단 스포츠강좌이용권",
+      "link": "https://svoucher.kspo.or.kr/svoucher/bbs/B0000051/view.do?nttId=63943&menuNo=20&topMenuNo=5",
+      "summary": "지난 안내입니다. 당시 일정과 참여 조건은 원문에서 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-26",
+      "source": "web",
+      "source_url": "https://svoucher.kspo.or.kr/svoucher/bbs/B0000051/view.do?nttId=63943&menuNo=20&topMenuNo=5",
+      "source_name": "스포츠강좌이용권",
+      "past": true
+    },
+    {
       "id": "w8e8cc5b4",
       "title": "[모집공고] 2026년 대한민국 학생창의력 챔피언대회 모집공고 (3.6~4.22)",
       "type": "대회·공모전",
@@ -783,10 +807,10 @@
       "tags": [
         "체험/캠프"
       ],
-      "target": "원문 확인",
+      "target": "어린이 및 가족",
       "period": "2026.5.2",
       "deadline": "2026-05-02",
-      "cost": "원문 확인",
+      "cost": "무료 (일부 사전예약 체험 10,000원)",
       "paid": false,
       "vendor": false,
       "how": "경기상상캠퍼스 누리집 및 지지씨멤버스에서 사전신청·관람 안내 확인(원문 확인)",
@@ -834,7 +858,7 @@
       "target": "전국 유치부~고등학생",
       "period": "2026-04-14 ~ 2026-05-08 접수(지난 일정)",
       "deadline": "2026-05-08",
-      "cost": "원문 확인",
+      "cost": "무료",
       "paid": false,
       "vendor": false,
       "how": "주최 누리집 신청",
@@ -869,30 +893,6 @@
       "added": "2026-12-22",
       "source": "web",
       "source_url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=105436",
-      "source_name": "위비티",
-      "past": true
-    },
-    {
-      "id": "w7a0b4d39",
-      "title": "교사·부모와 함께 생각하는 지구와 미래를 위한 원자력 이야기 어린이 그림 공모전",
-      "type": "대회·공모전",
-      "tags": [
-        "예술"
-      ],
-      "target": "전국 초등학생",
-      "period": "2026-02-27 ~ 2026-05-15 접수(지난 일정)",
-      "deadline": "2026-05-15",
-      "cost": "원문 확인",
-      "paid": false,
-      "vendor": false,
-      "how": "주최 누리집 공고 참고",
-      "org": "한국원자력연구원",
-      "link": "https://www.kaeri.re.kr/board/view?menuId=MENU00332&linkId=12843",
-      "summary": "한국원자력연구원에서 연 공모전·대회예요. 2026년 5월 15일에 접수가 끝났고, 대상은 전국 초등학생이었어요. 내년 준비용으로 참고해 주세요.",
-      "pdfs": [],
-      "added": "2026-12-22",
-      "source": "web",
-      "source_url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=105403",
       "source_name": "위비티",
       "past": true
     },
@@ -1323,7 +1323,7 @@
       "vendor": false,
       "how": "주최 누리집 안내 참고",
       "org": "한국예술문화단체총연합회 충주지회",
-      "link": "http://www.cjart.or.kr/cjart/커뮤니티/공지사항?action-value=5d401082de7d8e506814d9b75700e194&action=read",
+      "link": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=107621",
       "summary": "한국예술문화단체총연합회 충주지회에서 연 공모전·대회예요. 2026년 6월 19일에 접수가 끝났고, 대상은 전국 유아·초·중·고였어요. 내년 준비용으로 참고해 주세요.",
       "pdfs": [],
       "added": "2026-12-22",
@@ -1455,6 +1455,30 @@
       "past": true
     },
     {
+      "id": "w7a0b4d39",
+      "title": "교사·부모와 함께 생각하는 지구와 미래를 위한 원자력 이야기 어린이 그림 공모전",
+      "type": "대회·공모전",
+      "tags": [
+        "예술"
+      ],
+      "target": "전국 초등학생",
+      "period": "2026-02-27 ~ 2026-06-30 접수(기간연장, 지난 일정)",
+      "deadline": "2026-06-30",
+      "cost": "원문 확인",
+      "paid": false,
+      "vendor": false,
+      "how": "주최 누리집 공고 참고",
+      "org": "한국원자력연구원",
+      "link": "https://www.kaeri.re.kr/board/view?menuId=MENU00332&linkId=12843",
+      "summary": "한국원자력연구원에서 연 공모전·대회예요. 2026년 6월 30일에 접수가 끝났고(기간 연장), 대상은 전국 초등학생이었어요. 내년 준비용으로 참고해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-22",
+      "source": "web",
+      "source_url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=105403",
+      "source_name": "위비티",
+      "past": true
+    },
+    {
       "id": "w92c51e09",
       "title": "2026 대한민국 편지쓰기 공모전",
       "type": "대회·공모전",
@@ -1479,6 +1503,30 @@
       "past": true
     },
     {
+      "id": "wae9cc626",
+      "title": "2026년 경기도청소년과학탐구대회 예선 문항(초등학교, 중학교, 고등학교 문항이 각각 다릅니다.)",
+      "type": "대회·공모전",
+      "tags": [
+        "과학/발명"
+      ],
+      "target": "초등학생(경기도)",
+      "period": "예선 서류 제출 마감 2026.06.30 (게시일 2026-05-28)",
+      "deadline": "2026-06-30",
+      "cost": "무료",
+      "paid": false,
+      "vendor": false,
+      "how": "경기도교육청미래과학교육원 공지 및 소속 학교 안내 확인(원문 확인)",
+      "org": "경기도교육청미래과학교육원(융합과학교육부)",
+      "link": "https://www.gise.kr/gise/na/ntt/selectNttInfo.do?mi=10738&bbsId=6142&nttSn=1200388",
+      "summary": "이미 마감된 안내예요. 2026년 경기도청소년과학탐구대회 초등 예선 문항 자료가 올라와 있어 내년 대회를 준비하는 학생에게 유용한 참고 자료예요.",
+      "pdfs": [],
+      "added": "2026-12-20",
+      "source": "web",
+      "source_url": "https://www.gise.kr/gise/na/ntt/selectNttInfo.do?mi=10738&bbsId=6142&nttSn=1200388",
+      "source_name": "경기도교육청미래과학교육원",
+      "past": true
+    },
+    {
       "id": "wf2717bbb",
       "title": "2026 전국 청소년 e-스포츠대회 (화성시청소년수련관) - 지난 대회",
       "type": "대회·공모전",
@@ -1500,6 +1548,30 @@
       "source": "web",
       "source_url": "http://www.sportpeopletimes.com/news/articleView.html?idxno=30002",
       "source_name": "스포츠피플타임즈",
+      "past": true
+    },
+    {
+      "id": "we949c05c",
+      "title": "2026년 국립해양생물자원관 여름방학 '씨리얼 캠프'",
+      "type": "체험·캠프",
+      "tags": [
+        "체험/캠프"
+      ],
+      "target": "초등학생·중학생·가족(과정별)",
+      "period": "모집 2026.07.01~07.09 / 어린이 캠프 2026.07.29~07.31 (선착순)",
+      "deadline": "2026-07-09",
+      "cost": "139,000원/1인",
+      "paid": true,
+      "vendor": false,
+      "how": "국립해양생물자원관 누리집(지난 회차)",
+      "org": "국립해양생물자원관",
+      "link": "https://www.newscj.com/news/articleView.html?idxno=3411359",
+      "summary": "지난 여름의 해양생물 숙박 캠프예요. 내년 여름 준비용으로 참고하세요.",
+      "pdfs": [],
+      "added": "2026-12-22",
+      "source": "web",
+      "source_url": "https://www.newscj.com/news/articleView.html?idxno=3411359",
+      "source_name": "국립해양생물자원관",
       "past": true
     },
     {
@@ -1655,7 +1727,7 @@
       "tags": [
         "글쓰기/독서"
       ],
-      "target": "초등·시민(원문 확인)",
+      "target": "화성시민 (초등 4~6학년 · 청소년 · 일반)",
       "period": "게시일 2026-05-07 · 접수 마감 2026-07-13",
       "deadline": "2026-07-13",
       "cost": "무료",
@@ -1670,6 +1742,30 @@
       "source": "web",
       "source_url": "https://www.hscitylib.or.kr/intro/bbs/20001/bbsPostDetail.do?postIdx=56004",
       "source_name": "화성시립도서관",
+      "past": true
+    },
+    {
+      "id": "w58a05653",
+      "title": "2026 경기상상캠퍼스 포레스테이지 '아프리카 리듬과 열정을 AnyaFo!'",
+      "type": "체험·캠프",
+      "tags": [
+        "공연/전시"
+      ],
+      "target": "경기도민 및 가족",
+      "period": "접수 2026.7.7~7.16 · 공연 2026.7.18(토) 11:00/16:00",
+      "deadline": "2026-07-16",
+      "cost": "10,000원",
+      "paid": true,
+      "vendor": false,
+      "how": "경기상상캠퍼스 누리집 및 지지씨멤버스에서 사전신청·관람 안내 확인(원문 확인)",
+      "org": "경기상상캠퍼스",
+      "link": "https://sscampus.ggcf.kr/events/363",
+      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
+      "pdfs": [],
+      "added": "2026-12-27",
+      "source": "web",
+      "source_url": "https://sscampus.ggcf.kr/events/363",
+      "source_name": "경기상상캠퍼스",
       "past": true
     },
     {
@@ -1742,30 +1838,6 @@
       "source": "web",
       "source_url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=108639",
       "source_name": "위비티",
-      "past": true
-    },
-    {
-      "id": "w58a05653",
-      "title": "2026 경기상상캠퍼스 포레스테이지 '아프리카 리듬과 열정을 AnyaFo!'",
-      "type": "체험·캠프",
-      "tags": [
-        "공연/전시"
-      ],
-      "target": "원문 확인",
-      "period": "2026.7.18",
-      "deadline": "2026-07-18",
-      "cost": "원문 확인",
-      "paid": false,
-      "vendor": false,
-      "how": "경기상상캠퍼스 누리집 및 지지씨멤버스에서 사전신청·관람 안내 확인(원문 확인)",
-      "org": "경기상상캠퍼스",
-      "link": "https://sscampus.ggcf.kr/events/363",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-27",
-      "source": "web",
-      "source_url": "https://sscampus.ggcf.kr/events/363",
-      "source_name": "경기상상캠퍼스",
       "past": true
     },
     {
@@ -1890,6 +1962,30 @@
       "past": true
     },
     {
+      "id": "w4cf0b711",
+      "title": "[SW공모전] 2차 온라인 예선심사 참가접수 및 유의사항 안내",
+      "type": "대회·공모전",
+      "tags": [
+        "코딩/SW"
+      ],
+      "target": "초·중·고(전국, 원문 확인)",
+      "period": "제출 2026.7.13~7.26 23:59 (게시 2026-07-10)",
+      "deadline": "2026-07-26",
+      "cost": "원문 확인",
+      "paid": false,
+      "vendor": false,
+      "how": "한국코드페어 누리집 온라인 신청(원문 확인)",
+      "org": "한국코드페어",
+      "link": "https://kcf.or.kr/84/?idx=172341483&bmode=view",
+      "summary": "지난 안내입니다. 당시 일정과 참여 조건은 원문에서 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-27",
+      "source": "web",
+      "source_url": "https://kcf.or.kr/84/?idx=172341483&bmode=view",
+      "source_name": "한국코드페어",
+      "past": true
+    },
+    {
       "id": "w127f439c",
       "title": "[과천] 향기로 그리는 여름 미술관",
       "type": "체험·캠프",
@@ -1948,7 +2044,7 @@
       "target": "초·중·고 학생 및 같은 나이, 대학생(개인 또는 3인 이내 팀) 영상",
       "period": "2026-05-26 ~ 2026-07-31 접수(지난 일정)",
       "deadline": "2026-07-31",
-      "cost": "원문 확인",
+      "cost": "무료",
       "paid": false,
       "vendor": false,
       "how": "주최 누리집 접수",
@@ -1987,30 +2083,6 @@
       "past": true
     },
     {
-      "id": "we949c05c",
-      "title": "2026년 국립해양생물자원관 여름방학 '씨리얼 캠프'",
-      "type": "체험·캠프",
-      "tags": [
-        "체험/캠프"
-      ],
-      "target": "초등학생·중학생·가족(과정별)",
-      "period": "어린이 캠프 2026.7.29~31 (선착순, 지난 회차)",
-      "deadline": "2026-07-31",
-      "cost": "139,000원/1인",
-      "paid": true,
-      "vendor": false,
-      "how": "국립해양생물자원관 누리집(지난 회차)",
-      "org": "국립해양생물자원관",
-      "link": "https://www.newscj.com/news/articleView.html?idxno=3411359",
-      "summary": "지난 여름의 해양생물 숙박 캠프예요. 내년 여름 준비용으로 참고하세요.",
-      "pdfs": [],
-      "added": "2026-12-22",
-      "source": "web",
-      "source_url": "https://www.newscj.com/news/articleView.html?idxno=3411359",
-      "source_name": "국립해양생물자원관",
-      "past": true
-    },
-    {
       "id": "w10cb07ba",
       "title": "[과천] 촉촉! 미술관 촉감 지도",
       "type": "체험·캠프",
@@ -2021,7 +2093,7 @@
       "target": "유아(만5~6세), 초등(1~6학년) 포함 가족",
       "period": "2026.7.22~2026.8.5",
       "deadline": "2026-08-05",
-      "cost": "무료",
+      "cost": "무료(보호자 전시 관람권 3,000원 별도)",
       "paid": false,
       "vendor": false,
       "how": "국립현대미술관 누리집 온라인 사전 예약(원문 확인)",
@@ -2117,7 +2189,7 @@
         "체험/캠프"
       ],
       "target": "어린이",
-      "period": "2026.7.22~2026.8.8",
+      "period": "접수 2026.7.22~8.8 · 교육 2026.8.5~8.9",
       "deadline": "2026-08-08",
       "cost": "6,000원",
       "paid": true,
@@ -2191,7 +2263,7 @@
       "target": "초등학생 1~6학년",
       "period": "2026.7.30~2026.8.9",
       "deadline": "2026-08-09",
-      "cost": "원문 확인",
+      "cost": "무료",
       "paid": false,
       "vendor": false,
       "how": "경기도박물관 누리집에서 신청·관람 안내 확인(원문 확인)",
@@ -2203,6 +2275,31 @@
       "source": "web",
       "source_url": "https://musenet.ggcf.kr/edus/403",
       "source_name": "경기도박물관",
+      "past": true
+    },
+    {
+      "id": "w1bc0c141",
+      "title": "2026년 여름방학 미래인재과학교실 운영 안내",
+      "type": "체험·캠프",
+      "tags": [
+        "과학/발명",
+        "체험/캠프"
+      ],
+      "target": "유아(5세 2020년생) ~ 중학생 또는 동일 연령",
+      "period": "교육 2026.7.28~2026.8.14 · 접수 7월 15일~",
+      "deadline": "2026-08-10",
+      "cost": "유아 43,000원 / 초·중등 72,000원",
+      "paid": true,
+      "vendor": false,
+      "how": "국립중앙과학관 통합예약 누리집에서 접수(원문 확인)",
+      "org": "국립중앙과학관",
+      "link": "https://www.science.go.kr/mps/1093/bbs/163/moveBbsNttDetail.do?nttSn=49116",
+      "summary": "이미 마감된 안내예요. 대전 국립중앙과학관에서 해마다 여름방학에 여는 과학교실이니, 내년 여름방학 일정을 미리 참고해 보세요.",
+      "pdfs": [],
+      "added": "2026-12-20",
+      "source": "web",
+      "source_url": "https://www.science.go.kr/mps/1093/bbs/163/moveBbsNttDetail.do?nttSn=49116",
+      "source_name": "국립중앙과학관",
       "past": true
     },
     {
@@ -2230,52 +2327,27 @@
       "past": true
     },
     {
-      "id": "w8ecbb0ed",
-      "title": "2026 화성 퓨처캠프 (AI·로봇 2박3일)",
+      "id": "w728254e7",
+      "title": "2026 경기상상캠퍼스 포레스테이지 '걸리버여행기: 줌 인 아웃'",
       "type": "체험·캠프",
       "tags": [
-        "체험/캠프"
+        "공연/전시"
       ],
-      "target": "화성 관내 초등 5~6학년 40명",
-      "period": "2026.8.11~13 (지난 회차)",
-      "deadline": "2026-08-13",
-      "cost": "원문 확인",
-      "paid": false,
-      "vendor": false,
-      "how": "화성시청소년수련관 모집(지난 회차)",
-      "org": "화성시여성가족청소년재단 화성시청소년수련관",
-      "link": "https://goldentimes.kr/1184993",
-      "summary": "지난 여름 화성 초5~6이 참여한 AI·로봇 2박3일 캠프예요. 올여름에도 관심이 있다면 수련관 공지를 살펴보세요. 지난 일정이에요.",
-      "pdfs": [],
-      "added": "2026-12-22",
-      "source": "web",
-      "source_url": "https://goldentimes.kr/1184993",
-      "source_name": "골든타임즈",
-      "past": true
-    },
-    {
-      "id": "w1bc0c141",
-      "title": "2026년 여름방학 미래인재과학교실 운영 안내",
-      "type": "체험·캠프",
-      "tags": [
-        "과학/발명",
-        "체험/캠프"
-      ],
-      "target": "유아(5세 2020년생) ~ 중학생 또는 동일 연령",
-      "period": "교육 2026.7.28~2026.8.14 · 접수 7월 15일~",
+      "target": "경기도민 및 가족",
+      "period": "접수 2026.8.4~8.14 · 공연 2026.8.15~8.16 15:00",
       "deadline": "2026-08-14",
-      "cost": "원문 확인",
-      "paid": false,
+      "cost": "10,000원",
+      "paid": true,
       "vendor": false,
-      "how": "국립중앙과학관 통합예약 누리집에서 접수(원문 확인)",
-      "org": "국립중앙과학관",
-      "link": "https://www.science.go.kr/mps/1093/bbs/163/moveBbsNttDetail.do?nttSn=49116",
-      "summary": "이미 마감된 안내예요. 대전 국립중앙과학관에서 해마다 여름방학에 여는 과학교실이니, 내년 여름방학 일정을 미리 참고해 보세요.",
+      "how": "경기상상캠퍼스 누리집 및 지지씨멤버스에서 사전신청·관람 안내 확인(원문 확인)",
+      "org": "경기상상캠퍼스",
+      "link": "https://sscampus.ggcf.kr/events/367",
+      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
       "pdfs": [],
-      "added": "2026-12-20",
+      "added": "2026-12-27",
       "source": "web",
-      "source_url": "https://www.science.go.kr/mps/1093/bbs/163/moveBbsNttDetail.do?nttSn=49116",
-      "source_name": "국립중앙과학관",
+      "source_url": "https://sscampus.ggcf.kr/events/367",
+      "source_name": "경기상상캠퍼스",
       "past": true
     },
     {
@@ -2334,7 +2406,7 @@
       "tags": [
         "글쓰기/독서"
       ],
-      "target": "초등학생(5~6학년부)",
+      "target": "초등학생(저1~2·중3~4·고5~6학년부)",
       "period": "2026년 7월 1일 ~ 8월 15일",
       "deadline": "2026-08-15",
       "cost": "원문 확인(참가비 안내 없음)",
@@ -2400,30 +2472,6 @@
       "past": true
     },
     {
-      "id": "w728254e7",
-      "title": "2026 경기상상캠퍼스 포레스테이지 '걸리버여행기: 줌 인 아웃'",
-      "type": "체험·캠프",
-      "tags": [
-        "공연/전시"
-      ],
-      "target": "원문 확인",
-      "period": "2026.8.15~2026.8.16",
-      "deadline": "2026-08-16",
-      "cost": "원문 확인",
-      "paid": false,
-      "vendor": false,
-      "how": "경기상상캠퍼스 누리집 및 지지씨멤버스에서 사전신청·관람 안내 확인(원문 확인)",
-      "org": "경기상상캠퍼스",
-      "link": "https://sscampus.ggcf.kr/events/367",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-27",
-      "source": "web",
-      "source_url": "https://sscampus.ggcf.kr/events/367",
-      "source_name": "경기상상캠퍼스",
-      "past": true
-    },
-    {
       "id": "w343a9cfd",
       "title": "제27회 전국학생만화공모전",
       "type": "대회·공모전",
@@ -2433,7 +2481,7 @@
       "target": "전국 초·중·고 재학생 및 학교 밖 청소년(만화)",
       "period": "2026-07-20 ~ 2026-08-17 접수(지난 일정)",
       "deadline": "2026-08-17",
-      "cost": "원문 확인",
+      "cost": "무료",
       "paid": false,
       "vendor": false,
       "how": "주최 누리집 안내 참고",
@@ -2454,7 +2502,7 @@
       "tags": [
         "예술"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "13세 이하 미취학 아동·초등학생 (국내 거주자)",
       "period": "접수 2026.8.4~2026.8.20",
       "deadline": "2026-08-20",
       "cost": "원문 확인",
@@ -2601,7 +2649,7 @@
       "tags": [
         "예술"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "5~13세 어린이",
       "period": "접수 2026.8.1~2026.8.23",
       "deadline": "2026-08-23",
       "cost": "원문 확인",
@@ -2674,10 +2722,10 @@
       "tags": [
         "예술"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "전국 유아·유치부(2022.1.1 이전 출생) 및 초등 전학년 (총 160명)",
       "period": "접수 2026.8.10~2026.8.28",
       "deadline": "2026-08-28",
-      "cost": "원문 확인",
+      "cost": "무료",
       "paid": false,
       "vendor": false,
       "how": "주최 측 공고에 따라 접수(원문 확인)",
@@ -2765,27 +2813,27 @@
       "past": true
     },
     {
-      "id": "w4bc27dc1",
-      "title": "2026 GOYANG Youth Media Contest 전국 청소년 영상 공모전",
+      "id": "w312b0a1f",
+      "title": "2026 경기도 유소년 기초종목 생활체육 체조 대회",
       "type": "대회·공모전",
       "tags": [
-        "예술"
+        "체육"
       ],
-      "target": "만 19세 미만(초등부문 1~6학년)",
-      "period": "2026-06-15 ~ 2026-08-31 접수(지난 일정)",
+      "target": "유소년·초등학생(경기도)",
+      "period": "접수 ~2026.8.31 23:55 · 대회 2026.9.12~9.13",
       "deadline": "2026-08-31",
       "cost": "원문 확인",
       "paid": false,
       "vendor": false,
-      "how": "주최 누리집 접수",
-      "org": "중부대학교 고양창의캠퍼스",
-      "link": "https://www.joongbu-gyvc.com/joongbugyvc/gyvc7_1/12",
-      "summary": "중부대학교 고양창의캠퍼스에서 연 공모전·대회예요. 2026년 8월 31일에 접수가 끝났고, 대상은 만 19세 미만이었어요. 내년 준비용으로 참고해 주세요.",
+      "how": "경기유소년생활체육대회 누리집 참가 신청(원문 확인)",
+      "org": "경기유소년생활체육대회",
+      "link": "https://www.ggyouthsports.or.kr/bbs/board.php?bo_table=cp_list&wr_id=11",
+      "summary": "지난 안내입니다. 당시 일정과 참여 조건은 원문에서 확인해 주세요.",
       "pdfs": [],
-      "added": "2026-12-22",
+      "added": "2026-12-26",
       "source": "web",
-      "source_url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=108214",
-      "source_name": "위비티",
+      "source_url": "https://www.ggyouthsports.or.kr/bbs/board.php?bo_table=cp_list&wr_id=11",
+      "source_name": "경기유소년생활체육대회",
       "past": true
     },
     {
@@ -2795,7 +2843,7 @@
       "tags": [
         "글쓰기/독서"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "초·중·고등학생 및 동 연령대 어린이·청소년",
       "period": "접수 2026.6.24~2026.8.31",
       "deadline": "2026-08-31",
       "cost": "원문 확인",
@@ -2844,7 +2892,7 @@
       "tags": [
         "글쓰기/독서"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "청소년(초·중·고) 및 일반 시민",
       "period": "접수 2026.8.3~2026.8.31",
       "deadline": "2026-08-31",
       "cost": "원문 확인",
@@ -2893,7 +2941,7 @@
         "체험/캠프"
       ],
       "target": "어린이",
-      "period": "2026.7.29~2026.9.4",
+      "period": "접수 2026.7.29~9.4 · 교육 2026.8.15~9.5(토)",
       "deadline": "2026-09-04",
       "cost": "6,000원",
       "paid": true,
@@ -2916,7 +2964,7 @@
       "tags": [
         "예술"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "전국 초·중·고등학생 및 동 연령 학교 밖 청소년",
       "period": "접수 2026.8.3~2026.9.4",
       "deadline": "2026-09-04",
       "cost": "원문 확인",
@@ -2965,10 +3013,10 @@
       "tags": [
         "체험/캠프"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "유치부·초등부·중·고등부 (학교 밖 청소년 포함)",
       "period": "접수 2026.8.10~2026.9.5",
       "deadline": "2026-09-05",
-      "cost": "원문 확인",
+      "cost": "무료",
       "paid": false,
       "vendor": false,
       "how": "주최 측 공고에 따라 접수(원문 확인)",
@@ -2989,7 +3037,7 @@
       "tags": [
         "코딩/SW"
       ],
-      "target": "초·중·고등학생(전국)",
+      "target": "전국 중·고등학생(초등 제외)",
       "period": "게시일 2026-08-10 · 접수 마감 2026-09-07 23:59",
       "deadline": "2026-09-07",
       "cost": "무료",
@@ -3013,7 +3061,7 @@
       "tags": [
         "글쓰기/독서"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "전국 및 재외한국학교·한글학교 초등학생",
       "period": "접수 2026.8.24~2026.9.10",
       "deadline": "2026-09-10",
       "cost": "원문 확인",
@@ -3037,7 +3085,7 @@
       "tags": [
         "예술"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "전국 유·초·중·고 재학생 및 동 연령 청소년",
       "period": "접수 2026.8.10~2026.9.11",
       "deadline": "2026-09-11",
       "cost": "원문 확인",
@@ -3153,6 +3201,30 @@
       "past": true
     },
     {
+      "id": "w4bc27dc1",
+      "title": "2026 GOYANG Youth Media Contest 전국 청소년 영상 공모전",
+      "type": "대회·공모전",
+      "tags": [
+        "예술"
+      ],
+      "target": "만 19세 미만(초등부문 1~6학년)",
+      "period": "2026-06-15 ~ 2026-09-15 접수(기간연장, 지난 일정)",
+      "deadline": "2026-09-15",
+      "cost": "원문 확인",
+      "paid": false,
+      "vendor": false,
+      "how": "주최 누리집 접수",
+      "org": "중부대학교 고양창의캠퍼스",
+      "link": "https://www.joongbu-gyvc.com/joongbugyvc/gyvc7_1/12",
+      "summary": "중부대학교 고양창의캠퍼스에서 연 공모전·대회예요. 2026년 9월 15일에 접수가 끝났고(기간 연장), 대상은 만 19세 미만(초등부문 1~6학년)이었어요. 내년 준비용으로 참고해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-22",
+      "source": "web",
+      "source_url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=108214",
+      "source_name": "위비티",
+      "past": true
+    },
+    {
       "id": "w85b2d8c5",
       "title": "제34회 세계물의 날 기념 제29회 전국학생 물사랑 환경미술대회",
       "type": "대회·공모전",
@@ -3177,13 +3249,38 @@
       "past": true
     },
     {
+      "id": "waf2169ed",
+      "title": "숲숲학교 | 숲의 문장들 2: 가을, 문장을 거두는 숲",
+      "type": "체험·캠프",
+      "tags": [
+        "글쓰기/독서",
+        "체험/캠프"
+      ],
+      "target": "성인 (만 18세 이상)",
+      "period": "접수 2026.8.30~9.17 · 교육 2026.9.20~11.22(일 10회)",
+      "deadline": "2026-09-17",
+      "cost": "50,000원",
+      "paid": true,
+      "vendor": false,
+      "how": "경기상상캠퍼스 누리집 및 지지씨멤버스에서 사전신청·관람 안내 확인(원문 확인)",
+      "org": "경기상상캠퍼스",
+      "link": "https://sscampus.ggcf.kr/edus/1770",
+      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
+      "pdfs": [],
+      "added": "2026-12-27",
+      "source": "web",
+      "source_url": "https://sscampus.ggcf.kr/edus/1770",
+      "source_name": "경기상상캠퍼스",
+      "past": true
+    },
+    {
       "id": "wbbc337f6",
       "title": "2026 AAF 제8회 2026 알파아트페스티벌",
       "type": "대회·공모전",
       "tags": [
         "예술"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "전국 초등학생",
       "period": "접수 2026.8.17~2026.9.17",
       "deadline": "2026-09-17",
       "cost": "원문 확인",
@@ -3232,10 +3329,10 @@
         "코딩/SW",
         "체험/캠프"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "전국 초등 4~6학년 (선착순 40명)",
       "period": "접수 2026.8.19~2026.9.18",
       "deadline": "2026-09-18",
-      "cost": "원문 확인",
+      "cost": "무료",
       "paid": false,
       "vendor": false,
       "how": "주최 측 공고에 따라 접수(원문 확인)",
@@ -3256,10 +3353,10 @@
       "tags": [
         "예술"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "전국 유아(만 3세~취학 전)·초등학생",
       "period": "접수 2026.8.13~2026.9.19",
       "deadline": "2026-09-19",
-      "cost": "원문 확인",
+      "cost": "무료",
       "paid": false,
       "vendor": false,
       "how": "주최 측 공고에 따라 접수(원문 확인)",
@@ -3280,10 +3377,10 @@
       "tags": [
         "글쓰기/독서"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "전국 유아(만 3세~취학 전)·초등학생",
       "period": "접수 2026.8.13~2026.9.19",
       "deadline": "2026-09-19",
-      "cost": "원문 확인",
+      "cost": "무료",
       "paid": false,
       "vendor": false,
       "how": "주최 측 공고에 따라 접수(원문 확인)",
@@ -3322,13 +3419,38 @@
       "past": true
     },
     {
+      "id": "w524c97bb",
+      "title": "2026년 화성시 역사박물관 추석 프로그램",
+      "type": "체험·캠프",
+      "tags": [
+        "체험/캠프",
+        "공연/전시"
+      ],
+      "target": "초등학생·가족(관람객 누구나)",
+      "period": "신청 2026.9.12~9.23 · 행사 2026.9.24, 26, 27",
+      "deadline": "2026-09-23",
+      "cost": "무료",
+      "paid": false,
+      "vendor": false,
+      "how": "매년 추석 약 2주 전 화성시통합예약시스템 선착순 접수 및 현장 자율참여",
+      "org": "화성시역사박물관",
+      "link": "https://hsmuseum.hscity.go.kr/hsMuseum/comunity/comu1_view.jsp?private_code=5f6edabf2813934237c393a0b2589fdc",
+      "summary": "[지난 행사 참고] 화성시 역사박물관에서 추석을 맞아 무료 전통문화 공연·만들기 체험과 전시실 미션 활동을 운영했어요. 올해 행사는 종료되었지만 매년 추석 연휴 무렵 무료로 열리니 내년 추석 일정 참고용으로 살펴보세요.",
+      "pdfs": [],
+      "added": "2026-12-20",
+      "source": "web",
+      "source_url": "https://hsmuseum.hscity.go.kr/hsMuseum/comunity/comu1_view.jsp?private_code=5f6edabf2813934237c393a0b2589fdc",
+      "source_name": "화성시역사박물관",
+      "past": true
+    },
+    {
       "id": "w671b53d4",
       "title": "2026 미래치안 국제 청소년 짤막영화제 작품공모전",
       "type": "대회·공모전",
       "tags": [
         "예술"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "국내외 만 7~18세 청소년 (초·중·고, 홈스쿨링·대안교육 포함, 개인 또는 4인 이하 팀)",
       "period": "접수 2026.9.7~2026.9.23",
       "deadline": "2026-09-23",
       "cost": "원문 확인",
@@ -3352,7 +3474,7 @@
       "tags": [
         "예술"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "어린이·청소년 (개인 또는 팀, 전문 가수 제외)",
       "period": "접수 2026.8.25~2026.9.25",
       "deadline": "2026-09-25",
       "cost": "원문 확인",
@@ -3377,7 +3499,7 @@
         "체험/캠프"
       ],
       "target": "어린이",
-      "period": "2026.7.29~2026.9.26",
+      "period": "접수 2026.7.29~9.26 · 교육 2026.8.30~9.27(일)",
       "deadline": "2026-09-26",
       "cost": "6,000원",
       "paid": true,
@@ -3426,7 +3548,7 @@
       "tags": [
         "체험/캠프"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "전국 초등 5~6학년·중등 1~3학년",
       "period": "접수 2026.9.1~2026.9.27",
       "deadline": "2026-09-27",
       "cost": "원문 확인",
@@ -3441,31 +3563,6 @@
       "source": "web",
       "source_url": "https://www.wevity.com/?c=find&s=1&gub=2&cidx=31&gbn=view&ix=110807",
       "source_name": "위비티",
-      "past": true
-    },
-    {
-      "id": "w524c97bb",
-      "title": "2026년 화성시 역사박물관 추석 프로그램",
-      "type": "체험·캠프",
-      "tags": [
-        "체험/캠프",
-        "공연/전시"
-      ],
-      "target": "초등학생·가족(관람객 누구나)",
-      "period": "2026.09.24 ~ 2026.09.27 (종료 · 내년 추석 참고)",
-      "deadline": "2026-09-27",
-      "cost": "무료",
-      "paid": false,
-      "vendor": false,
-      "how": "매년 추석 약 2주 전 화성시통합예약시스템 선착순 접수 및 현장 자율참여",
-      "org": "화성시역사박물관",
-      "link": "https://hsmuseum.hscity.go.kr/hsMuseum/comunity/comu1_view.jsp?private_code=5f6edabf2813934237c393a0b2589fdc",
-      "summary": "[지난 행사 참고] 화성시 역사박물관에서 추석을 맞아 무료 전통문화 공연·만들기 체험과 전시실 미션 활동을 운영했어요. 올해 행사는 종료되었지만 매년 추석 연휴 무렵 무료로 열리니 내년 추석 일정 참고용으로 살펴보세요.",
-      "pdfs": [],
-      "added": "2026-12-20",
-      "source": "web",
-      "source_url": "https://hsmuseum.hscity.go.kr/hsMuseum/comunity/comu1_view.jsp?private_code=5f6edabf2813934237c393a0b2589fdc",
-      "source_name": "화성시역사박물관",
       "past": true
     },
     {
@@ -3499,7 +3596,7 @@
       "tags": [
         "글쓰기/독서"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "전국 초등학생 및 동 연령 어린이",
       "period": "접수 2026.9.11~2026.9.27",
       "deadline": "2026-09-27",
       "cost": "원문 확인",
@@ -3620,7 +3717,7 @@
       "tags": [
         "예술"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "전국 초등학생 및 동 연령 어린이 (저 1~3·고 4~6학년)",
       "period": "접수 2026.8.24~2026.9.30",
       "deadline": "2026-09-30",
       "cost": "원문 확인",
@@ -3647,7 +3744,7 @@
       "target": "유치부·초등부(고학년 4~6학년)",
       "period": "2026-06-15 ~ 2026-09-30 접수(지난 일정)",
       "deadline": "2026-09-30",
-      "cost": "원문 확인",
+      "cost": "무료",
       "paid": false,
       "vendor": false,
       "how": "작품 사진을 대회 누리집에 제출",
@@ -3668,7 +3765,7 @@
       "tags": [
         "글쓰기/독서"
       ],
-      "target": "전국 초등학생(고학년부 4~6학년)",
+      "target": "전국 초등학생(대안학교 포함, 저1~3·고4~6학년)",
       "period": "2026년 6월 1일 ~ 9월 30일 17시",
       "deadline": "2026-09-30",
       "cost": "원문 확인(참가비 안내 없음)",
@@ -3862,7 +3959,7 @@
       "tags": [
         "예술"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "청소년·가족(청소년 포함) 등 모든 국민 (만 14세 미만 법정대리인 동의 필수)",
       "period": "접수 2026.9.1~2026.10.5",
       "deadline": "2026-10-05",
       "cost": "원문 확인",
@@ -3886,7 +3983,7 @@
       "tags": [
         "예술"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "초등부·중·고등부",
       "period": "접수 2026.9.10~2026.10.5",
       "deadline": "2026-10-05",
       "cost": "원문 확인",
@@ -3911,7 +4008,7 @@
         "과학/발명",
         "체험/캠프"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "초등학생 또는 어린이",
       "period": "접수 2026.9.28~2026.10.6",
       "deadline": "2026-10-06",
       "cost": "원문 확인",
@@ -3960,7 +4057,7 @@
       "tags": [
         "글쓰기/독서"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "초등 저·고학년, 중·고등학생 및 동 연령 청소년",
       "period": "접수 2026.9.14~2026.10.8",
       "deadline": "2026-10-08",
       "cost": "원문 확인",
@@ -3986,7 +4083,7 @@
         "글쓰기/독서",
         "과학/발명"
       ],
-      "target": "어린이·초등학생(전국)",
+      "target": "초·중학생 및 동일연령 청소년 (전국)",
       "period": "~2026.10.8 (등록 2026.9.1)",
       "deadline": "2026-10-08",
       "cost": "원문 확인",
@@ -4061,7 +4158,7 @@
         "예술"
       ],
       "target": "화성·수원·용인·오산·평택 초등학생(1~6학년)",
-      "period": "접수 2026.9.8~2026.10.11",
+      "period": "신청서 접수 2026.9.7~2026.10.11 13시 / 예선 영상 10.1~10.25 13시 / 본선 12.5 (지난 일정)",
       "deadline": "2026-10-11",
       "cost": "원문 확인",
       "paid": false,
@@ -4108,7 +4205,7 @@
       "tags": [
         "예술"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "전국 미취학 아동 및 초등학생",
       "period": "접수 2026.9.7~2026.10.14",
       "deadline": "2026-10-14",
       "cost": "원문 확인",
@@ -4183,7 +4280,7 @@
         "예술",
         "글쓰기/독서"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "전국 유치원생·초등학생 (동일 연령 포함)",
       "period": "접수 2026.9.1~2026.10.16",
       "deadline": "2026-10-16",
       "cost": "원문 확인",
@@ -4231,7 +4328,7 @@
       "tags": [
         "글쓰기/독서"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "국내외 초·중·고·대학(원)생 및 동 연령 청소년",
       "period": "접수 2026.8.31~2026.10.16",
       "deadline": "2026-10-16",
       "cost": "원문 확인",
@@ -4255,7 +4352,7 @@
       "tags": [
         "예술"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "초·중·고등부 (학교 밖 청소년 포함, 대상별 70명)",
       "period": "접수 2026.10.17~2026.10.17",
       "deadline": "2026-10-17",
       "cost": "원문 확인",
@@ -4303,7 +4400,7 @@
       "tags": [
         "글쓰기/독서"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "초·중·고등학생 누구나 (초등부/중·고등부)",
       "period": "접수 2026.10.7~2026.10.21",
       "deadline": "2026-10-21",
       "cost": "원문 확인",
@@ -4352,7 +4449,7 @@
       "tags": [
         "글쓰기/독서"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "초등 4~6학년·중등 1~3학년 및 동 연령 아동·청소년",
       "period": "접수 2026.8.20~2026.10.22",
       "deadline": "2026-10-22",
       "cost": "원문 확인",
@@ -4376,7 +4473,7 @@
       "tags": [
         "체험/캠프"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "초등 1학년~중등 3학년 (7~15세 아동)",
       "period": "접수 2026.9.11~2026.10.23",
       "deadline": "2026-10-23",
       "cost": "원문 확인",
@@ -4400,10 +4497,10 @@
       "tags": [
         "예술"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "유치원생(5~7세)·초등 1~6학년",
       "period": "접수 2026.9.7~2026.10.23",
       "deadline": "2026-10-23",
-      "cost": "원문 확인",
+      "cost": "무료",
       "paid": false,
       "vendor": false,
       "how": "주최 측 공고에 따라 접수(원문 확인)",
@@ -4424,7 +4521,7 @@
       "tags": [
         "예술"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "전국 초등학생 누구나 (특수학급·특수학교 포함)",
       "period": "접수 2026.9.22~2026.10.23",
       "deadline": "2026-10-23",
       "cost": "원문 확인",
@@ -4472,7 +4569,7 @@
       "tags": [
         "글쓰기/독서"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "9~18세 국내외 청소년 (2008~2017년생)",
       "period": "접수 2026.10.1~2026.10.23",
       "deadline": "2026-10-23",
       "cost": "원문 확인",
@@ -4520,7 +4617,7 @@
       "tags": [
         "예술"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "유치원생~고등학생",
       "period": "접수 2026.10.1~2026.10.23",
       "deadline": "2026-10-23",
       "cost": "원문 확인",
@@ -4568,10 +4665,10 @@
       "tags": [
         "예술"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "5~13세 어린이 (유치·초등 저·고학년)",
       "period": "접수 2026.9.21~2026.10.24",
       "deadline": "2026-10-24",
-      "cost": "원문 확인",
+      "cost": "무료",
       "paid": false,
       "vendor": false,
       "how": "주최 측 공고에 따라 접수(원문 확인)",
@@ -4592,7 +4689,7 @@
       "tags": [
         "코딩/SW"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "전국 초·중·고 재학생 (만 18세 이하, 개인 또는 3인 이내 팀)",
       "period": "접수 2026.10.5~2026.10.25",
       "deadline": "2026-10-25",
       "cost": "원문 확인",
@@ -4660,16 +4757,64 @@
       "past": true
     },
     {
+      "id": "wc0073431",
+      "title": "2026 유소년 기초종목 생활체육 수영대회",
+      "type": "대회·공모전",
+      "tags": [
+        "체육"
+      ],
+      "target": "유소년·초등학생(경기도)",
+      "period": "접수 2026.10.19~10.28 17:00 · 대회 2026.11.14~11.15",
+      "deadline": "2026-10-28",
+      "cost": "원문 확인",
+      "paid": false,
+      "vendor": false,
+      "how": "경기유소년생활체육대회 누리집 참가 신청(원문 확인)",
+      "org": "경기유소년생활체육대회",
+      "link": "https://www.ggyouthsports.or.kr/bbs/board.php?bo_table=cp_list&wr_id=13",
+      "summary": "지난 안내입니다. 당시 일정과 참여 조건은 원문에서 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-26",
+      "source": "web",
+      "source_url": "https://www.ggyouthsports.or.kr/bbs/board.php?bo_table=cp_list&wr_id=13",
+      "source_name": "경기유소년생활체육대회",
+      "past": true
+    },
+    {
+      "id": "w6b608288",
+      "title": "숲숲학교 | 요정을 찾아라! 터치 사운드 맵 (2기)",
+      "type": "체험·캠프",
+      "tags": [
+        "체험/캠프"
+      ],
+      "target": "초등학생 2~4학년 (2016~2018년생)",
+      "period": "접수 2026.10.11~10.29 · 교육 2026.11.1~11.15(일 3회)",
+      "deadline": "2026-10-29",
+      "cost": "15,000원",
+      "paid": true,
+      "vendor": false,
+      "how": "경기상상캠퍼스 누리집 및 지지씨멤버스에서 사전신청·관람 안내 확인(원문 확인)",
+      "org": "경기상상캠퍼스",
+      "link": "https://sscampus.ggcf.kr/edus/1815",
+      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
+      "pdfs": [],
+      "added": "2026-12-27",
+      "source": "web",
+      "source_url": "https://sscampus.ggcf.kr/edus/1815",
+      "source_name": "경기상상캠퍼스",
+      "past": true
+    },
+    {
       "id": "w6f7564c8",
       "title": "2026 AI 신(新) 과거제 온라인 예선(초시) 모집",
       "type": "대회·공모전",
       "tags": [
         "코딩/SW"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "국내 거주 초등 1~6학년",
       "period": "접수 2026.10.16~2026.10.29",
       "deadline": "2026-10-29",
-      "cost": "원문 확인",
+      "cost": "무료",
       "paid": false,
       "vendor": false,
       "how": "주최 측 공고에 따라 접수(원문 확인)",
@@ -4690,7 +4835,7 @@
       "tags": [
         "과학/발명"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "초등 4학년~중학생 (학교 밖 동 연령 청소년 포함)",
       "period": "접수 2026.10.12~2026.10.30",
       "deadline": "2026-10-30",
       "cost": "원문 확인",
@@ -4708,13 +4853,37 @@
       "past": true
     },
     {
+      "id": "w5fa1991c",
+      "title": "2026 유소년 기초종목 생활체육 육상 페스티벌",
+      "type": "대회·공모전",
+      "tags": [
+        "체육"
+      ],
+      "target": "유소년·초등학생(경기도)",
+      "period": "접수 2026.10.1~10.30 18:00 · 대회 2026.11.8",
+      "deadline": "2026-10-30",
+      "cost": "원문 확인",
+      "paid": false,
+      "vendor": false,
+      "how": "경기유소년생활체육대회 누리집 참가 신청(원문 확인)",
+      "org": "경기유소년생활체육대회",
+      "link": "https://www.ggyouthsports.or.kr/bbs/board.php?bo_table=cp_list&wr_id=12",
+      "summary": "지난 안내입니다. 당시 일정과 참여 조건은 원문에서 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-26",
+      "source": "web",
+      "source_url": "https://www.ggyouthsports.or.kr/bbs/board.php?bo_table=cp_list&wr_id=12",
+      "source_name": "경기유소년생활체육대회",
+      "past": true
+    },
+    {
       "id": "w6759d9b4",
       "title": "[교육부x데상트스포츠재단] 2026 무브 챌린지 공모전(초/중/고 학생)",
       "type": "대회·공모전",
       "tags": [
         "체육"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "전국 초·중·고 학생 (개인 또는 3인 1팀)",
       "period": "접수 2026.9.1~2026.10.30",
       "deadline": "2026-10-30",
       "cost": "원문 확인",
@@ -4738,7 +4907,7 @@
       "tags": [
         "예술"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "유치·초등·중·고등부",
       "period": "접수 2026.8.1~2026.10.30",
       "deadline": "2026-10-30",
       "cost": "공모료 10,000원 (루브르 전시비 별도)",
@@ -4762,7 +4931,7 @@
       "tags": [
         "예술"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "전국 초등학생 및 동 연령 어린이",
       "period": "접수 2026.9.21~2026.10.30",
       "deadline": "2026-10-30",
       "cost": "원문 확인",
@@ -4834,7 +5003,7 @@
       "tags": [
         "코딩/SW"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "초·중·고·대학(원) 재학생 및 휴학생 (개인 또는 팀)",
       "period": "접수 2026.9.11~2026.11.1",
       "deadline": "2026-11-01",
       "cost": "원문 확인",
@@ -4858,7 +5027,7 @@
       "tags": [
         "글쓰기/독서"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "9~24세 누구나",
       "period": "접수 2026.8.3~2026.11.2",
       "deadline": "2026-11-02",
       "cost": "원문 확인",
@@ -4876,13 +5045,37 @@
       "past": true
     },
     {
+      "id": "we02333e6",
+      "title": "숲숲학교 | 상상 숲, 신화 원정대 (2기)",
+      "type": "체험·캠프",
+      "tags": [
+        "체험/캠프"
+      ],
+      "target": "초등학생 1~5학년 (2015~2019년생)",
+      "period": "접수 2026.10.17~11.4 · 교육 2026.11.7~11.28(토 4회)",
+      "deadline": "2026-11-04",
+      "cost": "20,000원",
+      "paid": true,
+      "vendor": false,
+      "how": "경기상상캠퍼스 누리집 및 지지씨멤버스에서 사전신청·관람 안내 확인(원문 확인)",
+      "org": "경기상상캠퍼스",
+      "link": "https://sscampus.ggcf.kr/edus/1814",
+      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
+      "pdfs": [],
+      "added": "2026-12-27",
+      "source": "web",
+      "source_url": "https://sscampus.ggcf.kr/edus/1814",
+      "source_name": "경기상상캠퍼스",
+      "past": true
+    },
+    {
       "id": "w3b0e4ee8",
       "title": "광안리 M 드론라이트쇼 너의 꿈을 그려봐 그림 공모전",
       "type": "대회·공모전",
       "tags": [
         "예술"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "전국 초등 1~6학년",
       "period": "접수 2026.10.15~2026.11.5",
       "deadline": "2026-11-05",
       "cost": "원문 확인",
@@ -4907,7 +5100,7 @@
         "예술"
       ],
       "target": "초4~고3",
-      "period": "접수 2026.8.14~2026.11.11",
+      "period": "접수 2026.6.25~2026.11.11 (지난 일정)",
       "deadline": "2026-11-11",
       "cost": "참가비 10,000원 (10 USD)",
       "paid": true,
@@ -4962,7 +5155,7 @@
       "paid": false,
       "vendor": false,
       "how": "현장 방문",
-      "org": "경기도 관련 기관(원문 확인)",
+      "org": "경기도(주최) · 차세대융합기술연구원 경기과학문화거점센터(주관)",
       "link": null,
       "summary": "AI 로봇과 미래 모빌리티를 체험하는 가족 과학 행사가 2026년 11월 14일 광교에서 열렸어요. 올해로 3회째였고 지난 행사예요.",
       "pdfs": [],
@@ -4973,30 +5166,6 @@
       "past": true
     },
     {
-      "id": "w6b608288",
-      "title": "숲숲학교 | 요정을 찾아라! 터치 사운드 맵 (2기)",
-      "type": "체험·캠프",
-      "tags": [
-        "체험/캠프"
-      ],
-      "target": "원문 확인",
-      "period": "2026.11.1~2026.11.15",
-      "deadline": "2026-11-15",
-      "cost": "원문 확인",
-      "paid": false,
-      "vendor": false,
-      "how": "경기상상캠퍼스 누리집 및 지지씨멤버스에서 사전신청·관람 안내 확인(원문 확인)",
-      "org": "경기상상캠퍼스",
-      "link": "https://sscampus.ggcf.kr/edus/1815",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-27",
-      "source": "web",
-      "source_url": "https://sscampus.ggcf.kr/edus/1815",
-      "source_name": "경기상상캠퍼스",
-      "past": true
-    },
-    {
       "id": "w9240b0e6",
       "title": "6G Vision Fest 2026 어린이 미래 상상 그림 공모전",
       "type": "대회·공모전",
@@ -5004,7 +5173,7 @@
         "예술",
         "과학/발명"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "전국 초등학생 및 동 연령 어린이 (만 6~12세)",
       "period": "접수 2026.10.15~2026.11.16",
       "deadline": "2026-11-16",
       "cost": "원문 확인",
@@ -5029,7 +5198,7 @@
         "예술",
         "과학/발명"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "대한민국 초등학생",
       "period": "접수 2026.10.28~2026.11.20",
       "deadline": "2026-11-20",
       "cost": "원문 확인",
@@ -5053,7 +5222,7 @@
       "tags": [
         "예술"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "전국 청소년 누구나 (2003년 이후 출생자)",
       "period": "접수 2026.10.19~2026.11.22",
       "deadline": "2026-11-22",
       "cost": "원문 확인",
@@ -5071,38 +5240,13 @@
       "past": true
     },
     {
-      "id": "waf2169ed",
-      "title": "숲숲학교 | 숲의 문장들 2: 가을, 문장을 거두는 숲",
-      "type": "체험·캠프",
-      "tags": [
-        "글쓰기/독서",
-        "체험/캠프"
-      ],
-      "target": "원문 확인",
-      "period": "2026.9.20~2026.11.22",
-      "deadline": "2026-11-22",
-      "cost": "원문 확인",
-      "paid": false,
-      "vendor": false,
-      "how": "경기상상캠퍼스 누리집 및 지지씨멤버스에서 사전신청·관람 안내 확인(원문 확인)",
-      "org": "경기상상캠퍼스",
-      "link": "https://sscampus.ggcf.kr/edus/1770",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-27",
-      "source": "web",
-      "source_url": "https://sscampus.ggcf.kr/edus/1770",
-      "source_name": "경기상상캠퍼스",
-      "past": true
-    },
-    {
       "id": "wf782f668",
       "title": "2026 광명시 올해의 책 독후감 공모전",
       "type": "대회·공모전",
       "tags": [
         "글쓰기/독서"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "전국 초등학생 이상 누구나",
       "period": "접수 2026.10.14~2026.11.22",
       "deadline": "2026-11-22",
       "cost": "원문 확인",
@@ -5126,7 +5270,7 @@
       "tags": [
         "예술"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "글로벌 미술대회 영유아·초등부 (전시대회 중·고·성인부)",
       "period": "접수 2026.9.16~2026.11.23",
       "deadline": "2026-11-23",
       "cost": "원문 확인",
@@ -5194,30 +5338,6 @@
       "past": true
     },
     {
-      "id": "we02333e6",
-      "title": "숲숲학교 | 상상 숲, 신화 원정대 (2기)",
-      "type": "체험·캠프",
-      "tags": [
-        "체험/캠프"
-      ],
-      "target": "원문 확인",
-      "period": "2026.11.7~2026.11.28",
-      "deadline": "2026-11-28",
-      "cost": "원문 확인",
-      "paid": false,
-      "vendor": false,
-      "how": "경기상상캠퍼스 누리집 및 지지씨멤버스에서 사전신청·관람 안내 확인(원문 확인)",
-      "org": "경기상상캠퍼스",
-      "link": "https://sscampus.ggcf.kr/edus/1814",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-27",
-      "source": "web",
-      "source_url": "https://sscampus.ggcf.kr/edus/1814",
-      "source_name": "경기상상캠퍼스",
-      "past": true
-    },
-    {
       "id": "wf8188033",
       "title": "제14회 전국서석 예술제",
       "type": "대회·공모전",
@@ -5275,10 +5395,10 @@
       "target": "어린이 동반 가족",
       "period": "2026.8.1~2026.11.29",
       "deadline": "2026-11-29",
-      "cost": "원문 확인",
+      "cost": "무료",
       "paid": false,
       "vendor": false,
-      "how": "국립민속박물관 어린이박물관 누리집 온라인 신청(원문 확인)",
+      "how": "현장 접수 (별도 사전 예약 없음)",
       "org": "국립민속박물관 어린이박물관",
       "link": "https://www.nfm.go.kr/kids/nfmkid/education/selectEducation.do?e_seq=13918",
       "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
@@ -5320,7 +5440,7 @@
       "tags": [
         "예술"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "전국 초·중·고등학생 및 동 연령 청소년",
       "period": "접수 2026.11.13~2026.11.30",
       "deadline": "2026-11-30",
       "cost": "원문 확인",
@@ -5388,30 +5508,6 @@
       "past": true
     },
     {
-      "id": "w626babc9",
-      "title": "효사랑 가족하모니 노래자랑",
-      "type": "대회·공모전",
-      "tags": [
-        "예술"
-      ],
-      "target": "화성시 거주 65세 이상 어르신 포함 2대 이상 가족",
-      "period": "접수 2026.11.12~2026.12.2",
-      "deadline": "2026-12-02",
-      "cost": "무료",
-      "paid": false,
-      "vendor": false,
-      "how": "이메일접수(원문 확인)",
-      "org": "화성신문",
-      "link": "https://www.ihsnews.com/60137",
-      "summary": "올해 접수는 마감됐어요. 내년에도 열릴 수 있어 참고용으로 남겨 두었어요. 올해 요강과 참가 조건은 원문에서 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-20",
-      "source": "web",
-      "source_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202611170010",
-      "source_name": "콘테스트코리아",
-      "past": true
-    },
-    {
       "id": "wfaa58603",
       "title": "2027 아동청소년 국악강좌(겨울방학)",
       "type": "체험·캠프",
@@ -5437,13 +5533,61 @@
       "past": true
     },
     {
+      "id": "w74ee5ed1",
+      "title": "2026 경기상상캠퍼스 포레스테이지 '실험실 콘서트'",
+      "type": "체험·캠프",
+      "tags": [
+        "공연/전시"
+      ],
+      "target": "경기도민 및 가족",
+      "period": "접수 2026.11.9~12.4 · 공연 2026.12.5(토) 11:00/14:00",
+      "deadline": "2026-12-04",
+      "cost": "10,000원",
+      "paid": true,
+      "vendor": false,
+      "how": "경기상상캠퍼스 누리집 및 지지씨멤버스에서 사전신청·관람 안내 확인(원문 확인)",
+      "org": "경기상상캠퍼스",
+      "link": "https://sscampus.ggcf.kr/events/372",
+      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
+      "pdfs": [],
+      "added": "2026-12-27",
+      "source": "web",
+      "source_url": "https://sscampus.ggcf.kr/events/372",
+      "source_name": "경기상상캠퍼스",
+      "past": true
+    },
+    {
+      "id": "wa4ee9333",
+      "title": "2026 경기상상캠퍼스 <그루버 윈터 캠프>",
+      "type": "체험·캠프",
+      "tags": [
+        "체험/캠프"
+      ],
+      "target": "누구나",
+      "period": "사전접수 2026.11.18~12.4 · 행사 2026.12.5(토) 10:00~17:00",
+      "deadline": "2026-12-04",
+      "cost": "무료 (일부 체험·상점 유료)",
+      "paid": false,
+      "vendor": false,
+      "how": "경기상상캠퍼스 누리집 및 지지씨멤버스에서 사전신청·관람 안내 확인(원문 확인)",
+      "org": "경기상상캠퍼스",
+      "link": "https://sscampus.ggcf.kr/events/378",
+      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
+      "pdfs": [],
+      "added": "2026-12-27",
+      "source": "web",
+      "source_url": "https://sscampus.ggcf.kr/events/378",
+      "source_name": "경기상상캠퍼스",
+      "past": true
+    },
+    {
       "id": "we23a77a1",
       "title": "WWF 판다 그림그리기 대회",
       "type": "대회·공모전",
       "tags": [
         "예술"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "유아부(만 3세 이상 미취학)·초등 1~6학년",
       "period": "접수 2026.11.6~2026.12.4",
       "deadline": "2026-12-04",
       "cost": "원문 확인",
@@ -5485,61 +5629,13 @@
       "past": true
     },
     {
-      "id": "w74ee5ed1",
-      "title": "2026 경기상상캠퍼스 포레스테이지 '실험실 콘서트'",
-      "type": "체험·캠프",
-      "tags": [
-        "공연/전시"
-      ],
-      "target": "원문 확인",
-      "period": "2026.12.5",
-      "deadline": "2026-12-05",
-      "cost": "원문 확인",
-      "paid": false,
-      "vendor": false,
-      "how": "경기상상캠퍼스 누리집 및 지지씨멤버스에서 사전신청·관람 안내 확인(원문 확인)",
-      "org": "경기상상캠퍼스",
-      "link": "https://sscampus.ggcf.kr/events/372",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-27",
-      "source": "web",
-      "source_url": "https://sscampus.ggcf.kr/events/372",
-      "source_name": "경기상상캠퍼스",
-      "past": true
-    },
-    {
-      "id": "wa4ee9333",
-      "title": "2026 경기상상캠퍼스 <그루버 윈터 캠프>",
-      "type": "체험·캠프",
-      "tags": [
-        "체험/캠프"
-      ],
-      "target": "원문 확인",
-      "period": "2026.12.5",
-      "deadline": "2026-12-05",
-      "cost": "원문 확인",
-      "paid": false,
-      "vendor": false,
-      "how": "경기상상캠퍼스 누리집 및 지지씨멤버스에서 사전신청·관람 안내 확인(원문 확인)",
-      "org": "경기상상캠퍼스",
-      "link": "https://sscampus.ggcf.kr/events/378",
-      "summary": "올해는 마감됐어요. 해마다 비슷한 시기에 열리는 경우가 많으니 원문에서 내년 일정을 미리 확인해 보세요.",
-      "pdfs": [],
-      "added": "2026-12-27",
-      "source": "web",
-      "source_url": "https://sscampus.ggcf.kr/events/378",
-      "source_name": "경기상상캠퍼스",
-      "past": true
-    },
-    {
       "id": "w1baf7161",
       "title": "제1회 중앙일보 어린이 미술대회",
       "type": "대회·공모전",
       "tags": [
         "예술"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "5~13세 어린이 (유치·초등 저·고학년)",
       "period": "접수 2026.10.26~2026.12.6",
       "deadline": "2026-12-06",
       "cost": "참가비 10,000원",
@@ -5564,7 +5660,7 @@
         "예술",
         "과학/발명"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "전국 초등학생 누구나 (저 1~3·고 4~6학년)",
       "period": "접수 2026.11.9~2026.12.6",
       "deadline": "2026-12-06",
       "cost": "원문 확인",
@@ -5588,7 +5684,7 @@
       "tags": [
         "예술"
       ],
-      "target": "어린이·초등(원문 확인)",
+      "target": "국내외 초·중·고등학생 누구나 (개인·팀·학급)",
       "period": "접수 2026.9.15~2026.12.7",
       "deadline": "2026-12-07",
       "cost": "원문 확인",
@@ -5603,6 +5699,30 @@
       "source": "web",
       "source_url": "https://www.wevity.com/?c=find&s=1&gub=2&cidx=31&gbn=view&ix=111331",
       "source_name": "위비티",
+      "past": true
+    },
+    {
+      "id": "w626babc9",
+      "title": "효사랑 가족하모니 노래자랑",
+      "type": "대회·공모전",
+      "tags": [
+        "예술"
+      ],
+      "target": "화성시 거주 65세 이상 어르신 포함 2대 이상 가족",
+      "period": "접수 2026.11.12~2026.12.14 (본선 2026.12.26)",
+      "deadline": "2026-12-14",
+      "cost": "무료",
+      "paid": false,
+      "vendor": false,
+      "how": "이메일접수(원문 확인)",
+      "org": "화성신문",
+      "link": "https://www.ihsnews.com/60137",
+      "summary": "올해 접수는 마감됐어요. 내년에도 열릴 수 있어 참고용으로 남겨 두었어요. 올해 요강과 참가 조건은 원문에서 확인해 보세요.",
+      "pdfs": [],
+      "added": "2026-12-20",
+      "source": "web",
+      "source_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202611170010",
+      "source_name": "콘테스트코리아",
       "past": true
     },
     {
@@ -5697,7 +5817,8 @@
       "pdfs": [],
       "added": "2026-12-20",
       "source": "culture_api",
-      "source_url": "https://suma.suwon.go.kr/exhi/schedule_view.do?lang=ko&ge_idx=1269"
+      "source_url": "https://suma.suwon.go.kr/exhi/schedule_view.do?lang=ko&ge_idx=1269",
+      "past": true
     },
     {
       "id": "w7b281f0f",
@@ -5721,7 +5842,8 @@
       "added": "2026-12-20",
       "source": "web",
       "source_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202611190044",
-      "source_name": "콘테스트코리아"
+      "source_name": "콘테스트코리아",
+      "past": true
     },
     {
       "id": "wc75cc4a0",
@@ -5744,7 +5866,8 @@
       "added": "2026-12-20",
       "source": "web",
       "source_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202611130052",
-      "source_name": "콘테스트코리아"
+      "source_name": "콘테스트코리아",
+      "past": true
     },
     {
       "id": "c402e961d",
@@ -5812,7 +5935,8 @@
       "added": "2026-12-22",
       "source": "web",
       "source_url": "https://news.seoul.go.kr/culture/archives/535636",
-      "source_name": "서울시 문화 누리집"
+      "source_name": "서울시 문화 누리집",
+      "past": true
     },
     {
       "id": "wde70eaa0",
@@ -5835,7 +5959,8 @@
       "added": "2026-12-22",
       "source": "web",
       "source_url": "https://news.seoul.go.kr/culture/archives/535636",
-      "source_name": "서울역사박물관 분관 한양도성박물관"
+      "source_name": "서울역사박물관 분관 한양도성박물관",
+      "past": true
     },
     {
       "id": "we54d1916",
@@ -5891,7 +6016,7 @@
         "체육"
       ],
       "target": "초등학생 (2010~2015년생 제한 표기)",
-      "period": "접수 12/22~12/23, 수강 1/1~1/31 월·수·금 16~17시대",
+      "period": "접수 2026.12.22~12.23, 수강 2027.01.01~01.31 월·수·금 16:00~16:50",
       "deadline": "2026-12-23",
       "cost": "월 50,000원",
       "paid": true,
@@ -5936,7 +6061,7 @@
       "tags": [
         "공연/전시"
       ],
-      "target": "누구나(관람 연령은 원문 확인)",
+      "target": "8세 이상",
       "period": "2026.12.24",
       "deadline": "2026-12-24",
       "cost": "R석 50,000원, S석 30,000원",
@@ -5945,7 +6070,7 @@
       "how": "원문 안내에 따라 예매·신청",
       "org": "평택아트센터",
       "link": "https://ticket.yes24.com/Perf/60621",
-      "summary": "평택아트센터에서 열리는 나윤선 크리스마스 재즈 콘서트예요. 12월 24일 오늘 공연하며, R석 50,000원·S석 30,000원이에요. 관람 가능 연령과 잔여석은 예매처에서 확인해 주세요.",
+      "summary": "평택아트센터에서 열린 나윤선 크리스마스 재즈 콘서트예요. 2026년 12월 24일 공연이 끝났고(예매처 판매종료), 8세 이상 관람가(80분)였어요.",
       "pdfs": [],
       "added": "2026-12-24",
       "source": "culture_api",
@@ -5981,7 +6106,7 @@
       "tags": [
         "예술"
       ],
-      "target": "초등학생 · 중학생 · 고등학생 · 해당자 ▶ ( 경기도내 재학 중인 학생 )",
+      "target": "경기도 내 초·중·고·특수·각종학교 재학생(개인·단체)",
       "period": "접수 2026.12.7~2026.12.24 (도교육청 추천 마감 12.28)",
       "deadline": "2026-12-24",
       "cost": "무료",
@@ -5995,53 +6120,8 @@
       "added": "2026-12-20",
       "source": "web",
       "source_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202612090012",
-      "source_name": "콘테스트코리아"
-    },
-    {
-      "id": "w9978bf00",
-      "title": "[동탄복합문화센터] 초등고학년 성장 필라테스 B",
-      "type": "체험·캠프",
-      "tags": [
-        "체육"
-      ],
-      "target": "초등 고학년(4~6학년)",
-      "period": "2027.01.01 ~ 2027.01.31 (월·수·금 18:00)",
-      "deadline": "2026-12-24",
-      "cost": "40,000원",
-      "paid": true,
-      "vendor": false,
-      "how": "화성시통합예약 누리집에서 인터넷 접수",
-      "org": "동탄복합문화센터",
-      "link": "https://yeyak.hscity.go.kr/1002/3001/lectureDetail.do?lectureIdx=24877",
-      "summary": "동탄복합문화센터에서 초등 4~6학년을 대상으로 운영하는 성장 필라테스 강좌예요. 1월 한 달간 월·수·금 오후 6시에 열리며, 12월 24일까지 접수하고 수강료는 40,000원이에요.",
-      "pdfs": [],
-      "added": "2026-12-22",
-      "source": "web",
-      "source_url": "https://yeyak.hscity.go.kr/1002/3001/lectureDetail.do?lectureIdx=24877",
-      "source_name": "화성시통합예약"
-    },
-    {
-      "id": "wafb07b50",
-      "title": "[동탄복합문화센터] 초등고학년 수영 강좌(중급·상급, 월수/화목)",
-      "type": "체험·캠프",
-      "tags": [
-        "체육"
-      ],
-      "target": "초등 고학년(4~6학년)",
-      "period": "2027.01.01 ~ 2027.01.31",
-      "deadline": "2026-12-24",
-      "cost": "30,000원",
-      "paid": true,
-      "vendor": false,
-      "how": "화성시통합예약 누리집에서 인터넷 접수(중급·상급 및 월수/화목 분반 선택 가능)",
-      "org": "동탄복합문화센터",
-      "link": "https://yeyak.hscity.go.kr/1002/3001/lectureDetail.do?lectureIdx=8272",
-      "summary": "동탄복합문화센터에서 초등 4~6학년을 대상으로 운영하는 1월 수영 강좌예요. 월·수반과 화·목반(중급·상급)이 함께 열리며, 12월 24일까지 화성시통합예약에서 신청할 수 있고 수강료는 30,000원이에요.",
-      "pdfs": [],
-      "added": "2026-12-22",
-      "source": "web",
-      "source_url": "https://yeyak.hscity.go.kr/1002/3001/lectureDetail.do?lectureIdx=8272",
-      "source_name": "화성시통합예약"
+      "source_name": "콘테스트코리아",
+      "past": true
     },
     {
       "id": "wb175c1ea",
@@ -6064,7 +6144,8 @@
       "added": "2026-12-22",
       "source": "web",
       "source_url": "https://www.ggac.or.kr/ggac/M0000155/show/view.do?idx=SM000226",
-      "source_name": "경기아트센터"
+      "source_name": "경기아트센터",
+      "past": true
     },
     {
       "id": "w071dc3ac",
@@ -6088,7 +6169,8 @@
       "added": "2026-12-20",
       "source": "web",
       "source_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202612030015",
-      "source_name": "콘테스트코리아"
+      "source_name": "콘테스트코리아",
+      "past": true
     },
     {
       "id": "w463e238d",
@@ -6111,7 +6193,8 @@
       "added": "2026-12-20",
       "source": "web",
       "source_url": "https://gcm.ggcf.kr/events/147",
-      "source_name": "경기도어린이박물관"
+      "source_name": "경기도어린이박물관",
+      "past": true
     },
     {
       "id": "wa5633a40",
@@ -6158,7 +6241,8 @@
       "added": "2026-12-22",
       "source": "web",
       "source_url": "https://www.ggac.or.kr/ggac/M0000155/show/view.do?idx=SM000233",
-      "source_name": "경기아트센터"
+      "source_name": "경기아트센터",
+      "past": true
     },
     {
       "id": "wd58fd144",
@@ -6272,7 +6356,8 @@
       "pdfs": [],
       "added": "2026-12-24",
       "source": "culture_api",
-      "source_url": "https://nol.yanolja.com/ticket/products/26013915"
+      "source_url": "https://nol.yanolja.com/ticket/products/26013915",
+      "past": true
     },
     {
       "id": "c898e80b7",
@@ -6294,7 +6379,8 @@
       "pdfs": [],
       "added": "2026-12-21",
       "source": "culture_api",
-      "source_url": "https://nol.yanolja.com/ticket/products/26017389"
+      "source_url": "https://nol.yanolja.com/ticket/products/26017389",
+      "past": true
     },
     {
       "id": "cbe856f66",
@@ -6338,7 +6424,8 @@
       "pdfs": [],
       "added": "2026-12-20",
       "source": "culture_api",
-      "source_url": "https://nol.yanolja.com/ticket/products/26015437"
+      "source_url": "https://nol.yanolja.com/ticket/products/26015437",
+      "past": true
     },
     {
       "id": "w2c94690b",
@@ -6650,8 +6737,8 @@
         "코딩/SW",
         "글쓰기/독서"
       ],
-      "target": "초·중·고등학생(전국)",
-      "period": "~2026.12.30 (등록 2026.10.30)",
+      "target": "디지털새싹 참여 초등학생·학부모·교사·운영기관",
+      "period": "2026.11.02~2026.12.30 16:00 (등록 2026.10.30)",
       "deadline": "2026-12-30",
       "cost": "무료",
       "paid": false,
@@ -6828,30 +6915,6 @@
       "source_name": "국립농업박물관"
     },
     {
-      "id": "w6014ef25",
-      "title": "[주말·공휴일/상설] <모두의 식탁> 상설 운영 프로그램 '조각-조각 함께요! 피자요!'",
-      "type": "체험·캠프",
-      "tags": [
-        "체험/캠프",
-        "공연/전시"
-      ],
-      "target": "5세 이상 어린이 ※보호자 1인 동반 가능",
-      "period": "운영 2026.5.24~2026.12.31 · 접수 2026.5.16~2026.12.31",
-      "deadline": "2026-12-31",
-      "cost": "체험비 무료 · 박물관 입장권 별도",
-      "paid": false,
-      "vendor": false,
-      "how": "박물관 입장권을 먼저 예매한 뒤 지지씨 멤버스에서 사전예약",
-      "org": "경기도어린이박물관",
-      "link": "https://gcm.ggcf.kr/edus/785",
-      "summary": "용인 경기도어린이박물관에서 주말·공휴일에 운영하는 <모두의 식탁> 전시 연계 체험이에요. 12월 31일까지 참여할 수 있고 체험비는 무료예요(박물관 입장권 별도 여부 및 사전예약은 원문에서 확인해 주세요).",
-      "pdfs": [],
-      "added": "2026-12-20",
-      "source": "web",
-      "source_url": "https://gcm.ggcf.kr/edus/785",
-      "source_name": "경기도어린이박물관"
-    },
-    {
       "id": "w7ea6544c",
       "title": "2026 청년작가전 「MARSLOOK」 : 화성의 젊은 시선",
       "type": "공연·전시",
@@ -6898,6 +6961,29 @@
       "source_name": "국제뉴스"
     },
     {
+      "id": "w9978bf00",
+      "title": "[동탄복합문화센터] 초등고학년 성장 필라테스 B",
+      "type": "체험·캠프",
+      "tags": [
+        "체육"
+      ],
+      "target": "초등 고학년(4~6학년)",
+      "period": "2027.01.01 ~ 2027.01.31 (월·수·금 18:00)",
+      "deadline": "2026-12-31",
+      "cost": "40,000원",
+      "paid": true,
+      "vendor": false,
+      "how": "화성시통합예약 누리집에서 인터넷 접수",
+      "org": "동탄복합문화센터",
+      "link": "https://yeyak.hscity.go.kr/1002/3001/lectureDetail.do?lectureIdx=24877",
+      "summary": "동탄복합문화센터에서 2027년 기준 초등 4~6학년(2015~2017년생)을 대상으로 운영하는 성장 필라테스 강좌예요. 1월 한 달간 월·수·금 오후 6시에 열리며, 12월 31일까지 선착순 접수 중이고 수강료는 40,000원이에요.",
+      "pdfs": [],
+      "added": "2026-12-22",
+      "source": "web",
+      "source_url": "https://yeyak.hscity.go.kr/1002/3001/lectureDetail.do?lectureIdx=24877",
+      "source_name": "화성시통합예약"
+    },
+    {
       "id": "wa0838b26",
       "title": "제2회 생활 속 숨은 수학찾기 (사진 공모전)",
       "type": "대회·공모전",
@@ -6922,28 +7008,27 @@
       "source_name": "콘테스트코리아"
     },
     {
-      "id": "wba44b7e8",
-      "title": "[평일/상설] <모두의 식탁> 상설 자율 체험 '사각-삼각 함께요! 피자요!'",
+      "id": "wafb07b50",
+      "title": "[동탄복합문화센터] 초등고학년A 수영 중급(월수)",
       "type": "체험·캠프",
       "tags": [
-        "체험/캠프",
-        "공연/전시"
+        "체육"
       ],
-      "target": "5세 이상 어린이 및 동반 보호자 1인(필수)",
-      "period": "운영 2026.5.27~2026.12.31 · 접수 2026.5.27~2026.12.31",
+      "target": "초등 고학년(4~6학년)",
+      "period": "2027.01.01 ~ 2027.01.31 (월·수 17:00~17:50)",
       "deadline": "2026-12-31",
-      "cost": "체험비 무료 · 박물관 입장권 별도",
-      "paid": false,
+      "cost": "30,000원",
+      "paid": true,
       "vendor": false,
-      "how": "사전예약 없이 3층 전시실에서 자율 체험(현장 상황에 따라 현장 접수)",
-      "org": "경기도어린이박물관",
-      "link": "https://gcm.ggcf.kr/edus/786",
-      "summary": "용인 경기도어린이박물관에서 평일에 운영하는 <모두의 식탁> 전시 연계 자율 체험이에요. 12월 31일까지 참여할 수 있고 체험비는 무료예요(박물관 입장권 별도 여부 및 예약 안내는 원문에서 확인해 주세요).",
+      "how": "화성시통합예약 누리집에서 인터넷 선착순 접수",
+      "org": "동탄복합문화센터",
+      "link": "https://yeyak.hscity.go.kr/1002/3001/lectureDetail.do?lectureIdx=8272",
+      "summary": "동탄복합문화센터에서 2027년 기준 초등 4~6학년(2015~2017년생)을 대상으로 운영하는 1월 수영 중급(월·수 17시) 강좌예요. 12월 31일까지 화성시통합예약에서 선착순 접수 중이며 수강료는 30,000원이에요.",
       "pdfs": [],
-      "added": "2026-12-20",
+      "added": "2026-12-22",
       "source": "web",
-      "source_url": "https://gcm.ggcf.kr/edus/786",
-      "source_name": "경기도어린이박물관"
+      "source_url": "https://yeyak.hscity.go.kr/1002/3001/lectureDetail.do?lectureIdx=8272",
+      "source_name": "화성시통합예약"
     },
     {
       "id": "wbengovmnuri",
@@ -7164,7 +7249,7 @@
       "tags": [
         "예술"
       ],
-      "target": "초등부(2013~2018년생·재학생 기준) · 중·고·대학·일반부",
+      "target": "초등부(2013~2019년생·재학생 기준) · 중·고·대학·일반부",
       "period": "접수 2026.12.4~2027.1.6 / 초등부 예선 2027.1.15~16 · 본선 1.30",
       "deadline": "2027-01-06",
       "cost": "140,000원부터(부문별 상이)",
@@ -7173,7 +7258,7 @@
       "how": "공식 홈페이지 온라인 접수(MR 음원·사진 첨부)",
       "org": "예술사회적협동조합그린나래",
       "link": "https://youthstarmusical.co.kr/guidelines",
-      "summary": "구로문화재단·EMK뮤지컬컴퍼니가 후원하는 전국 규모 뮤지컬 콩쿠르예요. 초등부가 별도로 운영되며 한국어 뮤지컬 넘버 1곡(4분 이내)으로 참가할 수 있어요. 1월 6일까지 홈페이지에서 접수하고, 예선·본선은 서울 구로 창의 아트홀에서 열리며 참가비(14만 원부터)가 있어요.",
+      "summary": "EMK뮤지컬컴퍼니가 후원하는 전국 규모 뮤지컬 콩쿠르예요. 초등부가 별도로 운영되며 한국어 뮤지컬 넘버 1곡(4분 이내)으로 참가할 수 있어요. 1월 6일까지 홈페이지에서 접수하고, 예선·본선은 서울 구로 창의 아트홀에서 열리며 참가비(14만 원부터)가 있어요.",
       "pdfs": [],
       "added": "2026-12-21",
       "source": "web",
@@ -7261,13 +7346,13 @@
       "target": "초등 4학년 이상",
       "period": "2027.01.13 ~ 2027.02.10",
       "deadline": "2027-01-08",
-      "cost": "수강료 무료 · 재료비 10,000원",
+      "cost": "10,000원 (비용 구분은 도서관에 확인)",
       "paid": true,
       "vendor": false,
       "how": "화성시통합예약 누리집(인터넷·전화·방문 접수)",
       "org": "양감작은도서관",
       "link": "https://yeyak.hscity.go.kr/1002/3001/lectureDetail.do?lectureIdx=35767",
-      "summary": "화성 양감작은도서관에서 초등 4학년 이상을 대상으로 운영하는 겨울방학 그래비트랙스 창의 체험 강좌예요. 1월 13일부터 2월 10일까지 진행되며 1월 8일까지 접수해요. 수강료는 무료이고 재료비 10,000원이 별도예요.",
+      "summary": "양감작은도서관의 초등 4학년 이상 그래비트랙스 수업이에요. 1월 8일까지 신청하고 1월 13일부터 2월 10일까지 참여해요. 안내된 비용은 1만 원이에요.",
       "pdfs": [],
       "added": "2026-12-22",
       "source": "web",
@@ -7281,7 +7366,7 @@
       "tags": [
         "체험/캠프"
       ],
-      "target": "초1~6 (상세 공고 출생연도 표기 확인 필요)",
+      "target": "초1~6 (2015~2020년생, 화성시 거주)",
       "period": "2027.01.11 ~ 2027.01.29",
       "deadline": "2027-01-08",
       "cost": "무료 · 재료비 20,000원",
@@ -7290,7 +7375,7 @@
       "how": "화성시통합예약 누리집에서 인터넷 접수",
       "org": "화성시서부종합사회복지관",
       "link": "https://yeyak.hscity.go.kr/1002/3001/lectureDetail.do?lectureIdx=35639",
-      "summary": "화성시서부종합사회복지관에서 운영하는 초등 겨울방학 프로그램이에요. 수업은 1.11~1.29, 접수는 1.8까지이며 수강료는 무료지만 재료비(20,000원)가 있어요. 상세 공고에 출생연도(2018~2020년생)가 함께 적혀 있어 5·6학년 신청 전 복지관에 꼭 확인해 주세요.",
+      "summary": "화성시서부종합사회복지관에서 운영하는 초등 1~6학년(2015~2020년생, 화성시 거주) 겨울방학 프로그램이에요. 수업은 1.11~1.29, 접수는 1.8까지(선착순)이며 수강료는 무료이고 재료비(20,000원)는 별도 입금이에요.",
       "pdfs": [],
       "added": "2026-12-20",
       "source": "web",
@@ -7331,13 +7416,13 @@
       "target": "초등 3~6학년",
       "period": "2027.01.09(토) 10:00~12:00",
       "deadline": "2027-01-08",
-      "cost": "수강료 무료 · 재료비 25,000원",
+      "cost": "수강료 25,000원",
       "paid": true,
       "vendor": false,
       "how": "화성시통합예약 상세 페이지 내 안내 링크(선착순 12명)",
       "org": "화성시문화관광재단",
       "link": "https://yeyak.hscity.go.kr/1002/3001/lectureDetail.do?lectureIdx=35813",
-      "summary": "화성시문화관광재단 공간(동탄복합문화센터 2층)에서 진행되는 초등 3~6학년 대상 융합미술 워크숍이에요. 콜라주와 EL와이어로 작품을 만들며, 1월 9일(토) 오전 10시에 열리고 1월 8일까지 선착순 12명을 모집해요. 수강료는 무료이지만 재료비 25,000원이 따로 있어요.",
+      "summary": "초등 3~6학년이 콜라주와 EL 와이어로 작품을 만드는 워크숍이에요. 1월 9일 오전 10시에 열려요. 1월 8일까지 선착순 12명을 모집하며 수강료는 25,000원이에요.",
       "pdfs": [],
       "added": "2026-12-25",
       "source": "web",
@@ -7398,15 +7483,15 @@
         "과학/발명"
       ],
       "target": "전국 초·중·고등학생 (팀 5~7명, 개인 신청 시 연합팀 매칭)",
-      "period": "접수 2026.12.16~2027.1.10 (대회 2.14~2.18 말레이시아)",
+      "period": "1차 접수 ~2026.12.28 / 최종 접수 2026.12.16~2027.1.10 (대회 2027.2.13~2.17 말레이시아, 본 대회 2.14)",
       "deadline": "2027-01-10",
-      "cost": "참가비 무료 (단, 말레이시아 숙식·교통·보험 등 해외 경비 참가자 부담)",
+      "cost": "원문 확인 (대회 참가 안내자료 참고)",
       "paid": true,
       "vendor": false,
       "how": "주최 측 공고에 따라 접수(원문 확인)",
-      "org": "사단법인 한국학교발명협회",
-      "link": "https://www.wevity.com/?c=find&s=1&gub=2&cidx=31&gbn=view&ix=112994",
-      "summary": "사단법인 한국학교발명협회가 주최하고 말레이시아에서 열리는 창의력 대회예요. 접수는 1월 10일까지(선착순·개인 연합팀 1차 매칭 12.20)이며, 참가비는 없지만 해외 숙식·교통·보험 경비는 참가자 부담이니 비용을 꼭 확인해 주세요.",
+      "org": "사단법인 한국학교발명협회 · 한국창의교육평가원",
+      "link": "https://www.kasi.ai.kr/event/edition/I1McqLF6jAHpvHv78TM8Kc",
+      "summary": "말레이시아에서 열리는 창의력 대회예요. 1차 접수는 12월 28일, 최종 접수는 1월 10일까지예요. 참가비와 여행 경비는 주최 측 안내를 확인해 주세요.",
       "pdfs": [],
       "added": "2026-12-20",
       "source": "web",
@@ -7451,7 +7536,7 @@
       "vendor": true,
       "how": "주최 측 공고에 따라 접수(원문 확인)",
       "org": "한국토요타자동차",
-      "link": "https://www.wevity.com/?c=find&s=1&gub=2&cidx=31&gbn=view&ix=112944",
+      "link": "https://www.toyota.co.kr/dcacgallery/",
       "summary": "한국토요타자동차에서 주최하는 어린이 드림 카 그림 공모전이에요. 접수는 1월 13일까지이며, 업체 행사이므로 출품 규정과 유의사항을 원문에서 확인해 주세요.",
       "pdfs": [],
       "added": "2026-12-20",
@@ -7537,7 +7622,7 @@
         "글쓰기/독서"
       ],
       "target": "초등 3~5학년(2026년 기준, 2015~2017년생)",
-      "period": "2027.01.18 ~ 2027.01.22",
+      "period": "접수 2026.12.29 10:00~2027.1.15 18:00 · 수업 1.18~1.22 10:00~12:00",
       "deadline": "2027-01-15",
       "cost": "수강료 무료 (재료비는 도서관에 확인)",
       "paid": false,
@@ -7655,7 +7740,7 @@
         "체험/캠프"
       ],
       "target": "유아(5세 2020년생) ~ 중학생 또는 동일 연령",
-      "period": "기수별 접수 마감 1.4, 1.6, 1.11, 1.13, 1.18, 1.20 오전 9시 · 교육 2027.1.5~1.22",
+      "period": "기수별 접수 마감 1.4, 1.6, 1.8, 1.11, 1.13, 1.18, 1.20 오전 9시 · 교육 2027.1.5~1.22",
       "deadline": "2027-01-20",
       "cost": "초등 43,000원 또는 72,000원(과정별)",
       "paid": true,
@@ -7936,9 +8021,9 @@
         "체험/캠프"
       ],
       "target": "어린이·청소년·가족(원문 확인)",
-      "period": "게시일 2026-11-09 · 전시 종료 2027-01-29",
+      "period": "2026.11.21~2027.1.29 (10:00~20:00, 월 휴관)",
       "deadline": "2027-01-29",
-      "cost": "원문 확인",
+      "cost": "무료",
       "paid": false,
       "vendor": false,
       "how": "서울시립과학관 누리집 안내 참고 및 예약(원문 확인)",
@@ -8000,7 +8085,7 @@
     },
     {
       "id": "w876246a8",
-      "title": "2027 화성아트홀 신년음악회",
+      "title": "2027 화성아트홀 신년음악회 <우리의 새날>",
       "type": "공연·전시",
       "tags": [
         "공연/전시"
@@ -8380,9 +8465,9 @@
         "체험/캠프"
       ],
       "target": "누구나",
-      "period": "2026/12/18~2027/2/14, 9~17시",
+      "period": "2026/12/31~2027/2/14, 9~17시 (개장 연기, 12~13시 노면정비)",
       "deadline": "2027-02-14",
-      "cost": "입장료 6,000원",
+      "cost": "입장료 6,000원 (36개월 미만 무료, 당일 한강버스 이용객 50% 할인)",
       "paid": true,
       "vendor": false,
       "how": "현장 이용",
@@ -8472,7 +8557,7 @@
         "공연/전시"
       ],
       "target": "어린이와 가족",
-      "period": "2026-04-30~2027-02-21, 화~일 10~18시",
+      "period": "2026-04-30~2027-02-21, 화~일 10:00~17:30 (월·1/1 휴관)",
       "deadline": "2027-02-21",
       "cost": "무료",
       "paid": false,
@@ -8714,7 +8799,7 @@
       "how": "온라인접수(원문 확인)",
       "org": "FEE KOREA",
       "link": "https://fee-korea.org/yre/sub4/4_1.php",
-      "summary": "FEE KOREA에서 주최하는 국제청소년환경미디어콘테스트(기사·사진·영상)예요. 접수는 2월 26일까지이고 참가비(1인 50,000원)와 영어(또는 영어자막) 제출 조건이 있으니 원문을 확인해 주세요.",
+      "summary": "FEE KOREA에서 주최하는 국제청소년환경미디어콘테스트(기사·사진·영상)예요. 접수는 2월 26일까지이고 참가비(1인 50,000원)가 있어요. 한글 또는 영어 중 택일해 제출할 수 있으며, 국제대회 출품작으로 선정되면 영문 번역·자막을 제출해야 해요.",
       "pdfs": [],
       "added": "2026-12-20",
       "source": "web",
@@ -8850,7 +8935,7 @@
       "target": "누구나",
       "period": "2026년 12월 1일~2027년 2월 28일",
       "deadline": "2027-02-28",
-      "cost": "원문 확인",
+      "cost": "무료(박물관 입장 조건은 원문 확인)",
       "paid": false,
       "vendor": false,
       "how": "현장 관람(휴관일 확인)",
@@ -9036,7 +9121,7 @@
         "공연/전시"
       ],
       "target": "누구나",
-      "period": "2026.11.20~2027.3.1",
+      "period": "2026.11.20~2027.3.1 (1/1~1/11 휴관, 12/31~1/10 온라인 예약 중단)",
       "deadline": "2027-03-01",
       "cost": "2,000원",
       "paid": true,
@@ -9044,7 +9129,7 @@
       "how": "경기상상캠퍼스 누리집 및 지지씨멤버스에서 사전신청·관람 안내 확인(원문 확인)",
       "org": "경기상상캠퍼스",
       "link": "https://sscampus.ggcf.kr/exhibitions/185",
-      "summary": "경기상상캠퍼스(수원)의 상설전시 프로그램으로, 대상은 누구나이에요. 기간은 2026.11.20~2027.3.1이고, 참가비는 2,000원이에요.",
+      "summary": "경기상상캠퍼스(수원) 선사시대 디오라마 특별전으로 누구나 관람 가능하며 관람료는 2,000원이에요. 2027년 3월 1일까지 열리며(월요일 휴관), 2027년 1월 1일~11일은 전시 정비 휴관(12월 31일~1월 10일 온라인 예약 불가)이에요.",
       "pdfs": [],
       "added": "2026-12-27",
       "source": "web",
@@ -9328,6 +9413,30 @@
       "source_name": "백남준아트센터"
     },
     {
+      "id": "w6014ef25",
+      "title": "[주말·공휴일/상설] <모두의 식탁> 상설 운영 프로그램 '조각-조각 함께요! 피자요!'",
+      "type": "체험·캠프",
+      "tags": [
+        "체험/캠프",
+        "공연/전시"
+      ],
+      "target": "5세 이상 어린이 ※보호자 1인 동반 가능",
+      "period": "운영 2026.5.24~2027.3.28 · 접수 2026.5.16~2027.3.28",
+      "deadline": "2027-03-28",
+      "cost": "체험비 무료 · 박물관 입장권 별도",
+      "paid": false,
+      "vendor": false,
+      "how": "박물관 입장권을 먼저 예매한 뒤 지지씨 멤버스에서 사전예약",
+      "org": "경기도어린이박물관",
+      "link": "https://gcm.ggcf.kr/edus/785",
+      "summary": "용인 경기도어린이박물관에서 주말·공휴일에 운영하는 <모두의 식탁> 전시 연계 체험이에요. 2027년 3월 28일까지 참여할 수 있고 체험비는 무료예요(박물관 입장권 별도 구매 및 지지씨 멤버스 사전예약).",
+      "pdfs": [],
+      "added": "2026-12-20",
+      "source": "web",
+      "source_url": "https://gcm.ggcf.kr/edus/785",
+      "source_name": "경기도어린이박물관"
+    },
+    {
       "id": "wfa8d6578",
       "title": "국립중앙박물관 '공·감·각 전시 학습 공간 오감' (2027년 1~3월)",
       "type": "체험·캠프",
@@ -9420,6 +9529,30 @@
       "source": "web",
       "source_url": "https://www.museum.go.kr/",
       "source_name": "국립중앙박물관"
+    },
+    {
+      "id": "wba44b7e8",
+      "title": "[평일/상설] <모두의 식탁> 상설 자율 체험 '사각-삼각 함께요! 피자요!'",
+      "type": "체험·캠프",
+      "tags": [
+        "체험/캠프",
+        "공연/전시"
+      ],
+      "target": "5세 이상 어린이 및 동반 보호자 1인(필수)",
+      "period": "운영 2026.5.27~2027.3.31 · 평일 자율 체험",
+      "deadline": "2027-03-31",
+      "cost": "체험비 무료 · 박물관 입장권 별도",
+      "paid": false,
+      "vendor": false,
+      "how": "사전예약 없이 3층 전시실에서 자율 체험(현장 상황에 따라 현장 접수)",
+      "org": "경기도어린이박물관",
+      "link": "https://gcm.ggcf.kr/edus/786",
+      "summary": "용인 경기도어린이박물관에서 평일에 운영하는 <모두의 식탁> 전시 연계 자율 체험이에요. 2027년 3월 31일까지 참여할 수 있고 체험비는 무료예요(박물관 입장권 별도, 2027년 1월 5~29일은 운영시간이 일부 조정돼요).",
+      "pdfs": [],
+      "added": "2026-12-20",
+      "source": "web",
+      "source_url": "https://gcm.ggcf.kr/edus/786",
+      "source_name": "경기도어린이박물관"
     },
     {
       "id": "wc07a7499",
@@ -9662,7 +9795,7 @@
         "체험/캠프"
       ],
       "target": "어린이·청소년·가족(원문 확인)",
-      "period": "게시일 2026-11-24 · 전시 종료 2027-05-30",
+      "period": "2026.11.27~2027.5.30 (09:30~17:30)",
       "deadline": "2027-05-30",
       "cost": "원문 확인",
       "paid": false,
@@ -9838,30 +9971,6 @@
       "source": "web",
       "source_url": "https://www.hscity.go.kr/www/partInfo/femaleFamily/Welfare1/Welfare1_3.jsp",
       "source_name": "화성시청 육아지원 안내"
-    },
-    {
-      "id": "w0cc8abc1",
-      "title": "2026 광명스피돔 인도어 오리엔티어링 전국대회 참가자 모집 안내",
-      "type": "대회·공모전",
-      "tags": [
-        "체육"
-      ],
-      "target": "초·중·고·유·청소년(전국, 원문 확인)",
-      "period": "게시일 2026-04-06 · 마감일 미확인",
-      "deadline": null,
-      "cost": "원문 확인",
-      "paid": false,
-      "vendor": false,
-      "how": "스포츠강좌이용권 누리집 온라인 신청 또는 관할 행정복지센터 방문(원문 확인)",
-      "org": "국민체육진흥공단 스포츠강좌이용권",
-      "link": "https://svoucher.kspo.or.kr/svoucher/bbs/B0000051/view.do?nttId=63943&menuNo=20&topMenuNo=5",
-      "summary": "지난 안내입니다. 당시 일정과 참여 조건은 원문에서 확인해 주세요.",
-      "pdfs": [],
-      "added": "2026-12-26",
-      "source": "web",
-      "source_url": "https://svoucher.kspo.or.kr/svoucher/bbs/B0000051/view.do?nttId=63943&menuNo=20&topMenuNo=5",
-      "source_name": "스포츠강좌이용권",
-      "past": true
     },
     {
       "id": "w0d10225e",
@@ -10314,30 +10423,6 @@
       "past": true
     },
     {
-      "id": "w312b0a1f",
-      "title": "2026 경기도 유소년 기초종목 생활체육 체조 대회",
-      "type": "대회·공모전",
-      "tags": [
-        "체육"
-      ],
-      "target": "유소년·초등학생(경기도)",
-      "period": "게시일 2026-08-19 · 접수 종료 · 마감일 미확인",
-      "deadline": null,
-      "cost": "원문 확인",
-      "paid": false,
-      "vendor": false,
-      "how": "경기유소년생활체육대회 누리집 참가 신청(원문 확인)",
-      "org": "경기유소년생활체육대회",
-      "link": "https://www.ggyouthsports.or.kr/bbs/board.php?bo_table=cp_list&wr_id=11",
-      "summary": "지난 안내입니다. 당시 일정과 참여 조건은 원문에서 확인해 주세요.",
-      "pdfs": [],
-      "added": "2026-12-26",
-      "source": "web",
-      "source_url": "https://www.ggyouthsports.or.kr/bbs/board.php?bo_table=cp_list&wr_id=11",
-      "source_name": "경기유소년생활체육대회",
-      "past": true
-    },
-    {
       "id": "w31c934de",
       "title": "국립국악원 e-국악아카데미 무료 온라인 국악 강좌·어린이 국악 애니메이션",
       "type": "지원·혜택",
@@ -10468,7 +10553,7 @@
         "공연/전시"
       ],
       "target": "초등·시민(원문 확인)",
-      "period": "게시일 2026-08-07 · 마감일 미확인",
+      "period": "행사 2026.09.12 (게시일 2026-08-07)",
       "deadline": null,
       "cost": "무료",
       "paid": false,
@@ -10604,30 +10689,6 @@
       "source_name": "복지로 안내"
     },
     {
-      "id": "w4cf0b711",
-      "title": "[SW공모전] 2차 온라인 예선심사 참가접수 및 유의사항 안내",
-      "type": "대회·공모전",
-      "tags": [
-        "코딩/SW"
-      ],
-      "target": "초·중·고(전국, 원문 확인)",
-      "period": "게시일 2026-07-10 · 마감일 미확인",
-      "deadline": null,
-      "cost": "원문 확인",
-      "paid": false,
-      "vendor": false,
-      "how": "한국코드페어 누리집 온라인 신청(원문 확인)",
-      "org": "한국코드페어",
-      "link": "https://kcf.or.kr/84/?idx=172341483&bmode=view",
-      "summary": "지난 안내입니다. 당시 일정과 참여 조건은 원문에서 확인해 주세요.",
-      "pdfs": [],
-      "added": "2026-12-27",
-      "source": "web",
-      "source_url": "https://kcf.or.kr/84/?idx=172341483&bmode=view",
-      "source_name": "한국코드페어",
-      "past": true
-    },
-    {
       "id": "w4da81373",
       "title": "화성시 지역아동센터 (초·중학생 돌봄·학습·급간식)",
       "type": "지원·혜택",
@@ -10660,7 +10721,7 @@
       "target": "초1~6",
       "period": "상시, 겨울방학 편성은 EBS 공지",
       "deadline": null,
-      "cost": "강의 무료 제공분 있음(교재는 유료)",
+      "cost": "강의 무료 제공분 있음(겨울방학생활 교재 각 권 11,500원)",
       "paid": false,
       "vendor": false,
       "how": "EBS 초등 누리집·유튜브 EBSLearning",
@@ -10847,8 +10908,8 @@
         "글쓰기/독서",
         "체험/캠프"
       ],
-      "target": "초등·시민(원문 확인)",
-      "period": "게시일 2026-10-12 · 마감일 미확인",
+      "target": "화성시민(가족 단위 참여 가능)",
+      "period": "접수 2026.10.13~ · 운영 2026.10.26",
       "deadline": null,
       "cost": "무료",
       "paid": false,
@@ -10862,30 +10923,6 @@
       "source": "web",
       "source_url": "https://www.hscitylib.or.kr/intro/bbs/20001/bbsPostDetail.do?postIdx=60682",
       "source_name": "화성시립도서관",
-      "past": true
-    },
-    {
-      "id": "w5fa1991c",
-      "title": "2026 유소년 기초종목 생활체육 육상 페스티벌",
-      "type": "대회·공모전",
-      "tags": [
-        "체육"
-      ],
-      "target": "유소년·초등학생(경기도)",
-      "period": "게시일 2026-09-29 · 접수 종료 · 마감일 미확인",
-      "deadline": null,
-      "cost": "원문 확인",
-      "paid": false,
-      "vendor": false,
-      "how": "경기유소년생활체육대회 누리집 참가 신청(원문 확인)",
-      "org": "경기유소년생활체육대회",
-      "link": "https://www.ggyouthsports.or.kr/bbs/board.php?bo_table=cp_list&wr_id=12",
-      "summary": "지난 안내입니다. 당시 일정과 참여 조건은 원문에서 확인해 주세요.",
-      "pdfs": [],
-      "added": "2026-12-26",
-      "source": "web",
-      "source_url": "https://www.ggyouthsports.or.kr/bbs/board.php?bo_table=cp_list&wr_id=12",
-      "source_name": "경기유소년생활체육대회",
       "past": true
     },
     {
@@ -11061,11 +11098,11 @@
         "글쓰기/독서",
         "공연/전시"
       ],
-      "target": "어린이·초등학생·가족(누구나 참여 가능, 원문 확인)",
-      "period": "게시일 2026-01-26 · 마감일 미확인",
+      "target": "6~10세 (선착순 30명, 보호자 포함)",
+      "period": "2026.02.21(토) 14:00~15:30 (게시일 2026-01-26)",
       "deadline": null,
-      "cost": "원문 확인",
-      "paid": false,
+      "cost": "아이 1인당 5,000원 (재료비 포함, 도서 필수)",
+      "paid": true,
       "vendor": false,
       "how": "출판도시문화재단 누리집 공지 확인(원문 확인)",
       "org": "출판도시문화재단",
@@ -11112,9 +11149,9 @@
         "공연/전시"
       ],
       "target": "어린이·초등학생·가족(누구나 참여 가능, 원문 확인)",
-      "period": "게시일 2026-03-19 · 마감일 미확인",
+      "period": "2026.03.27~2026.03.29 (게시일 2026-03-19)",
       "deadline": null,
-      "cost": "원문 확인",
+      "cost": "무료 관람(3월 28~29일 지혜의숲 프로그램, 사전 신청 없음)",
       "paid": false,
       "vendor": false,
       "how": "출판도시문화재단 누리집 공지 확인(원문 확인)",
@@ -11222,6 +11259,30 @@
       "past": true
     },
     {
+      "id": "w8ecbb0ed",
+      "title": "2026 화성 퓨처캠프 (AI·로봇 2박3일)",
+      "type": "체험·캠프",
+      "tags": [
+        "체험/캠프"
+      ],
+      "target": "화성 관내 초등 5~6학년 40명",
+      "period": "2026.8.11~13 (지난 회차)",
+      "deadline": null,
+      "cost": "원문 확인",
+      "paid": false,
+      "vendor": false,
+      "how": "화성시청소년수련관 모집(지난 회차)",
+      "org": "화성시여성가족청소년재단 화성시청소년수련관",
+      "link": "https://goldentimes.kr/1184993",
+      "summary": "지난 여름 화성 초5~6이 참여한 AI·로봇 2박3일 캠프예요. 올여름에도 관심이 있다면 수련관 공지를 살펴보세요. 지난 일정이에요.",
+      "pdfs": [],
+      "added": "2026-12-22",
+      "source": "web",
+      "source_url": "https://goldentimes.kr/1184993",
+      "source_name": "골든타임즈",
+      "past": true
+    },
+    {
       "id": "w8eedaf65",
       "title": "국회체험관 의정체험 (국회의원 되어 법 만들기)",
       "type": "체험·캠프",
@@ -11292,13 +11353,13 @@
     },
     {
       "id": "w933cbe2d",
-      "title": "2026년 다놀자! 동계방학캠프 (경기미래교육파주캠퍼스, 2박3일·4박5일)",
+      "title": "2027년 경기미래교육파주캠퍼스 동계방학캠프 (2박3일·4박5일)",
       "type": "체험·캠프",
       "tags": [
         "체험/캠프"
       ],
       "target": "초등 4~6학년 (2026년 기준 2014~2016년생), 선착순 700명",
-      "period": "모집 2026.11.30 14시~선착순 마감 / 캠프 2027.1.4~2.26 · 회차별 마감 확인",
+      "period": "모집 2026.11.30 14시~2027.2.26 (선착순 마감) / 캠프 2027.1.4~2.26 · 회차별 마감 확인",
       "deadline": null,
       "cost": "유료(금액은 공고 첨부 확인, 경기도민·배려대상 할인)",
       "paid": true,
@@ -11573,30 +11634,6 @@
       "past": true
     },
     {
-      "id": "wae9cc626",
-      "title": "2026년 경기도청소년과학탐구대회 예선 문항(초등학교, 중학교, 고등학교 문항이 각각 다릅니다.)",
-      "type": "대회·공모전",
-      "tags": [
-        "과학/발명"
-      ],
-      "target": "초등학생(경기도)",
-      "period": "게시일 2026-05-28 · 마감일 미확인",
-      "deadline": null,
-      "cost": "무료",
-      "paid": false,
-      "vendor": false,
-      "how": "경기도교육청미래과학교육원 공지 및 소속 학교 안내 확인(원문 확인)",
-      "org": "경기도교육청미래과학교육원(융합과학교육부)",
-      "link": "https://www.gise.kr/gise/na/ntt/selectNttInfo.do?mi=10738&bbsId=6142&nttSn=1200388",
-      "summary": "이미 마감된 안내예요. 2026년 경기도청소년과학탐구대회 초등 예선 문항 자료가 올라와 있어 내년 대회를 준비하는 학생에게 유용한 참고 자료예요.",
-      "pdfs": [],
-      "added": "2026-12-20",
-      "source": "web",
-      "source_url": "https://www.gise.kr/gise/na/ntt/selectNttInfo.do?mi=10738&bbsId=6142&nttSn=1200388",
-      "source_name": "경기도교육청미래과학교육원",
-      "past": true
-    },
-    {
       "id": "wailearn4all",
       "title": "모두의 AI 배움터 챌린지형 콘텐츠",
       "type": "체험·캠프",
@@ -11724,17 +11761,17 @@
       "target": "조종관제는 초등 5학년 이상",
       "period": "화~일 운영, 누리집 예약",
       "deadline": null,
-      "cost": "체험 유료(약 5,000원, 원문 확인) / 전시 무료",
+      "cost": "조종관제 일반 5,000원·우대 3,000원 / 기내훈련 일반 3,000원·우대 2,000원",
       "paid": true,
       "vendor": false,
       "how": "누리집 체험 메뉴에서 조종관제체험이나 기내훈련체험을 골라 예약",
       "org": "국립항공박물관",
-      "link": "https://aviation.or.kr/kor/contents/18",
+      "link": "https://aviation.or.kr/kor/26/expReservation/calendar?gcode=gcode1",
       "summary": "초등 5학년부터 조종·관제 체험을 할 수 있어요. 전시는 무료이고 체험만 예약해 이용해요. 방학에는 빨리 마감돼요.",
       "pdfs": [],
       "added": "2026-12-22",
       "source": "web",
-      "source_url": "https://aviation.or.kr/kor/contents/18",
+      "source_url": "https://aviation.or.kr/kor/28/expReservation/calendar?gcode=gcode2",
       "source_name": "국립항공박물관"
     },
     {
@@ -12589,30 +12626,6 @@
       "past": false
     },
     {
-      "id": "wc0073431",
-      "title": "2026 유소년 기초종목 생활체육 수영대회",
-      "type": "대회·공모전",
-      "tags": [
-        "체육"
-      ],
-      "target": "유소년·초등학생(경기도)",
-      "period": "게시일 2026-10-14 · 접수 종료 · 마감일 미확인",
-      "deadline": null,
-      "cost": "원문 확인",
-      "paid": false,
-      "vendor": false,
-      "how": "경기유소년생활체육대회 누리집 참가 신청(원문 확인)",
-      "org": "경기유소년생활체육대회",
-      "link": "https://www.ggyouthsports.or.kr/bbs/board.php?bo_table=cp_list&wr_id=13",
-      "summary": "지난 안내입니다. 당시 일정과 참여 조건은 원문에서 확인해 주세요.",
-      "pdfs": [],
-      "added": "2026-12-26",
-      "source": "web",
-      "source_url": "https://www.ggyouthsports.or.kr/bbs/board.php?bo_table=cp_list&wr_id=13",
-      "source_name": "경기유소년생활체육대회",
-      "past": true
-    },
-    {
       "id": "wc8eeb921",
       "title": "국립과천과학관 천문대 별바라기(야간 관측)·태양 관측 및 천체투영관 연계 체험",
       "type": "체험·캠프",
@@ -13001,7 +13014,7 @@
       "tags": [
         "지원/혜택"
       ],
-      "target": "만 18세 미만 등록 장애아동(시각·청각·언어·지적·자폐성·뇌병변), 중위소득 180% 이하",
+      "target": "만 18세 미만 등록 장애아동(시각·청각·언어·지적·자폐성·뇌병변) 및 장애 예견 9세 미만 아동, 중위소득 180% 이하",
       "period": "상시 신청",
       "deadline": null,
       "cost": "본인부담 월 0~8만 원(지원액 월 18만~26만 원)",
