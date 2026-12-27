@@ -2097,7 +2097,7 @@ const isFreeCost = (paid, cost) => !paid && !/무료 ?(여부|인지)/.test(cost
 
 function normalize(raw) {
   const dl = parseDate(raw.deadline);
-  const badDate = !dl && ((raw.deadline != null && str(raw.deadline) !== '') || /마감일 미확인|회차별 마감 확인/.test(str(raw.period)));
+  const badDate = !dl && ((raw.deadline != null && str(raw.deadline) !== '') || /마감일 미확인|회차별 마감 확인|· 일정 확인$/.test(str(raw.period)));
   const d = dl ? Math.round((dl.t - TODAY_UTC) / 86400000) : null;
   const pastFlag = raw.past === true;
   const tags = [...new Set(
