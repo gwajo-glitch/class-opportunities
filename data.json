@@ -8469,6 +8469,28 @@
       "source_name": "클라임라이프"
     },
     {
+      "id": "c0848fab1",
+      "title": "[우리동네 MG갤러리] 이예지 작가 《Mr. Dancheong》",
+      "type": "공연·전시",
+      "tags": [
+        "공연/전시"
+      ],
+      "target": "누구나(무료 관람, 운영시간은 원문 확인)",
+      "period": "2027.1.7~2027.2.4",
+      "deadline": "2027-02-04",
+      "cost": "무료",
+      "paid": false,
+      "vendor": false,
+      "how": "현장 무료 관람(원문에서 운영시간 확인)",
+      "org": "MG화성새마을금고 우리동네 MG갤러리",
+      "link": "https://mggallery.kr",
+      "summary": "MG화성새마을금고 우리동네 MG갤러리에서 열리는 무료 전시예요. 2027년 1월 7일부터 2월 4일까지 열리며 초등학생 가족이 편하게 방문해 관람할 수 있어요.",
+      "pdfs": [],
+      "added": "2026-12-29",
+      "source": "culture_api",
+      "source_url": "https://mggallery.kr"
+    },
+    {
       "id": "wcc7cc2b2",
       "title": "2026 겨울 안산썰매장 (안산도시공사)",
       "type": "체험·캠프",
