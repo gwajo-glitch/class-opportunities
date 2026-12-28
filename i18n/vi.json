@@ -1,6 +1,6 @@
 {
   "lang": "vi",
-  "updated": "2026-12-27",
+  "updated": "2026-12-29",
   "items": {
     "w2f8a91a7": {
       "title": "Thể lệ tổ chức Cuộc thi Sáng chế Khoa học Học sinh Toàn quốc lần thứ 47",
@@ -1219,12 +1219,12 @@
     },
     "wbengoveduvoucher": {
       "title": "Phiếu Trợ cấp Giáo dục (교육급여 바우처 · Hỗ trợ chi phí học tập)",
-      "summary": "Hỗ trợ chi phí hoạt động học tập dưới dạng điểm voucher để mua đồ dùng học tập, sách tham khảo và tham gia hoạt động học tập. Mức hỗ trợ cho học sinh tiểu học là 502.000 KRW/năm (2026) và 513.000 KRW/năm (2027). Sau khi được duyệt tư cách nhận Trợ cấp Giáo dục, phụ huynh cần đăng ký riêng trên trang web của Quỹ Học bổng Hàn Quốc; voucher năm 2026 đăng ký đến 28/02/2027 (hạn dùng 31/03/2027) và đợt 2027 mở vào khoảng tháng 4.",
+      "summary": "Năm học 2026 hỗ trợ 502.000 won cho học sinh tiểu học. Nếu vẫn đủ điều kiện và dùng thẻ tín dụng/ghi nợ năm trước, kiểm tra đăng ký tự động.",
       "org": "Bộ Giáo dục · Sở Giáo dục các tỉnh/thành · Quỹ Học bổng Hàn Quốc (KOSAF)",
       "target": "Học sinh tiểu học, THCS, THPT thuộc hộ có thu nhập không vượt quá 50% thu nhập trung vị chuẩn",
-      "period": "Voucher 2026 đăng ký đến 28/02/2027 (đợt 2027 dự kiến tháng 4)",
+      "period": "01/04/2026–28/02/2027 mỗi ngày 09:00–22:00",
       "cost": "Miễn phí (tiểu học: 502.000 KRW năm 2026 / 513.000 KRW năm 2027)",
-      "how": "Đăng ký xét duyệt Trợ cấp Giáo dục tại Bokjiro hoặc Trung tâm Hành chính Phúc lợi, sau đó đăng ký trực tuyến riêng tại e-voucher.kosaf.go.kr"
+      "how": "Nếu chưa tự động đăng ký, học sinh từ 14 tuổi, người giám hộ hoặc thành viên hộ đăng ký trên cổng sau khi được xét hưởng."
     },
     "wbengovedusupport": {
       "title": "Hỗ trợ chi phí giáo dục cho học sinh tiểu học–THPT (Học phí lớp sau giờ học · Công nghệ thông tin)",
@@ -1321,7 +1321,7 @@
       "summary": "Nền tảng học tập ngoại khóa do Sở Giáo dục tỉnh Gyeonggi và Phòng Giáo dục Hwaseong–Osan phối hợp với địa phương tổ chức, mang đến các lớp học chuyên sâu về AI, lập trình, nghệ thuật và hướng nghiệp. Học sinh có thể chọn lớp tuyển sinh theo từng đợt để đăng ký trực tuyến và nhận kết quả xét chọn (có thể bằng bốc thăm điện tử). Học phí cơ bản miễn phí (một số lớp có thể thu phí học liệu tùy thông báo riêng của khu vực TP. Hwaseong).",
       "org": "Sở Giáo dục tỉnh Gyeonggi · Phòng Giáo dục Hwaseong–Osan",
       "target": "Học sinh tiểu học (chủ yếu lớp 3–6 tùy lớp), THCS, THPT cư trú hoặc theo học tại tỉnh Gyeonggi và thanh thiếu niên ngoài nhà trường cùng độ tuổi",
-      "period": "Tuyển sinh thường xuyên theo từng đợt",
+      "period": "Theo khóa. Ngày 29/12 chưa có lớp địa phương Hwaseong nhận học sinh tiểu học.",
       "cost": "Miễn phí (kiểm tra riêng phí học liệu nếu có ở từng thông báo)",
       "how": "Truy cập cổng gong-u.goe.go.kr, đăng nhập (bằng Education Digital One-Pass) và chọn trường chia sẻ theo khu vực (ví dụ: Hwaseong) để đăng ký lớp"
     },
@@ -1545,10 +1545,10 @@
     },
     "wea5d8273": {
       "title": "[Trung tâm Thể thao Banwol Hwaseong] Lớp bơi đặc biệt nghỉ đông cho trẻ em (khóa 2 tháng)",
-      "summary": "Lớp bơi đặc biệt dịp nghỉ đông dành cho học sinh tiểu học vào 11:00 thứ Hai, Tư, Sáu tại Trung tâm Thể thao Banwol Hwaseong. Hạn đăng ký 23/12/2026, học phí 60.000 won.",
+      "summary": "Bơi tiểu học 2 tháng, thứ 2/4/6 lúc 11h. Chỉ lớp thiếu người mới bốc thăm bổ sung 30/12 11–21h. Xem thông báo hôm đó.",
       "org": "Trung tâm Thể thao Banwol Hwaseong (화성반월체육센터)",
-      "target": "Học sinh tiểu học",
-      "period": "01/01/2027 ~ 31/01/2027 (Thứ 2, 4, 6 lúc 11:00)",
+      "target": "Tiểu học, ưu tiên cư dân Hwaseong. Đợt bổ sung nhận cả ngoài thành phố.",
+      "period": "Đã đóng 22–23/12 lúc 21h. Người trúng trả trực tiếp trước 21h 29/12.",
       "cost": "60.000 won",
       "how": "Đăng ký trên Cổng đặt chỗ tích hợp TP. Hwaseong"
     },
@@ -2042,9 +2042,9 @@
     },
     "w1ee545b6": {
       "title": "Cuộc thi vẽ tranh thiếu nhi Saewookkang lần thứ 2",
-      "summary": "[Tham khảo sự kiện đã qua] Đây là cuộc thi do Nongshim tổ chức. Đã kết thúc nhận bài ngày 31/05/2026, đối tượng vui lòng xem bản gốc. Vui lòng tham khảo để chuẩn bị cho năm sau.",
+      "summary": "Đã đóng ngày 31/5. Nộp ảnh tranh qua Google Forms.",
       "org": "Nongshim (농심)",
-      "target": "Trẻ em (độ tuổi: xem bản gốc)",
+      "target": "Trẻ đến 12 tuổi (thông báo ghi từ năm sinh 2013)",
       "period": "Nhận bài từ 01/05/2026 đến 31/05/2026 (lịch đã qua)",
       "cost": "Xem bản gốc",
       "how": "Trang sự kiện trên trang web đơn vị tổ chức",
@@ -2525,9 +2525,9 @@
       "summary": "Trung tâm Thể thao Quốc dân Hwaseong tuyển lớp bơi và nhảy hiện đại cho trẻ em mỗi tháng. Đăng ký vào cuối tháng trước đó nên hãy kiểm tra sớm.",
       "org": "Trung tâm Thể thao Quốc dân Hwaseong (화성국민체육센터)",
       "target": "Học sinh tiểu học (nhảy hiện đại: tiểu học · THCS)",
-      "period": "Cuối mỗi tháng nhận đăng ký lớp tháng sau (lớp tháng 1 đã đóng ngày 24~25/11)",
+      "period": "Đăng ký tháng 1 đã đóng 24–25/12. Xét danh sách chờ và thanh toán 29–31/12. Kiểm tra chỗ bổ sung 31/12.",
       "cost": "Bơi 50.000~60.000 won/tháng, nhảy hiện đại 30.000 won",
-      "how": "Hệ thống đặt chỗ tích hợp TP. Hwaseong, ưu tiên đến trước",
+      "how": "Đăng ký tại trung tâm hoặc cổng Hwaseong. Bốc thăm ưu tiên cư dân, ngoài thành phố nếu còn chỗ.",
       "fee": "Bơi 50.000~60.000 won/tháng, nhảy hiện đại 30.000 won"
     },
     "w4153bbd2": {
@@ -2555,7 +2555,7 @@
       "summary": "Chuyến tham quan phim trường EBS kéo dài hơn 1 giờ một chút. Diễn ra chiều ngày thường nên tiện đăng ký vào kỳ nghỉ.",
       "org": "Đài Phát thanh Truyền hình Giáo dục Hàn Quốc EBS (EBS 한국교육방송공사)",
       "target": "Từ 6 tuổi trở lên (tối đa 15 người mỗi lượt, trẻ từ 13 tuổi trở xuống phải đi cùng người giám hộ)",
-      "period": "Thường xuyên (14:00 thứ Ba hằng tuần, ưu tiên đến trước)",
+      "period": "Thứ Ba 14h, từ 10h ngày làm việc đầu tháng trước đến hôm trước. 29/12 và tháng 1 đã đầy lúc kiểm tra 29/12.",
       "cost": "Xem bản gốc",
       "how": "Đăng ký trên trang Trung tâm khách hàng EBS từ 10:00 ngày làm việc đầu tiên của tháng trước",
       "fee": "Xem bản gốc"
@@ -2732,9 +2732,9 @@
     },
     "w6d1921a7": {
       "title": "Cuộc thi tranh thiếu nhi Triển lãm Công nghệ Đất đai - Giao thông 2026",
-      "summary": "Cuộc thi do Bộ Đất đai, Hạ tầng và Giao thông tổ chức. Đã đóng nhận bài ngày 26/05/2026, đối tượng xin xem bản gốc. Hãy tham khảo để chuẩn bị cho năm sau.",
+      "summary": "Học sinh tiểu học gửi tranh về đô thị hoặc giao thông tương lai kèm đơn qua email. Đã đóng ngày 26/5.",
       "org": "Bộ Đất đai, Hạ tầng và Giao thông (국토교통부)",
-      "target": "Thiếu nhi (khối lớp dự thi xem bản gốc)",
+      "target": "Lớp 1–6",
       "period": "Nhận bài 27/04 ~ 26/05/2026 (đã qua)",
       "cost": "Xem bản gốc",
       "how": "Tham khảo thông báo trên trang web của đơn vị tổ chức",
@@ -2972,10 +2972,10 @@
     },
     "we54d1916": {
       "title": "Lớp bơi thiếu nhi tại Trung tâm Eoullim Trung tâm Dongtan (lớp tháng 1/2027)",
-      "summary": "Đây là lớp bơi tháng 1 dành cho học sinh tiểu học sống tại TP. Hwaseong. Đăng ký trên Hệ thống Đặt chỗ Tích hợp đến 8 giờ tối ngày 23/12. Một số lớp sơ cấp đã chuyển sang đăng ký danh sách chờ.",
+      "summary": "SMS theo thứ tự chờ từ 10h 29/12 nếu có chỗ. Lớp thiếu người nhận trực tiếp 30/12 06:10–20:00, phát đơn 05h, nhận cả ngoài thành phố. Hỏi trung tâm về chỗ trống.",
       "org": "Trung tâm Eoullim Trung tâm Dongtan (동탄중앙어울림센터)",
       "target": "Học sinh tiểu học cư trú tại TP. Hwaseong",
-      "period": "Tiếp nhận: 21/12 ~ 23/12, học: 01/01 ~ 31/01 (15, 16, 17 giờ)",
+      "period": "Lớp tháng 1 đã đóng 21–23/12 (06–20h). Danh sách chờ thanh toán 29–30/12 (10–20h).",
       "cost": "Lớp thứ Hai·Tư·Sáu: 60.000 won (lớp thứ Ba·Năm: xem bản gốc)",
       "how": "Hệ thống Đặt chỗ Tích hợp TP. Hwaseong",
       "fee": "Lớp thứ Hai·Tư·Sáu: 60.000 won (lớp thứ Ba·Năm: xem bản gốc)"
@@ -3975,9 +3975,9 @@
       "summary": "Lớp bóng rổ vào buổi tối thứ Hai·Tư·Sáu. Lớp 18 giờ dành cho học sinh từ lớp 5 đến THCS, học phí 35.000 won/tháng. Ngày đăng ký mở sớm, hãy theo dõi hệ thống đặt chỗ tích hợp.",
       "org": "Trung tâm Thể thao Quốc dân Hwaseong (화성국민체육센터)",
       "target": "17 giờ: lớp 1~6 tiểu học; 18 giờ: lớp 5 tiểu học~THCS",
-      "period": "Cuối mỗi tháng nhận đăng ký lớp tháng sau theo thứ tự (lớp tháng 1 đã đóng đăng ký ngày 24~25/11)",
+      "period": "Đăng ký tháng 1 đã đóng 24–25/12. Xét danh sách chờ và thanh toán 29–31/12. Kiểm tra chỗ bổ sung 31/12.",
       "cost": "35.000 won/tháng",
-      "how": "Hệ thống đặt chỗ tích hợp TP. Hwaseong, theo thứ tự đăng ký",
+      "how": "Đăng ký tại trung tâm hoặc cổng Hwaseong. Bốc thăm ưu tiên cư dân, ngoài thành phố nếu còn chỗ.",
       "fee": "35.000 won/tháng"
     },
     "wadd4a997": {
