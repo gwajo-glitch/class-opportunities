@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "items": [
     {
       "id": "w8d627553",
@@ -8582,6 +8582,29 @@
       "source": "web",
       "source_url": "https://mediahub.seoul.go.kr/archives/2020215",
       "source_name": "서울시 미디어허브"
+    },
+    {
+      "id": "wd8205ae2",
+      "title": "[2027 남이섬세계책나라축제] 국제 어린이 미술 공모전",
+      "type": "대회·공모전",
+      "tags": [
+        "예술"
+      ],
+      "target": "만 4세~초등학생(초등 4~6학년 부문)",
+      "period": "접수 2027.1.1~2027.2.12",
+      "deadline": "2027-02-12",
+      "cost": "원문 확인",
+      "paid": false,
+      "vendor": false,
+      "how": "구글폼 정보 등록 후 작품 이미지 이메일 제출(원문 확인)",
+      "org": "세계책나라축제위원회(남이섬)",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=2&cidx=31&gbn=view&ix=113134",
+      "summary": "세계책나라축제위원회(남이섬)에서 여는 국제 어린이 미술(드로잉) 공모전이에요. '모두 함께 노는 놀이터' 또는 '내가 꿈꾸는 평화로운 세상'을 주제로 초등 4~6학년 부문으로 참여할 수 있고, 수상작은 남이섬 축제 현장에 전시돼요. 2027년 1월 1일부터 2월 12일까지 구글폼 등록 후 작품 파일을 이메일로 제출하면 되며, 자세한 접수 방법은 원문을 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-30",
+      "source": "web",
+      "source_url": "https://www.wevity.com/?c=find&s=1&gub=2&cidx=31&gbn=view&ix=113134",
+      "source_name": "위비티"
     },
     {
       "id": "w2bf7a899",

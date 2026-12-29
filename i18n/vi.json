@@ -1,6 +1,6 @@
 {
   "lang": "vi",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "items": {
     "w2f8a91a7": {
       "title": "Thể lệ tổ chức Cuộc thi Sáng chế Khoa học Học sinh Toàn quốc lần thứ 47",
@@ -5216,6 +5216,15 @@
       "period": "7/1/2027 ~ 4/2/2027",
       "cost": "Miễn phí",
       "how": "Tham quan trực tiếp miễn phí (xem giờ mở cửa tại bản gốc)"
+    },
+    "wd8205ae2": {
+      "title": "[Lễ hội Sách Quốc tế Đảo Nami 2027] Cuộc thi Mỹ thuật Thiếu nhi Quốc tế",
+      "summary": "Cuộc thi vẽ tranh thiếu nhi quốc tế do Ủy ban Lễ hội Sách Quốc tế Đảo Nami tổ chức. Học sinh lớp 4–6 tiểu học có thể dự thi với chủ đề 'Sân chơi vui cùng nhau' hoặc 'Thế giới hòa bình em mơ ước', và các tác phẩm đoạt giải sẽ được trưng bày tại lễ hội trên đảo Nami. Đăng ký thông tin qua Google Form và gửi tệp tác phẩm qua email từ 01/01 đến 12/02/2027 (xem chi tiết tại bản gốc).",
+      "org": "Ủy ban Lễ hội Sách Quốc tế Đảo Nami (세계책나라축제위원회(남이섬))",
+      "target": "Từ 4 tuổi đến học sinh tiểu học (bảng lớp 4–6 tiểu học)",
+      "period": "Nhận bài 01/01/2027 ~ 12/02/2027",
+      "cost": "Xem bản gốc",
+      "how": "Đăng ký thông tin qua Google Form rồi gửi ảnh tác phẩm qua email (xem bản gốc)"
     }
   }
 }
