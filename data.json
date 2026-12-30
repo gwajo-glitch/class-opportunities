@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "items": [
     {
       "id": "w8d627553",
@@ -317,7 +317,8 @@
       "source": "web",
       "source_url": "https://sscampus.ggcf.kr/exhibitions/171",
       "source_name": "경기상상캠퍼스",
-      "past": true
+      "past": true,
+      "deadline_kind": "event"
     },
     {
       "id": "w27ceafc0",
@@ -822,7 +823,8 @@
       "source": "web",
       "source_url": "https://sscampus.ggcf.kr/events/358",
       "source_name": "경기상상캠퍼스",
-      "past": true
+      "past": true,
+      "deadline_kind": "event"
     },
     {
       "id": "w30616de3",
@@ -2081,7 +2083,8 @@
       "source": "web",
       "source_url": "https://www.mmca.go.kr/educations/educationsDetail.do?eduId=202606300001013",
       "source_name": "국립현대미술관 어린이미술관",
-      "past": true
+      "past": true,
+      "deadline_kind": "event"
     },
     {
       "id": "w2e94951f",
@@ -2178,7 +2181,8 @@
       "source": "web",
       "source_url": "https://www.mmca.go.kr/educations/educationsDetail.do?eduId=202606300001016",
       "source_name": "국립현대미술관 어린이미술관",
-      "past": true
+      "past": true,
+      "deadline_kind": "event"
     },
     {
       "id": "w55d96b9f",
@@ -2228,7 +2232,8 @@
       "source": "web",
       "source_url": "https://www.mmca.go.kr/educations/educationsDetail.do?eduId=202606300001017",
       "source_name": "국립현대미술관 어린이미술관",
-      "past": true
+      "past": true,
+      "deadline_kind": "event"
     },
     {
       "id": "wd5fbb3cf",
@@ -2276,7 +2281,8 @@
       "source": "web",
       "source_url": "https://ngcm.ggcf.kr/edus/203",
       "source_name": "경기북부어린이박물관",
-      "past": true
+      "past": true,
+      "deadline_kind": "event"
     },
     {
       "id": "wbd6b453a",
@@ -2348,7 +2354,8 @@
       "source": "web",
       "source_url": "https://musenet.ggcf.kr/edus/403",
       "source_name": "경기도박물관",
-      "past": true
+      "past": true,
+      "deadline_kind": "event"
     },
     {
       "id": "w1bc0c141",
@@ -2859,7 +2866,8 @@
       "source": "web",
       "source_url": "https://ngcm.ggcf.kr/events/135",
       "source_name": "경기북부어린이박물관",
-      "past": true
+      "past": true,
+      "deadline_kind": "event"
     },
     {
       "id": "w9be4de41",
@@ -3052,7 +3060,8 @@
       "source": "web",
       "source_url": "https://ngcm.ggcf.kr/edus/249",
       "source_name": "경기북부어린이박물관",
-      "past": true
+      "past": true,
+      "deadline_kind": "event"
     },
     {
       "id": "w50088684",
@@ -3270,7 +3279,8 @@
       "source": "web",
       "source_url": "https://ngcm.ggcf.kr/events/139",
       "source_name": "경기북부어린이박물관",
-      "past": true
+      "past": true,
+      "deadline_kind": "event"
     },
     {
       "id": "w895e1f5e",
@@ -3295,7 +3305,8 @@
       "source": "web",
       "source_url": "https://sscampus.ggcf.kr/exhibitions/181",
       "source_name": "경기상상캠퍼스",
-      "past": true
+      "past": true,
+      "deadline_kind": "event"
     },
     {
       "id": "w0e5ebcf4",
@@ -3634,7 +3645,8 @@
       "source": "web",
       "source_url": "https://ngcm.ggcf.kr/edus/248",
       "source_name": "경기북부어린이박물관",
-      "past": true
+      "past": true,
+      "deadline_kind": "event"
     },
     {
       "id": "w0f313fe9",
@@ -3708,7 +3720,8 @@
       "source": "web",
       "source_url": "https://sscampus.ggcf.kr/exhibitions/182",
       "source_name": "경기상상캠퍼스",
-      "past": true
+      "past": true,
+      "deadline_kind": "event"
     },
     {
       "id": "wf8ea4848",
@@ -4095,7 +4108,8 @@
       "source": "web",
       "source_url": "https://musenet.ggcf.kr/events/102",
       "source_name": "경기도박물관",
-      "past": true
+      "past": true,
+      "deadline_kind": "event"
     },
     {
       "id": "w19b5913c",
@@ -5530,7 +5544,8 @@
       "source": "web",
       "source_url": "https://www.mmca.go.kr/educations/educationsDetail.do?eduId=202611170001130",
       "source_name": "국립현대미술관 어린이미술관",
-      "past": true
+      "past": true,
+      "deadline_kind": "event"
     },
     {
       "id": "wf8188033",
@@ -5602,7 +5617,8 @@
       "source": "web",
       "source_url": "https://www.nfm.go.kr/kids/nfmkid/education/selectEducation.do?e_seq=13918",
       "source_name": "국립민속박물관 어린이박물관",
-      "past": true
+      "past": true,
+      "deadline_kind": "event"
     },
     {
       "id": "w2c7058ed",
@@ -6669,7 +6685,8 @@
       "added": "2026-12-27",
       "source": "web",
       "source_url": "https://ngcm.ggcf.kr/events/142",
-      "source_name": "경기북부어린이박물관"
+      "source_name": "경기북부어린이박물관",
+      "deadline_kind": "event"
     },
     {
       "id": "w93e1ec6f",
@@ -6739,7 +6756,8 @@
       "added": "2026-12-20",
       "source": "web",
       "source_url": "https://musenet.ggcf.kr/edus/407",
-      "source_name": "경기도박물관"
+      "source_name": "경기도박물관",
+      "deadline_kind": "event"
     },
     {
       "id": "wf0e1a994",
@@ -6905,6 +6923,30 @@
       "source_name": "화성시통합예약"
     },
     {
+      "id": "w0409e5da",
+      "title": "[마도작은도서관]미스터리 과학탐정단 (대기 접수)",
+      "type": "체험·캠프",
+      "tags": [
+        "과학/발명"
+      ],
+      "target": "초등 2~5학년(2026년 기준)",
+      "period": "2027.01.18 ~ 2027.01.22",
+      "deadline": "2026-12-30",
+      "cost": "무료 · 재료비 25,000원",
+      "paid": true,
+      "vendor": false,
+      "how": "화성시통합예약 누리집에서 인터넷 접수",
+      "org": "마도작은도서관",
+      "link": "https://yeyak.hscity.go.kr/1002/3001/lectureDetail.do?lectureIdx=35580",
+      "summary": "정원이 차서 지금은 대기자로만 신청할 수 있어요(12월 26일 확인). 마도작은도서관에서 운영하는 초등 대상 강좌예요. 수업은 1.18~1.22이고, 접수는 12.31까지예요. 수강료는 무료이고, 재료비는 따로 있어요.",
+      "pdfs": [],
+      "added": "2026-12-20",
+      "source": "web",
+      "source_url": "https://yeyak.hscity.go.kr/1002/3001/lectureDetail.do?lectureIdx=35580",
+      "source_name": "화성시통합예약",
+      "past": true
+    },
+    {
       "id": "w6a200470",
       "title": "경기 공연예술 어워즈 대상작 앙코르 공연 <신아위 : ORDER IN CHAOS> (무료)",
       "type": "공연·전시",
@@ -6997,29 +7039,6 @@
       "source": "web",
       "source_url": "https://www.sciencecenter.go.kr/gnsm/reservation/personal-services?type=program",
       "source_name": "국립과천과학관 통합예약"
-    },
-    {
-      "id": "w0409e5da",
-      "title": "[마도작은도서관]미스터리 과학탐정단 (대기 접수)",
-      "type": "체험·캠프",
-      "tags": [
-        "과학/발명"
-      ],
-      "target": "초등 2~5학년(2026년 기준)",
-      "period": "2027.01.18 ~ 2027.01.22",
-      "deadline": "2026-12-31",
-      "cost": "무료 · 재료비 25,000원",
-      "paid": true,
-      "vendor": false,
-      "how": "화성시통합예약 누리집에서 인터넷 접수",
-      "org": "마도작은도서관",
-      "link": "https://yeyak.hscity.go.kr/1002/3001/lectureDetail.do?lectureIdx=35580",
-      "summary": "정원이 차서 지금은 대기자로만 신청할 수 있어요(12월 26일 확인). 마도작은도서관에서 운영하는 초등 대상 강좌예요. 수업은 1.18~1.22이고, 접수는 12.31까지예요. 수강료는 무료이고, 재료비는 따로 있어요.",
-      "pdfs": [],
-      "added": "2026-12-20",
-      "source": "web",
-      "source_url": "https://yeyak.hscity.go.kr/1002/3001/lectureDetail.do?lectureIdx=35580",
-      "source_name": "화성시통합예약"
     },
     {
       "id": "w1d682522",
@@ -7180,7 +7199,8 @@
       "added": "2026-12-22",
       "source": "web",
       "source_url": "https://yeyak.hscity.go.kr/1002/3001/lectureDetail.do?lectureIdx=24877",
-      "source_name": "화성시통합예약"
+      "source_name": "화성시통합예약",
+      "past": true
     },
     {
       "id": "wa0838b26",
@@ -7346,7 +7366,8 @@
       "added": "2026-12-20",
       "source": "web",
       "source_url": "https://yeyak.hscity.go.kr/1002/3001/lectureDetail.do?lectureIdx=35548",
-      "source_name": "화성시통합예약"
+      "source_name": "화성시통합예약",
+      "past": true
     },
     {
       "id": "w2c887876",
@@ -7556,7 +7577,8 @@
       "added": "2026-12-22",
       "source": "web",
       "source_url": "https://yeyak.hscity.go.kr/1002/3001/lectureDetail.do?lectureIdx=35301",
-      "source_name": "화성시통합예약"
+      "source_name": "화성시통합예약",
+      "past": true
     },
     {
       "id": "wccda6108",
@@ -7788,7 +7810,8 @@
       "added": "2026-12-20",
       "source": "web",
       "source_url": "https://yeyak.hscity.go.kr/1002/3001/lectureDetail.do?lectureIdx=35646",
-      "source_name": "화성시통합예약"
+      "source_name": "화성시통합예약",
+      "past": true
     },
     {
       "id": "wbfb485aa",
@@ -7812,6 +7835,29 @@
       "added": "2026-12-20",
       "source": "web",
       "source_url": "https://yeyak.hscity.go.kr/1002/3001/lectureDetail.do?lectureIdx=35744",
+      "source_name": "화성시통합예약"
+    },
+    {
+      "id": "wf9261e7b",
+      "title": "[송린이음터도서관] 2027 겨울 독서교실 ｜ 마음 성장 프로젝트",
+      "type": "체험·캠프",
+      "tags": [
+        "글쓰기/독서"
+      ],
+      "target": "초등 3~5학년(2015~2017년생) 16명",
+      "period": "접수 2027.1.4 10:00~1.17 18:00 · 수업 1.25~1.29 10:00~12:00",
+      "deadline": "2027-01-17",
+      "cost": "수강료 무료 · 재료비 15,000원",
+      "paid": true,
+      "vendor": false,
+      "how": "1월 4일 오전 10시부터 화성시통합예약 누리집에서 어린이 계정으로 선착순 접수",
+      "org": "송린이음터도서관",
+      "link": "https://yeyak.hscity.go.kr/1002/3001/lectureDetail.do?lectureIdx=35809",
+      "summary": "송린이음터도서관에서 초등 3~5학년(2015~2017년생) 16명을 대상으로 운영하는 겨울 독서교실이에요. 수업은 1월 25일부터 29일까지 열리고, 접수는 1월 4일 오전 10시부터 17일 오후 6시까지 선착순으로 받아요. 수강료는 무료이고 재료비 15,000원은 별도예요.",
+      "pdfs": [],
+      "added": "2026-12-31",
+      "source": "web",
+      "source_url": "https://yeyak.hscity.go.kr/1002/3001/lectureDetail.do?lectureIdx=35809",
       "source_name": "화성시통합예약"
     },
     {
@@ -8091,7 +8137,8 @@
       "added": "2026-12-26",
       "source": "web",
       "source_url": "https://njp.ggcf.kr/events/439",
-      "source_name": "백남준아트센터"
+      "source_name": "백남준아트센터",
+      "deadline_kind": "event"
     },
     {
       "id": "w763c0ef8",
@@ -8186,6 +8233,29 @@
       "added": "2026-12-20",
       "source": "web",
       "source_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202611300006",
+      "source_name": "콘테스트코리아"
+    },
+    {
+      "id": "wf50c8fa0",
+      "title": "2027년 1월 KESEL Winter 영어 말하기 대회",
+      "type": "대회·공모전",
+      "tags": [
+        "글쓰기/독서"
+      ],
+      "target": "유치원생~중학생(초등 5~6학년 포함, 전국 온라인)",
+      "period": "접수 2027.1.4~1.27 13:00 · 영상 제출 1.18~1.27 13:00",
+      "deadline": "2027-01-27",
+      "cost": "무료(실물 시상품 구매는 선택)",
+      "paid": false,
+      "vendor": true,
+      "how": "KESEL 누리집에서 학부모 직접 온라인 접수 후 발표 영상 제출",
+      "org": "한국영어말하기평가연구소 KESEL",
+      "link": "https://kesel.org/",
+      "summary": "한국영어말하기평가연구소(KESEL)에서 여는 겨울 주제 온라인 영어 말하기 대회예요. 유치원생부터 중학생까지 학부모가 직접 신청할 수 있고, 1월 4일부터 27일 오후 1시까지 접수와 영상 제출을 받아요. 민간 기관 행사로 참가와 성적표·상장 출력은 무료이며 실물 시상품 구매만 선택 유료예요.",
+      "pdfs": [],
+      "added": "2026-12-31",
+      "source": "web",
+      "source_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202612290037",
       "source_name": "콘테스트코리아"
     },
     {
@@ -8488,7 +8558,8 @@
       "pdfs": [],
       "added": "2026-12-29",
       "source": "culture_api",
-      "source_url": "https://mggallery.kr"
+      "source_url": "https://mggallery.kr",
+      "deadline_kind": "event"
     },
     {
       "id": "wcc7cc2b2",
@@ -8675,7 +8746,8 @@
       "added": "2026-12-26",
       "source": "web",
       "source_url": "https://gmoma.ggcf.kr/exhibitions/208",
-      "source_name": "경기도미술관"
+      "source_name": "경기도미술관",
+      "deadline_kind": "event"
     },
     {
       "id": "wb15743d2",
@@ -8723,6 +8795,30 @@
       "source": "web",
       "source_url": "https://njp.ggcf.kr/exhibitions/244",
       "source_name": "백남준아트센터"
+    },
+    {
+      "id": "w2f000600",
+      "title": "2027 이야기로 만나는 전통 과학기술 팝업북 클래스 「조선의 시계・군사무기」체험행사 안내",
+      "type": "체험·캠프",
+      "tags": [
+        "과학/발명",
+        "체험/캠프"
+      ],
+      "target": "초등학교 3학년 이상",
+      "period": "예약 1차 1.4~1.11 / 2차 2.1~2.15 · 운영 1.12~2.26",
+      "deadline": "2027-02-15",
+      "cost": "5,000원(동반 보호자 무료)",
+      "paid": true,
+      "vendor": false,
+      "how": "국립중앙과학관 통합예약 누리집에서 접수(원문 확인)",
+      "org": "국립중앙과학관",
+      "link": "https://rsvn.science.go.kr/nsm/evtrsvn/evtrsvnList",
+      "summary": "국립중앙과학관(대전)에서 초등학교 3학년 이상이 전통 과학기술 팝업북을 만드는 겨울방학 체험이에요. 1월과 2월에 나눠 열리고, 1월 4일 오전 11시부터 통합예약 누리집에서 신청해요. 체험비는 5천 원이에요.",
+      "pdfs": [],
+      "added": "2026-12-24",
+      "source": "web",
+      "source_url": "https://www.science.go.kr/mps/1093/bbs/163/moveBbsNttDetail.do?nttSn=50412",
+      "source_name": "국립중앙과학관"
     },
     {
       "id": "wcbd78e61",
@@ -8838,7 +8934,8 @@
       "added": "2026-12-20",
       "source": "web",
       "source_url": "https://childrenjob.hscity.go.kr/exhibit/exhibit_view.do?seq=EXINFOSE_0048",
-      "source_name": "화성시어린이문화센터"
+      "source_name": "화성시어린이문화센터",
+      "deadline_kind": "event"
     },
     {
       "id": "wb03f310a",
@@ -8978,30 +9075,6 @@
       "source": "web",
       "source_url": "https://www.vegannews.co.kr/news/article.html?no=414976",
       "source_name": "비건뉴스"
-    },
-    {
-      "id": "w2f000600",
-      "title": "2027 이야기로 만나는 전통 과학기술 팝업북 클래스 「조선의 시계・군사무기」체험행사 안내",
-      "type": "체험·캠프",
-      "tags": [
-        "과학/발명",
-        "체험/캠프"
-      ],
-      "target": "초등학교 3학년 이상",
-      "period": "예약 1.4 11시부터 · 운영 2027.1.12~15, 1.18~22, 2.16~19, 2.23~26",
-      "deadline": "2027-02-26",
-      "cost": "5,000원(동반 보호자 무료)",
-      "paid": true,
-      "vendor": false,
-      "how": "국립중앙과학관 통합예약 누리집에서 접수(원문 확인)",
-      "org": "국립중앙과학관",
-      "link": "https://rsvn.science.go.kr/nsm/evtrsvn/evtrsvnList",
-      "summary": "국립중앙과학관(대전)에서 초등학교 3학년 이상이 전통 과학기술 팝업북을 만드는 겨울방학 체험이에요. 1월과 2월에 나눠 열리고, 1월 4일 오전 11시부터 통합예약 누리집에서 신청해요. 체험비는 5천 원이에요.",
-      "pdfs": [],
-      "added": "2026-12-24",
-      "source": "web",
-      "source_url": "https://www.science.go.kr/mps/1093/bbs/163/moveBbsNttDetail.do?nttSn=50412",
-      "source_name": "국립중앙과학관"
     },
     {
       "id": "wd315a1ef",
@@ -9379,7 +9452,8 @@
       "added": "2026-12-27",
       "source": "web",
       "source_url": "https://sscampus.ggcf.kr/exhibitions/185",
-      "source_name": "경기상상캠퍼스"
+      "source_name": "경기상상캠퍼스",
+      "deadline_kind": "event"
     },
     {
       "id": "wb6b01018",
@@ -9634,7 +9708,8 @@
       "added": "2026-12-26",
       "source": "web",
       "source_url": "https://njp.ggcf.kr/exhibitions/248",
-      "source_name": "백남준아트센터"
+      "source_name": "백남준아트센터",
+      "deadline_kind": "event"
     },
     {
       "id": "w2bd450f0",
@@ -10174,6 +10249,31 @@
       "source_name": "국립과천과학관 통합예약"
     },
     {
+      "id": "w8317b0da",
+      "title": "로봇 개 <레오의 나들이> 프로그램",
+      "type": "체험·캠프",
+      "tags": [
+        "코딩/SW",
+        "체험/캠프"
+      ],
+      "target": "전체(초등학생·가족 포함)",
+      "period": "2026.1.1~2027.12.31 (화~일 10:30, 12:00, 14:30, 16:00 · 상시)",
+      "deadline": "2027-12-31",
+      "cost": "체험 무료(박물관 입장권 별도)",
+      "paid": false,
+      "vendor": false,
+      "how": "예약 없이 현장 자율 관람(경기도어린이박물관 3층 지구별 놀이터 광장)",
+      "org": "경기도어린이박물관",
+      "link": "https://gcm.ggcf.kr/edus/801",
+      "summary": "경기도어린이박물관(용인) 3층에서 사족보행 로봇 개 레오를 만나는 전시 연계 프로그램이에요. 화~일요일 하루 4회(10:30, 12:00, 14:30, 16:00) 약 10분간 운영되며 예약 없이 현장에서 자유롭게 관람할 수 있어요. 체험은 무료이고 박물관 입장권은 별도예요.",
+      "pdfs": [],
+      "added": "2026-12-31",
+      "source": "web",
+      "source_url": "https://gcm.ggcf.kr/edus/801",
+      "source_name": "경기도어린이박물관",
+      "deadline_kind": "event"
+    },
+    {
       "id": "cd05e2aa1",
       "title": "미디어·아트 융합 전시 DREAM LIGHT",
       "type": "공연·전시",
@@ -10520,7 +10620,8 @@
       "added": "2026-12-20",
       "source": "web",
       "source_url": "https://hs815.hscity.go.kr/board/InfoView.jsp?private_code=iw2601121522357cfe377a-b11a-48c1-a7e1-a7d1ebb1c698&board_gubun=INFO",
-      "source_name": "화성시독립운동기념관"
+      "source_name": "화성시독립운동기념관",
+      "past": true
     },
     {
       "id": "w22abee76",
@@ -13008,6 +13109,29 @@
       "source_url": "https://www.komacon.kr/b_sys/index.asp?b_mode=view&b_code=4&b_sq=30753&s_cate=1",
       "source_name": "한국만화영상진흥원",
       "past": true
+    },
+    {
+      "id": "wf209b348",
+      "title": "[사전공지] 제40회 대한민국학생발명전시회 안내",
+      "type": "대회·공모전",
+      "tags": [
+        "과학/발명"
+      ],
+      "target": "전국 초·중·고등학생 및 동일연령 청소년",
+      "period": "접수 2027년 3월~4월 중 예정(사전공지)",
+      "deadline": null,
+      "cost": "원문 확인",
+      "paid": false,
+      "vendor": false,
+      "how": "발명교육포털(ip-edu.net) 온라인 접수(본 공고 추후 확인)",
+      "org": "발명교육포털(한국발명진흥회)",
+      "link": "https://www.ip-edu.net/home/kor/board.do?menuPos=18&act=detail&idx=61540",
+      "summary": "지식재산처가 주최하고 한국발명진흥회가 주관하는 제40회 대한민국학생발명전시회 사전 공지예요. 전국 초·중·고등학생이 일상 속 자유발명 아이디어를 1인 최대 5점까지 출품할 수 있어요. 접수는 2027년 3~4월 중 예정이니 겨울방학 동안 미리 준비하고 본 공고를 확인해 주세요.",
+      "pdfs": [],
+      "added": "2026-12-31",
+      "source": "web",
+      "source_url": "https://www.ip-edu.net/home/kor/board.do?menuPos=18&act=detail&idx=61540",
+      "source_name": "발명교육포털"
     },
     {
       "id": "wf88f07c6",

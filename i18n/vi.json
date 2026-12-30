@@ -1,6 +1,6 @@
 {
   "lang": "vi",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "items": {
     "w2f8a91a7": {
       "title": "Thể lệ tổ chức Cuộc thi Sáng chế Khoa học Học sinh Toàn quốc lần thứ 47",
@@ -4419,7 +4419,7 @@
       "summary": "Lớp trải nghiệm làm sách pop-up khoa học công nghệ truyền thống dịp nghỉ đông dành cho học sinh từ lớp 3 trở lên tại Bảo tàng Khoa học Quốc gia (Daejeon). Diễn ra trong tháng 1 và tháng 2, đặt chỗ từ 11:00 ngày 04/01 trên cổng đặt chỗ tích hợp. Phí trải nghiệm 5.000 won.",
       "org": "Bảo tàng Khoa học Quốc gia (국립중앙과학관)",
       "target": "Học sinh lớp 3 tiểu học trở lên",
-      "period": "Đặt chỗ từ 11:00 ngày 04/01 · Diễn ra 12–15/01, 18–22/01, 16–19/02, 23–26/02/2027",
+      "period": "Đặt chỗ đợt 1: 4/1~11/1 · đợt 2: 1/2~15/2 · Hoạt động 12/1~26/2",
       "cost": "5.000 won (người lớn đi kèm miễn phí)",
       "how": "Đăng ký trên cổng đặt chỗ tích hợp của Bảo tàng Khoa học Quốc gia (xem bản gốc)"
     },
@@ -5225,6 +5225,42 @@
       "period": "Nhận bài 01/01/2027 ~ 12/02/2027",
       "cost": "Xem bản gốc",
       "how": "Đăng ký thông tin qua Google Form rồi gửi ảnh tác phẩm qua email (xem bản gốc)"
+    },
+    "wf50c8fa0": {
+      "title": "Cuộc thi Nói tiếng Anh KESEL Winter tháng 1 năm 2027",
+      "summary": "Cuộc thi nói tiếng Anh trực tuyến chủ đề mùa đông do Viện Đánh giá Nói tiếng Anh Hàn Quốc (KESEL) tổ chức. Phụ huynh có thể trực tiếp đăng ký cho trẻ từ mẫu giáo đến THCS, nhận đăng ký và nộp video từ 4/1 đến 13:00 ngày 27/1. Đây là sự kiện của đơn vị tư nhân; tham gia và in báo cáo/giấy chứng nhận miễn phí, chỉ mất phí nếu chọn mua cúp/quà tặng hiện vật.",
+      "org": "Viện Đánh giá Nói tiếng Anh Hàn Quốc (KESEL)",
+      "target": "Mẫu giáo ~ THCS (bao gồm tiểu học lớp 5~6, trực tuyến toàn quốc)",
+      "period": "Đăng ký 4/1~27/1/2027 13:00 · Nộp video 18/1~27/1 13:00",
+      "cost": "Miễn phí (mua quà lưu niệm hiện vật là tùy chọn)",
+      "how": "Phụ huynh trực tiếp đăng ký trực tuyến trên trang web KESEL và nộp video thuyết trình"
+    },
+    "w8317b0da": {
+      "title": "Chương trình chó robot <Chuyến dạo chơi của Leo>",
+      "summary": "Chương trình trải nghiệm gắn với triển lãm gặp gỡ chú chó robot bốn chân Leo tại tầng 3 Bảo tàng Trẻ em Gyeonggi (Yongin). Chương trình diễn ra 4 lần mỗi ngày từ thứ Ba đến Chủ nhật (10:30, 12:00, 14:30, 16:00), mỗi lần khoảng 10 phút và có thể xem tự do tại chỗ không cần đặt trước. Trải nghiệm miễn phí (vé vào cổng bảo tàng tính riêng).",
+      "org": "Bảo tàng Trẻ em Gyeonggi",
+      "target": "Tất cả mọi người (bao gồm học sinh tiểu học và gia đình)",
+      "period": "1/1/2026~31/12/2027 (Thứ 3~CN 10:30, 12:00, 14:30, 16:00 · Thường xuyên)",
+      "cost": "Trải nghiệm miễn phí (vé vào cổng bảo tàng tính riêng)",
+      "how": "Xem tự do tại chỗ không cần đặt trước (tầng 3 Bảo tàng Trẻ em Gyeonggi)"
+    },
+    "wf9261e7b": {
+      "title": "[Thư viện Songrin Ieumteo] Lớp học đọc sách mùa đông 2027 | Dự án trưởng thành tâm hồn",
+      "summary": "Lớp học đọc sách mùa đông dành cho 16 học sinh tiểu học lớp 3~5 (sinh năm 2015~2017) tại Thư viện Songrin Ieumteo. Lớp học diễn ra từ 25/1 đến 29/1, đăng ký theo thứ tự ưu tiên từ 10:00 ngày 4/1 đến 18:00 ngày 17/1. Học phí miễn phí, phí học liệu 15.000 won đóng riêng.",
+      "org": "Thư viện Songrin Ieumteo",
+      "target": "Học sinh tiểu học lớp 3~5 (sinh năm 2015~2017), 16 em",
+      "period": "Đăng ký 4/1 10:00~17/1 18:00 · Học 25/1~29/1 10:00~12:00",
+      "cost": "Học phí miễn phí · Phí học liệu 15.000 won",
+      "how": "Đăng ký trực tuyến theo thứ tự ưu tiên bằng tài khoản trẻ em trên hệ thống đặt chỗ tích hợp TP. Hwaseong từ 10:00 ngày 4/1"
+    },
+    "wf209b348": {
+      "title": "[Thông báo trước] Hướng dẫn Triển lãm Sáng chế Học sinh Hàn Quốc lần thứ 40",
+      "summary": "Thông báo trước về Triển lãm Sáng chế Học sinh Hàn Quốc lần thứ 40 do Cục Sở hữu Trí tuệ chủ trì và Hiệp hội Xúc tiến Sáng chế Hàn Quốc tổ chức. Học sinh tiểu học, THCS và THPT trên toàn quốc có thể gửi tối đa 5 ý tưởng sáng chế tự do mỗi em. Thời gian nhận bài dự kiến trong tháng 3~4/2027, phụ huynh nên chuẩn bị trước trong kỳ nghỉ đông và theo dõi thông báo chính thức.",
+      "org": "Cổng thông tin Giáo dục Sáng chế (Hiệp hội Xúc tiến Sáng chế Hàn Quốc)",
+      "target": "Học sinh tiểu học, THCS, THPT và thanh thiếu niên cùng độ tuổi toàn quốc",
+      "period": "Dự kiến nhận đăng ký trong tháng 3~4/2027 (Thông báo trước)",
+      "cost": "Xem trang gốc",
+      "how": "Đăng ký trực tuyến trên Cổng thông tin Giáo dục Sáng chế (ip-edu.net) sau khi có thông báo chính thức"
     }
   }
 }

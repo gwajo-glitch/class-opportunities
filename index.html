@@ -1442,6 +1442,9 @@ const I18N = {
     ddayCheck: '날짜 확인',
     dateCheck: '마감일 확인 필요',
     dateOngoing: '일정은 원문 확인',
+    ddayEvent: '행사 기간',
+    dateEvent: txt => `${txt}까지 열려요`,
+    dateEventPast: txt => `${txt}에 끝났어요`,
     pastNote: '접수가 끝난 소식이에요. 내년 준비에 참고해 주세요.',
     dtHowPast: '지난 신청 방법',
     dtSource: '출처',
@@ -1586,6 +1589,9 @@ const I18N = {
     trRetry: 'Thử lại',
     ddayCheck: 'Xem ngày',
     dateCheck: 'Cần kiểm tra hạn chót',
+    ddayEvent: 'Thời gian sự kiện',
+    dateEvent: txt => `Diễn ra đến ${txt}`,
+    dateEventPast: txt => `Đã kết thúc ${txt}`,
     dateOngoing: 'Xem lịch ở bài gốc',
     pastNote: 'Tin này đã hết hạn đăng ký. Hãy tham khảo để chuẩn bị cho năm sau.',
     dtHowPast: 'Cách đăng ký (đã qua)',
@@ -1738,6 +1744,9 @@ const I18N = {
     trRetry: 'Повторить',
     ddayCheck: 'Дата?',
     dateCheck: 'Уточните срок',
+    ddayEvent: 'Даты события',
+    dateEvent: txt => `Проходит до ${txt}`,
+    dateEventPast: txt => `Завершилось ${txt}`,
     dateOngoing: 'Даты — в оригинале',
     pastNote: 'Приём заявок завершён. Используйте для подготовки к следующему году.',
     dtHowPast: 'Как подавали',
@@ -1918,8 +1927,9 @@ function getItemView(it) {
     ? dict.srcWeb(srcNameDisplay)
     : (it.isPublic ? dict.srcPublic : dict.srcSchool);
   const srcName = it.isWeb ? (srcNameDisplay || dict.srcOther) : srcLabel;   // 이름표가 따로 있는 표 안에서 씀
-  const urg = getUrgency(it.d, it.past, it.badDate);
-  const dateLine = it.dl ? dict.dateDeadline(formatDate(it.dl))
+  const urg = getUrgency(it.d, it.past, it.badDate, it.isEvent);
+  const dateLine = it.isPast && it.d !== null && it.d >= 0 ? dict.datePastNoDl   // 날짜는 남았지만 접수가 끝난 소식
+    : it.dl ? (it.isEvent ? (it.isPast ? dict.dateEventPast : dict.dateEvent) : dict.dateDeadline)(formatDate(it.dl))
     : (it.isPast ? dict.datePastNoDl : (it.badDate ? dict.dateCheck : dict.dateOngoing));
   // 맨 앞 [기관·지역·기간] 머리말은 떼어 작은 글씨로: 제목은 활동 이름부터 보이게
   const m = title.match(/^\s*\[([^\]]{1,60})\]\s*(\S.*)$/);
@@ -2037,16 +2047,18 @@ function shortenPreviewTitle(rawTitle) {
   return (cut || t.slice(0, limit).trim()) + '…';
 }
 
-/* D-day 5단계 + 지난 소식(D+n). 날짜가 잘못 적힌 소식은 '상시'로 보이지 않게 따로 표시 */
-function getUrgency(d, pastFlag, badDate) {
+/* D-day 5단계 + 지난 소식(D+n). 날짜가 잘못 적힌 소식은 '상시'로 보이지 않게 따로 표시.
+   행사 종료일(isEvent)은 신청 마감일이 아니라서 D-day를 붙이지 않음 */
+function getUrgency(d, pastFlag, badDate, isEvent) {
   const dict = L();
   if (pastFlag || (d !== null && d < 0)) {
     return {
-      label: d !== null && d < 0 ? `D+${Math.abs(d)}` : dict.ddayPast,
+      label: d !== null && d < 0 && !isEvent ? `D+${Math.abs(d)}` : dict.ddayPast,
       cls: 'dday-past',
       group: 2
     };
   }
+  if (isEvent)    return { label: dict.ddayEvent,   cls: 'dday-far',  group: 1 };
   if (badDate)    return { label: dict.ddayCheck,   cls: 'dday-mid',  group: 1 };
   if (d === null) return { label: dict.ddayOngoing, cls: 'dday-far',  group: 1 };
   if (d === 0)    return { label: dict.ddayToday,   cls: 'dday-crit', group: 0 };
@@ -2097,7 +2109,10 @@ const isFreeCost = (paid, cost) => !paid && !/무료 ?(여부|인지)/.test(cost
 
 function normalize(raw) {
   const dl = parseDate(raw.deadline);
-  const badDate = !dl && ((raw.deadline != null && str(raw.deadline) !== '') || /마감일 미확인|회차별 마감 확인|· 일정 확인$/.test(str(raw.period)));
+  const isEvent = !!dl && raw.deadline_kind === 'event';
+  // 마감일을 모르는 소식과 상시 운영을 구별: 상시라고 적힌 것만 '상시'
+  const badDate = !dl && ((raw.deadline != null && str(raw.deadline) !== '') || /마감일 미확인|회차별 마감 확인|· 일정 확인$/.test(str(raw.period))
+    || !/상시|상설|연중|수시/.test(`${str(raw.period)} ${str(raw.title)}`));
   const d = dl ? Math.round((dl.t - TODAY_UTC) / 86400000) : null;
   const pastFlag = raw.past === true;
   const tags = [...new Set(
@@ -2107,7 +2122,7 @@ function normalize(raw) {
   const source = str(raw.source) || 'gongram';
   const isPublic = source === 'youth_api' || source === 'culture_api';
   const isWeb = source === 'web' || source.startsWith('hs_') || source === 'goe_hslib' || source.toLowerCase().includes('hwaseong');
-  const urg = getUrgency(d, pastFlag, badDate);
+  const urg = getUrgency(d, pastFlag, badDate, isEvent);
   const cost = str(raw.cost);
   const paid = raw.paid === true;
   return {
@@ -2137,6 +2152,7 @@ function normalize(raw) {
     dl,
     d,
     badDate,
+    isEvent,
     group: urg.group,
     isPast: urg.group === 2
   };
@@ -2145,7 +2161,7 @@ function normalize(raw) {
 const inCat = (it, id) => id === '전체' || it.tags.includes(id);
 const allIn = id => ITEMS.filter(it => inCat(it, id));
 const activeIn = id => ITEMS.filter(it => !it.isPast && inCat(it, id));
-const isHot = it => !it.isPast && it.d !== null && it.d >= 0 && it.d <= 7;
+const isHot = it => !it.isPast && !it.isEvent && it.d !== null && it.d >= 0 && it.d <= 7;
 
 const FILTER_TEST = {
   week: isHot,
@@ -2169,11 +2185,13 @@ function visibleItems() {
 }
 
 function sortItems(list) {
-  // 마감 가까운 순 → 마감일 확인 필요 → 상시(마감일 없음) → 지난 소식(최근 마감부터)
+  // 마감 가까운 순 → 마감일 확인 필요 → 행사 기간(끝나는 날 가까운 순) → 상시(마감일 없음) → 지난 소식(최근 마감부터)
   return list.sort((a, b) => {
     if (a.group !== b.group) return a.group - b.group;
     if (a.group === 0 && a.d !== b.d) return a.d - b.d;
     if (a.group === 1 && a.badDate !== b.badDate) return b.badDate - a.badDate;
+    if (a.group === 1 && a.isEvent !== b.isEvent) return b.isEvent - a.isEvent;
+    if (a.group === 1 && a.isEvent && a.d !== b.d) return a.d - b.d;
     if (a.group === 2) {
       if (a.d === null || b.d === null) return (a.d === null) - (b.d === null);
       if (a.d !== b.d) return b.d - a.d;
