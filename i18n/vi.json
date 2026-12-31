@@ -1,6 +1,6 @@
 {
   "lang": "vi",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "items": {
     "w2f8a91a7": {
       "title": "Thể lệ tổ chức Cuộc thi Sáng chế Khoa học Học sinh Toàn quốc lần thứ 47",
@@ -5261,6 +5261,51 @@
       "period": "Dự kiến nhận đăng ký trong tháng 3~4/2027 (Thông báo trước)",
       "cost": "Xem trang gốc",
       "how": "Đăng ký trực tuyến trên Cổng thông tin Giáo dục Sáng chế (ip-edu.net) sau khi có thông báo chính thức"
+    },
+    "w2f9c91fc": {
+      "title": "Cuộc thi Hùng biện Tiếng Anh GSA 2026",
+      "summary": "Cuộc thi hùng biện tiếng Anh trực tuyến do Hiệp hội Hùng biện Toàn cầu (GSA) tổ chức. Học sinh lớp 4~6 tiểu học có thể dự thi cá nhân hoặc theo nhóm với chủ đề tự do (tối đa 2 phút) và gửi video quay tại nhà trước ngày 16/1. Đây là sự kiện có thu phí của đơn vị tư nhân (từ 100.000 won), phụ huynh vui lòng kiểm tra chi phí và thể lệ chi tiết tại trang gốc.",
+      "org": "Hiệp hội Hùng biện Toàn cầu (GSA)",
+      "target": "Mẫu giáo · Tiểu học lớp 1~6 · THCS · THPT · Công chúng (có bảng riêng cho lớp 4~6, trực tuyến)",
+      "period": "Đăng ký đến 16/01/2027 (Đợt Global 23/01/2027)",
+      "cost": "Từ 100.000 won",
+      "how": "Đăng ký trên trang web Hiệp hội Hùng biện Toàn cầu rồi gửi video thuyết trình qua email"
+    },
+    "wd84f76d3": {
+      "title": "Vòng tuyển chọn đại diện châu Á Cuộc thi Máy Rube Goldberg lần thứ 2 cùng Kyowon Group",
+      "summary": "Vòng tuyển chọn đại diện châu Á của cuộc thi STEAM quốc tế giải quyết nhiệm vụ đơn giản bằng chuỗi cơ chế phản ứng sáng tạo. Có bảng riêng cho học sinh tiểu học lớp lớn (lớp 5~6 tham gia được), nhận đăng ký vòng sơ loại trực tuyến đến ngày 17/1 (chung kết ngày 27~28/2 tại Songdo, Incheon). Đây là sự kiện có thu phí của đơn vị tư nhân (từ 100.000 won), vui lòng xem phí và điều kiện lập đội tại trang gốc.",
+      "org": "Quỹ Rube Goldberg, Wonderland Education Korea",
+      "target": "Tiểu học lớp nhỏ·lớp lớn, THCS, THPT, Công chúng",
+      "period": "Sơ loại trực tuyến 19/11/2026~17/01/2027 · Chung kết 27~28/02/2027",
+      "cost": "Từ 100.000 won",
+      "how": "Đăng ký vòng sơ loại trực tuyến trên trang web chính thức (xem bản gốc)"
+    },
+    "wa93c295d": {
+      "title": "Cuộc thi Sáng tác về Sức khỏe Răng miệng 2026",
+      "summary": "Cuộc thi sáng tác về sức khỏe răng miệng và thói quen đánh răng đúng cách do Hiệp hội Sức khỏe Răng miệng Hàn Quốc tổ chức. Mọi công dân đều có thể tham gia miễn phí theo cá nhân hoặc nhóm/gia đình, với giải thưởng cao nhất là Giải Bộ trưởng Bộ Y tế và Phúc lợi. Hạn nộp tác phẩm là ngày 20/1, vui lòng kiểm tra quy cách và cách nộp tại trang gốc.",
+      "org": "Hiệp hội Sức khỏe Răng miệng Hàn Quốc",
+      "target": "Toàn dân (cá nhân·nhóm, học sinh tiểu học tham gia được)",
+      "period": "Nộp bài đến 20/01/2027 (Vòng 1: 26/02 · Trao giải: 06/03)",
+      "cost": "Miễn phí",
+      "how": "Nộp phiếu đăng ký và tác phẩm qua email theo hướng dẫn của Hiệp hội Sức khỏe Răng miệng Hàn Quốc (xem bản gốc)"
+    },
+    "w91576c98": {
+      "title": "Cuộc thi Âm nhạc Cổ điển Tài năng Hàn Quốc Toàn quốc lần thứ 149",
+      "summary": "Cuộc thi âm nhạc toàn quốc biểu diễn thuộc lòng 1 chương tác phẩm tự chọn ở các hạng mục piano, nhạc cụ dàn nhạc và thanh nhạc. Thi ngày 23/1 tại Jin Art Center Art Hall (Suwon, gần Hwaseong), nhận đăng ký bảng tiểu học đến ngày 22/1. Đây là cuộc thi tư nhân có thu phí (bảng tiểu học 100.000 won), vui lòng xem thể lệ chi tiết tại trang gốc.",
+      "org": "Hiệp hội Giáo dục Nghệ thuật Hàn Quốc (한국예능교육사)",
+      "target": "Mẫu giáo · Tiểu học · THCS · THPT · Công chúng",
+      "period": "Đăng ký 24/12/2026~22/01/2027 · Thi 23/01/2027 (Thứ 7) tại Suwon",
+      "cost": "Bảng tiểu học 100.000 won",
+      "how": "Đăng ký trực tuyến theo trang hướng dẫn chính thức (xem bản gốc)"
+    },
+    "wedfc73eb": {
+      "title": "Cuộc thi Âm nhạc Quốc tế Brilliant 2026, 2027",
+      "summary": "Cuộc thi piano, nhạc cụ dàn nhạc và thanh nhạc tổ chức tại Hội trường Hongdaesil, Đại học Sungkyul (Anyang, Gyeonggi). Có bảng tiểu học và bảng nghiệp dư riêng nên học sinh không chuyên cũng có thể dự thi với 1 tác phẩm tự chọn; hạn đăng ký đợt tháng 1 là ngày 23/1. Đây là cuộc thi tư nhân có thu phí (từ 100.000 won), vui lòng xem lịch từng đợt và lệ phí tại trang gốc.",
+      "org": "Cuộc thi Âm nhạc Quốc tế Brilliant",
+      "target": "Mẫu giáo · Tiểu học · THCS · THPT · Đại học · Công chúng · Nghiệp dư (không chuyên tham gia được)",
+      "period": "Đăng ký 10/12/2026~23/01/2027 · Chọn đợt thi từ 23/01~tháng 5/2027 (Anyang)",
+      "cost": "Từ 100.000 won",
+      "how": "Đăng ký trực tuyến qua trang web chính thức (xem bản gốc)"
     }
   }
 }
