@@ -1650,7 +1650,7 @@ function fillRows(ul, key, list, activeCnt, where) {
     kids.push(h('li', { class: 'more-li' }, h('button', {
       type: 'button', class: 'more-btn', 'data-fkey': `more:${key}`,
       onclick: () => {
-        shown[key] += pageSize();
+        shown[key] += key === 'hs' ? HS_PAGE : pageSize();
         keepFocus(() => (key === 'feed' ? renderFeed(true) : renderHwaseong(true)));
         const next = ul.querySelectorAll('.row')[n];
         if (next) focusQuiet(next);
@@ -1695,9 +1695,10 @@ function renderFeed(keep) {
 }
 
 /* ---------- 렌더링: 우리 동네 화성시 소식 ---------- */
+const HS_PAGE = 10;
 function renderHwaseong(keep) {
   const d = L();
-  if (!keep) shown.hs = pageSize();
+  if (!keep) shown.hs = HS_PAGE;
   const sec = $('#hwaseongSection');
   const hsAll = ITEMS.filter(it => it.hs);
   sec.hidden = !hsAll.length;
@@ -1980,7 +1981,7 @@ const PLACE_KEY = 'class_opp_place_c';
 history.scrollRestoration = 'manual';
 window.addEventListener('pagehide', () => {
   if (!dataLoaded) return;
-  try { sessionStorage.setItem(PLACE_KEY, JSON.stringify({ url: location.pathname + location.search, y: scrollY, feed: shown.feed, hs: shown.hs })); } catch {}
+  try { sessionStorage.setItem(PLACE_KEY, JSON.stringify({ url: location.pathname + location.search, y: scrollY, feed: shown.feed, hs10: shown.hs })); } catch {}
 });
 function readPlace() {
   const nav = performance.getEntriesByType('navigation')[0];
@@ -1993,8 +1994,9 @@ function readPlace() {
 const place = readPlace();
 
 /* ---------- 시작 ---------- */
-shown.feed = shown.hs = pageSize();
-if (place) { shown.feed = Math.max(shown.feed, Number(place.feed) || 0); shown.hs = Math.max(shown.hs, Number(place.hs) || 0); }
+shown.feed = pageSize();
+shown.hs = HS_PAGE;
+if (place) { shown.feed = Math.max(shown.feed, Number(place.feed) || 0); shown.hs = Math.max(shown.hs, Number(place.hs10) || 0); }
 $('#searchIcon').replaceWith(icon('search'));
 applyStaticTexts();
 renderTiles();
